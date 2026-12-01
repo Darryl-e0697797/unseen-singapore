@@ -12,7 +12,7 @@ page.on('response',r=>{if(/\.(m?js)(\?|$)/.test(r.url())) pending.push(r.body().
 const begin=performance.now();await page.goto('http://127.0.0.1:3001/explore',{waitUntil:'domcontentloaded'});
 await page.getByRole('heading',{name:'Singapore. Look closer.'}).waitFor();const usefulTextMs=Math.round(performance.now()-begin);
 await page.locator('main[data-interactive=true]').waitFor();const controlsReadyMs=Math.round(performance.now()-begin);
-await page.getByRole('button',{name:'Explore 9 projects'}).click();const selected=performance.now();
+await page.getByRole('button',{name:/Explore \d+ projects/}).click();const selected=performance.now();
 await page.locator('.catalog-list>button').first().click();await page.waitForFunction(()=>document.querySelector('.world-canvas canvas')?.dataset.modelLoaded==='dtss');
 const modelReadyMs=Math.round(performance.now()-selected);await page.waitForTimeout(2500);
 await Promise.all(pending);

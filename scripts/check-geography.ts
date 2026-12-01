@@ -60,7 +60,7 @@ for (const f of collection.features) {
   }
 }
 console.log(
-  `Validated OneMap service configuration, nine map centres, and ${collection.features.length} attributed CBD footprints.`,
+  `Validated OneMap service configuration, ${projectIds.length} map centres, and ${collection.features.length} attributed CBD footprints.`,
 );
 
 // These bounds/provenance checks do not certify surveyed positions.

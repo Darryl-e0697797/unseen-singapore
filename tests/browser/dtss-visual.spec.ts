@@ -8,7 +8,7 @@ test('DTSS visual comparison and navigation', async ({ page }) => {
   page.on('pageerror', (e) => errors.push(e.message));
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/explore');
-  await page.getByRole('button', { name: 'Explore 9 projects' }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   const start = Date.now();
   await page.locator('.catalog-list>button').filter({ hasText: 'Deep Tunnel' }).click();
   const canvas = page.locator('.world-canvas canvas');
@@ -53,7 +53,7 @@ test('DTSS visual comparison and navigation', async ({ page }) => {
 
 test('reveal is skippable, reduced motion is immediate, and flow is opt-in', async ({page}) => {
  await page.goto('/explore');
- await page.getByRole('button',{name:'Explore 9 projects'}).click();
+ await page.getByRole('button',{name:/Explore \d+ projects/}).click();
  await page.locator('.catalog-list>button').first().click();
  const canvas=page.locator('.world-canvas canvas');
  await expect(canvas).toHaveAttribute('data-model-loaded','dtss');
@@ -86,7 +86,7 @@ test('phone gateway keeps DTSS light and controls labelled',async({page})=>{
  await page.goto('/explore');
  await page.getByText('Try the full experience on this device',{exact:true}).click();
  await page.getByRole('button',{name:'Launch full experience',exact:true}).click();
- await page.getByRole('button',{name:'Explore 9 projects'}).click();
+ await page.getByRole('button',{name:/Explore \d+ projects/}).click();
  await page.locator('.catalog-list>button').first().click();
  const canvas=page.locator('.world-canvas canvas');
  await expect(canvas).toHaveAttribute('data-dtss-quality','low');

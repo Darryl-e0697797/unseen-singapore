@@ -1,10 +1,13 @@
 'use client';
 import { useEffect, useState, type ComponentType } from 'react';
+import type { CatalogueProps } from './explorer/demo-readiness';
 import './mobile-gateway.css';
+import { sitePath } from './site-path';
 
-const desktopUrl = 'https://unseen-singapore.darrylkai.chatgpt.site';
-export default function MobileGateway() {
-  const [World, setWorld] = useState<ComponentType | null>(null);
+const desktopUrl = process.env.NEXT_PUBLIC_DESKTOP_URL ?? 'https://unseen-singapore.darrylkai.chatgpt.site';
+export default function MobileGateway({ stories, detailedIds, reviewIds }: CatalogueProps & { stories: { title: string; description: string }[] }) {
+  const [entry, setEntry] = useState<'district' | 'story' | undefined>();
+  const [World, setWorld] = useState<ComponentType<CatalogueProps & { mbsEntry?: 'district' | 'story' }> | null>(null);
   const [opening, setOpening] = useState(false);
   const [message, setMessage] = useState('');
   const [videoFailed, setVideoFailed] = useState(false);
@@ -23,8 +26,14 @@ export default function MobileGateway() {
   useEffect(() => {
     // Do not mount or fetch the atlas, WebGL scene, or models for phone visitors.
     // Evaluate once: rotating a phone must not unexpectedly launch the full world.
-    if (window.matchMedia('(min-width: 1024px) and (pointer: fine)').matches) {
-      void import('./explorer/explorer').then((loaded) => setWorld(() => loaded.default)).catch(() => setMessage('The interactive world could not load. Watch the film below.'));
+    const query = new URLSearchParams(window.location.search);
+    const destination = query.get('mbs');
+    if (destination === 'district' || destination === 'story' || query.get('view') === 'map' ||
+      window.matchMedia('(min-width: 1024px) and (pointer: fine)').matches) {
+      void import('./explorer/explorer').then((loaded) => {
+        if (destination === 'district' || destination === 'story') setEntry(destination);
+        setWorld(() => loaded.default);
+      }).catch(() => setMessage('The interactive world could not load. Watch the film below.'));
     }
   }, []);
 
@@ -38,8 +47,8 @@ export default function MobileGateway() {
   }
 
   if (World) return <><a className="gateway-return" href="?preview=1" onClick={(event) => {
-    event.preventDefault(); setWorld(null); setMessage('');
-  }}>← Back to preview</a><World /></>;
+    event.preventDefault(); setWorld(null); setEntry(undefined); window.history.replaceState(null, '', window.location.pathname); setMessage('');
+  }}>← Back to preview</a><World detailedIds={detailedIds} reviewIds={reviewIds} mbsEntry={entry} /></>;
 
   return <main className="mobile-gateway">
     <header className="gateway-brand">UNSEEN <span>SINGAPORE</span></header>
@@ -51,24 +60,29 @@ export default function MobileGateway() {
       <p className="gateway-film-note">Watch on your phone. Explore the full 3D world on desktop.</p>
     </section>
     <section id="showcase" className="gateway-film" aria-label="UNSEEN showcase film">
-      <video controls playsInline preload="none" poster="/showcase/poster.jpg" aria-label="UNSEEN Singapore — 60-second showcase" onError={() => setVideoFailed(true)}>
-        <source src="/showcase/unseen-60s.mp4" type="video/mp4" onError={() => setVideoFailed(true)} />
-        <track kind="captions" src="/showcase/captions.vtt" srcLang="en" label="English" default />
+      <video controls playsInline preload="none" poster={sitePath('/showcase/poster.jpg')} aria-label="UNSEEN Singapore — 60-second showcase" onError={() => setVideoFailed(true)}>
+        <source src={sitePath('/showcase/unseen-60s.mp4')} type="video/mp4" onError={() => setVideoFailed(true)} />
+        <track kind="captions" src={sitePath('/showcase/captions.vtt')} srcLang="en" label="English" default />
         Your browser does not support this video.
       </video>
       <p className="gateway-film-note">Actual app footage · Illustrative engineering models · Sound optional</p>
-      {videoFailed && <p role="status">Video unavailable in this browser. <a href="/showcase/unseen-60s.mp4">Open the film directly</a>, or explore the overview below.</p>}
+      {videoFailed && <p role="status">Video unavailable in this browser. <a href={sitePath('/showcase/unseen-60s.mp4')}>Open the film directly</a>, or explore the overview below.</p>}
     </section>
     <section className="gateway-stories" aria-labelledby="stories-title">
-      <p className="gateway-eyebrow">FIVE DETAILED JOURNEYS</p>
+      <p className="gateway-eyebrow">{stories.length} DETAILED JOURNEYS</p>
       <h2 id="stories-title">See how the pieces work together.</h2>
       <ul>
-        <li><span>01</span><div><h3>Deep Tunnel Sewerage System</h3><p>Follow used water beneath the city, from collection to treatment.</p></div></li>
-        <li><span>02</span><div><h3>MRT & underground construction</h3><p>Look inside tunnel boring and the construction of underground stations.</p></div></li>
-        <li><span>03</span><div><h3>Tuas Port</h3><p>Explore caisson placement, reclamation and a working waterfront.</p></div></li>
-        <li><span>04</span><div><h3>Marina Barrage</h3><p>Discover how gates and pumps respond to rain and tide.</p></div></li>
-        <li><span>05</span><div><h3>Pulau Tekong reclamation</h3><p>Understand the dike, drainage and pumping behind a polder.</p></div></li>
+        {stories.map((story, index) => <li key={story.title}>
+          <span>{String(index + 1).padStart(2, '0')}</span>
+          <div><h3>{story.title}</h3><p>{story.description}</p></div>
+        </li>)}
       </ul>
+    </section>
+    <section className="gateway-mbs" aria-labelledby="gateway-mbs-title">
+      <p className="gateway-eyebrow">{reviewIds.includes('mbs') ? 'EXHIBIT IN REVIEW' : 'ILLUSTRATED ENGINEERING STORY'}</p>
+      <h2 id="gateway-mbs-title">Marina Bay Sands</h2>
+      <p>How does one pool stay watertight across three towers that move?</p>
+      <a href={sitePath('/explore/mbs/')}>Read the Marina Bay Sands story <span aria-hidden="true">↗</span></a>
     </section>
     <section className="gateway-desktop" aria-labelledby="desktop-title">
       <p className="gateway-eyebrow">YOUR NEXT STOP</p>

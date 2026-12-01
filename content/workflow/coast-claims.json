@@ -1,0 +1,419 @@
+{
+  "revision": "coast-r1",
+  "project_id": "coast",
+  "claims": [
+    {
+      "claim_id": "coast-place",
+      "project_id": "coast",
+      "statement": "East Coast Park is an existing seafront park with recreation paths and access to the water. Bedok Jetty is the named reference separating the two announced phases of offshore preparatory works.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "coast-nparks-park",
+          "locator": "Park description, “What to do”, park map and land-based site investigation notice"
+        },
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraphs 5–6, waters to the west and east of Bedok Jetty"
+        }
+      ],
+      "phase": "Present-day entry and map",
+      "limitations": "Map labels orient the visitor to the park and jetty. A representative section has no surveyed tie to an outlet or the jetty."
+    },
+    {
+      "claim_id": "coast-history",
+      "project_id": "coast",
+      "statement": "Singapore approved its Master Plan in 1958. By December 1965 its government was discussing Bedok–Tanjong Rhu reclamation in Parliament. By 2000 East Coast Park and Marine Parade stood on reclaimed land and the 1991 Long Island concept had already been proposed.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "coast-nas-1958",
+          "locator": "Page 1, opening three paragraphs, approval and exhibition"
+        },
+        {
+          "source_id": "coast-nas-1965",
+          "locator": "Printed pp. 31–32, five-year programme and Bedok–Tanjong Rhu passage"
+        },
+        {
+          "source_id": "coast-nhb-bedok",
+          "locator": "“Sun, Sand and Sea”, oral histories and historical captions; printed pp. 29–33 on development and reclamation"
+        },
+        {
+          "source_id": "ura-long-island",
+          "locator": "“Is the Long Island concept new?” and “Did you know? Land reclamation is not new in the East Coast area!”"
+        }
+      ],
+      "phase": "1958, 1965 and 2000",
+      "limitations": "Early reclamation and beach communities belong to a different period from the present coastal-protection proposal. No exact historical shoreline is reconstructed."
+    },
+    {
+      "claim_id": "coast-context",
+      "project_id": "coast",
+      "statement": "URA traces the offshore land idea to the 1991 Concept Plan. It entered the public climate-adaptation discussion in 2019. Engagement and technical studies were announced in November 2023, and the project-specific studies began in 2024.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "ura-long-island",
+          "locator": "Opening paragraphs, “Is the Long Island concept new?” and “What do the technical studies entail?”, including the 2024 start"
+        },
+        {
+          "source_id": "pub-coastal-studies",
+          "locator": "Introduction to site-specific studies, start of City-East Coast work in 2021"
+        },
+        {
+          "source_id": "coast-ura-mar26",
+          "locator": "Paragraph 2, multi-agency engagement since November 2023"
+        }
+      ],
+      "phase": "Planning lineage",
+      "limitations": "PUB’s wider City–East Coast site-specific work began in 2021. That regional work and the detailed Long Island investigations have separate scopes."
+    },
+    {
+      "claim_id": "coast-compound",
+      "project_id": "coast",
+      "statement": "High sea levels can push seawater inland through a low coastal drain, even on a dry day. Heavy local rain can also overwhelm drainage. When high sea and intense rainfall coincide, the inland and coastal pressures can occur together.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "coast-pub-floods",
+          "locator": "“Types of floods”, “Flash floods”, “Coastal floods” and 2024 East Coast Park photograph caption"
+        },
+        {
+          "source_id": "coast-pub-plan25",
+          "locator": "Paragraph 3 on episodes at East Coast Park during high tides and heavy rain"
+        },
+        {
+          "source_id": "pub-coastal-studies",
+          "locator": "Site-specific studies, Coastal-Inland Flood Model paragraph"
+        }
+      ],
+      "phase": "Two sources of floodwater",
+      "limitations": "The fair-weather event photographed at East Coast Park in 2024 documents tidal backflow. It supplies no observed rainfall for a compound-event reconstruction."
+    },
+    {
+      "claim_id": "coast-drainage",
+      "project_id": "coast",
+      "statement": "Stormwater can drain by gravity when the inland water surface stands higher than the sea and a flow path is open. When seawater stands higher, closing a tidal gate can stop backflow, but rain still adds water inland. Pumping offers a way to lift excess water to sea.",
+      "accuracy_class": "reconstructed",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "pub-barrage",
+          "locator": "“Flood Control”, low-tide and high-tide explanations during heavy rain"
+        },
+        {
+          "source_id": "coast-pub-barrage-2018",
+          "locator": "Annex A, printed p. 5, crest gates and drainage pumps at different tides"
+        },
+        {
+          "source_id": "ura-long-island",
+          "locator": "“How will Long Island protect the East Coast?”, proposed connection between drains, reservoir and sea"
+        }
+      ],
+      "phase": "Gravity, storage and pumped discharge",
+      "limitations": "These are conditional teaching states with simplified water surfaces. The quantity and rate discharged, control logic, thresholds, tides and storm durations are uncalibrated."
+    },
+    {
+      "claim_id": "coast-barrage",
+      "project_id": "coast",
+      "statement": "The operating Marina Barrage shows how a barrier can both exclude seawater and release stormwater. During heavy rain PUB can release water through the crest gates at low tide and can use drainage pumps at high tide. The barrage opened in 2008 and Marina Reservoir was commissioned for water supply in 2010.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-barrage",
+          "locator": "“About Marina Barrage”, 31 October 2008 and 20 November 2010; “Flood Control”, heavy rain at low/high tide"
+        },
+        {
+          "source_id": "coast-pub-barrage-2018",
+          "locator": "Page 1, opening and three purposes; Annex A, printed p. 5, crest gates and drainage pumps"
+        }
+      ],
+      "phase": "Operating Singapore comparator",
+      "limitations": "Marina’s gate type, equipment count and operating configuration are site-specific. The comparator supplies a principle for the proposed Long Island story."
+    },
+    {
+      "claim_id": "coast-options",
+      "project_id": "coast",
+      "statement": "Agencies studied a wall along East Coast Park with a tidal gate and pumping provision at each of 12 existing outlet drains. URA identifies extended disruption to park users and space needed for the pumping stations. The offshore concept moves the line of protection seaward and brings marine works and competing uses of sea space into the decision.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "ura-long-island",
+          "locator": "“Have we considered other alternatives?”, studied wall, 12 gated outlets, park-space/disruption trade-offs"
+        },
+        {
+          "source_id": "coast-ura-jun26",
+          "locator": "Paragraphs 3–6 and 8(d–e), preparatory marine work, biodiversity and sports constraints"
+        },
+        {
+          "source_id": "pub-coastal",
+          "locator": "“2. East Coast” as distinct from Greater Southern Waterfront and Changi sections"
+        }
+      ],
+      "phase": "Two approaches and the civic trade-off",
+      "limitations": "The shore wall was a studied alternative. A 12-outlet arrangement belongs to that comparison. PUB’s separate shoreline-versus-setback comparison for Changi and Sentosa/Brani alternatives belong to other sites."
+    },
+    {
+      "claim_id": "coast-reservoir",
+      "project_id": "coast",
+      "statement": "URA’s concept puts a higher line of reclaimed land offshore. Twelve existing outlet drains would feed a proposed reservoir. Two centralised barrages with pumping stations would help prevent tidal inflow and release stormwater. The proposals also seek space for future land uses and recreation.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "ura-long-island",
+          "locator": "Opening explanation and “How will Long Island protect the East Coast?”"
+        },
+        {
+          "source_id": "coast-pub-plan25",
+          "locator": "Annex, “City-East Coast”, East Coast–Marina, paragraph 5, existing drains and proposed reservoir equipment"
+        },
+        {
+          "source_id": "pub-coastal",
+          "locator": "“2. East Coast”, proposed offshore reclamation and two barrages/pumping stations"
+        }
+      ],
+      "phase": "Proposed offshore system",
+      "limitations": "Twelve counts existing outlet drains and two counts proposed barrage/pumping locations. A single teaching branch can represent the relationship. Equipment design, capacity, hard alignment and future layouts remain open."
+    },
+    {
+      "claim_id": "coast-engagement",
+      "project_id": "coast",
+      "statement": "By 30 March 2026 URA reported contributions from over 14,000 people. By 17 November it reported more than 15,000 since November 2023 and announced discussions on recreation and connectivity from January 2027. People suggested water sports, new beaches, nature-based habitats and access to the future waterfront.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "coast-ura-mar26",
+          "locator": "Paragraphs 1–4, cumulative participation, examples of ideas and ongoing feasibility checks"
+        },
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraphs 1–4 and Annex A, cumulative count and two topics for January 2027"
+        }
+      ],
+      "phase": "What the public has influenced",
+      "limitations": "Cumulative reported participation is not a representative vote or an outcome guarantee. The 2027 discussions and individual proposals are prospective."
+    },
+    {
+      "claim_id": "coast-studies",
+      "project_id": "coast",
+      "statement": "PUB uses a Coastal-Inland Flood Model to examine where water flows and accumulates under intense rainfall and extreme sea levels. For Long Island, HDB collected marine samples and undertook seabed surveys from August 2025 to April 2026. It began land-based ground investigations at East Coast Park in September 2026.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-coastal-studies",
+          "locator": "Site-specific studies introduction, paragraph beginning “Our studies follow a comprehensive process”, describing the Coastal-Inland Flood Model"
+        },
+        {
+          "source_id": "coast-ura-technical",
+          "locator": "“Marine site investigation works” and “Land-based site investigation works”"
+        },
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraph 8, temporary soil-investigation rigs and purpose"
+        }
+      ],
+      "phase": "Evidence that informs a design",
+      "limitations": "The national/regional flood model is an agency analysis tool. The schematic exhibit shows qualitative changes. No agency model, observations, elevations, soil logs, GIS or model output are imported."
+    },
+    {
+      "claim_id": "coast-models",
+      "project_id": "coast",
+      "statement": "In a May 2026 conference case study, engineering researchers used Long Island to compare platform choices and different timings of adaptation. It illustrates how assumptions influence design trade-offs.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "coast-may-research",
+          "locator": "22 May 2026 conference session, “Platform Level Design for Land Reclamation under Climate Change”, abstract paragraphs 1–5"
+        }
+      ],
+      "phase": "Research methods and source literacy",
+      "limitations": "22 May is the conference presentation date. This is an authors’ sensitivity study, not a public consultation, agency-selected platform, approved height or project budget. Keep the authors’ configurations and numerical results out of the proposed geometry."
+    },
+    {
+      "claim_id": "coast-prep",
+      "project_id": "coast",
+      "statement": "On 17 November 2026 URA and HDB scheduled the first preparatory works west of Bedok Jetty to begin progressively from January 2027. The eastern phase is scheduled after the 2029 Southeast Asian Games. Further studies, mitigation decisions and engagement precede main reclamation.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraphs 5–8, revised timing, scope, access, mitigation and continuing studies"
+        },
+        {
+          "source_id": "coast-ura-jun26",
+          "locator": "Paragraphs 4–5, earlier schedule; paragraphs 11–12, prerequisites for main reclamation"
+        },
+        {
+          "source_id": "ura-long-island",
+          "locator": "“Preparatory works for Long Island to be carried out in phases from January 2027”"
+        }
+      ],
+      "phase": "Planning status on 1 December 2026",
+      "limitations": "June’s end-2026 start forecast has been superseded. Completion of the Games is a sequencing condition for the eastern phase, not a fixed construction start date. The current shoreline continues to exist."
+    },
+    {
+      "claim_id": "coast-areas",
+      "project_id": "coast",
+      "statement": "June’s announcement described approximately 570 hectares of preparatory work area west of Bedok Jetty and 155 hectares east. Together they cover about 725 hectares of working area. URA describes the offshore concept as about 800 hectares of potential reclaimed land.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "coast-ura-jun26",
+          "locator": "Paragraphs 4–5, phase sizes, and paragraph 11, future land profile"
+        },
+        {
+          "source_id": "ura-long-island",
+          "locator": "Opening paragraph, about 800 hectares of proposed land; preparatory works section, purpose and boundaries"
+        }
+      ],
+      "phase": "Interpreting area figures",
+      "limitations": "725 ha is arithmetic on two approximate work-area figures. Neither polygon is the future shoreline. The 800 ha is the concept’s approximate land area, not land delivered or a reservoir area. The figures must not be added."
+    },
+    {
+      "claim_id": "coast-works",
+      "project_id": "coast",
+      "statement": "The announced preparatory sequence begins with removal of seabed obstructions and continues with temporary sand bunds and sand infilling. A bund contains fill. A silt screen helps contain suspended sediment during work. The two have different functions from a future line of coastal protection.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraph 5, removal, temporary bunds, infilling and demarcation"
+        },
+        {
+          "source_id": "coast-ura-jun26",
+          "locator": "Paragraph 3, planned elements; paragraph 8(c), silt screens for sediment plumes; paragraph 11, work area and final profile"
+        },
+        {
+          "source_id": "coast-bund-method",
+          "locator": "Printed p. 18, account of bunds around a filling area; Fig. 3.1(b–c), printed pp. 134–135, control of fill distribution. General function only."
+        }
+      ],
+      "phase": "Temporary marine works drawing key",
+      "limitations": "Shapes, depths, float spacing, material volumes, position and seabed profile are unverified. An original cutaway explains temporary roles. The study outcome and the proposed permanent defence have separately labelled dates."
+    },
+    {
+      "claim_id": "coast-environment",
+      "project_id": "coast",
+      "statement": "Environmental Study Part 1 covered the preparatory works. Agencies identified possible local sediment effects on nearby corals and seagrass and disruption to sea sports. Measures include silt screens, monitoring and phased works. Beaches and paths are intended to remain accessible. Part 2 assesses the future main reclamation.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "coast-ura-jun26",
+          "locator": "Paragraphs 6–9, beach/path access, sediment, nearby habitats, sea sports and environmental monitoring"
+        },
+        {
+          "source_id": "coast-ura-technical",
+          "locator": "“Environmental Study (Part 2) for reclamation works” and “Environmental Study (Part 1) for preparatory works”"
+        },
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraphs 6–8 and footnote 2, access, monitoring and September release"
+        }
+      ],
+      "phase": "Environmental scrutiny, recreation and access",
+      "limitations": "The final preparatory study and responses were published on 16 September 2026. Expected effects and announced measures do not establish measured future outcomes, permanent habitat gains, or unrestricted sports access."
+    },
+    {
+      "claim_id": "coast-habitat",
+      "project_id": "coast",
+      "statement": "Participants suggested habitat features and recreational uses. Nature Society Singapore separately proposed incorporating coral and mangrove habitat into the future edge. These ideas offer design questions about water access and habitat conditions.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "coast-ura-mar26",
+          "locator": "Paragraphs 3–4, suggestions and feasibility work"
+        },
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraph 2 and Annex A, aspirations for beaches and nature-based solutions"
+        },
+        {
+          "source_id": "coast-nss-proposal",
+          "locator": "Publications index, “NSS Long Island Proposal”, printed pp. 2–5, authors’ own proposal and diagrams"
+        }
+      ],
+      "phase": "Stakeholder proposals and civic alternatives",
+      "limitations": "The society speaks for its own submission. Neither its conceptual drawing nor a potential habitat benefit is an accepted design, mitigation credit or measured outcome. No stakeholder drawing is reproduced."
+    },
+    {
+      "claim_id": "coast-climate",
+      "project_id": "coast",
+      "statement": "At the Sultan Shoal tide gauge, V3 projects a 0.85 m median rise in relative mean sea level by 2100 under the very high emissions scenario SSP5-8.5, with a likely range of 0.66–1.15 m. The reference period is 1995–2014. Under SSP1-2.6, the median there is 0.51 m and the likely range is 0.34–0.74 m.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "coast-v3-sea",
+          "locator": "Amended chapter 12, Table 12.3, Sultan Shoal row, 2100 columns, and §12.5.3.1 discussion (chapter PDF p. 31). Compare Table 12.4, Total row (PDF p. 34), and the opening Summary."
+        },
+        {
+          "source_id": "coast-nea-v3",
+          "locator": "5 January 2024 release, Annex A, “Increase in mean sea level (m)”, cross-location summary by emissions scenario. Station-specific values come from Table 12.3."
+        }
+      ],
+      "phase": "Climate evidence behind the planning question",
+      "limitations": "Sultan Shoal is one of six Singapore tide gauges. Table 12.3 and its adjoining discussion supply the stated likely ranges. Table 12.4 gives the same medians but prints 0.66–1.13 m for SSP5-8.5 and 0.35–0.73 m for SSP1-2.6. The chapter Summary gives 1.24 m as the high-scenario upper endpoint for 2100. NEA’s launch release summarises the stations collectively. These mean changes do not give a 2050 water level, East Coast flood depth or a design height."
+    },
+    {
+      "claim_id": "coast-drawing",
+      "project_id": "coast",
+      "statement": "A movable water surface and changing flow arrow can show why the same gate behaves differently when the sea stands higher. A second section can separate the temporary bund and silt screen from a generic, proposed offshore defence and reservoir.",
+      "accuracy_class": "schematic",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "pub-barrage",
+          "locator": "“Flood Control”, water routes during heavy rain"
+        },
+        {
+          "source_id": "ura-long-island",
+          "locator": "“How will Long Island protect the East Coast?”"
+        },
+        {
+          "source_id": "coast-ura-jun26",
+          "locator": "Paragraphs 3, 8(c), 11–12, temporary elements and status"
+        }
+      ],
+      "phase": "Drawing key, separate settings and scales",
+      "limitations": "Geometry, water bars, selected number of illustrated outlets, foliage, gauges, routes and markers are original and illustrative. Use clear source and scenario labels. No agency figure, measured flood map or engineering simulation is reproduced."
+    },
+    {
+      "claim_id": "coast-future",
+      "project_id": "coast",
+      "statement": "At a 2050 teaching horizon a visitor can weigh access to the water and space for coastal habitats while deciding how to accommodate drainage under a higher sea. The agency studies and public suggestions frame that question.",
+      "accuracy_class": "envisioned",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "coast-ura-nov26",
+          "locator": "Paragraphs 2–3 and Annex A, recreation and connectivity topics"
+        },
+        {
+          "source_id": "coast-ura-jun26",
+          "locator": "Paragraphs 11–13, undecided profile, further study and multi-decade horizon"
+        },
+        {
+          "source_id": "pub-coastal-studies",
+          "locator": "Coastal-Inland Flood Model and consideration of tailored solutions"
+        }
+      ],
+      "phase": "2050 envisioned choice",
+      "limitations": "The year is an editorial scenario. Any resulting section illustrates the selected trade-off. No official 2050 operating date, specific shoreline, habitat success, avoided flood depth, permanent beach access or inundation map is asserted."
+    }
+  ]
+}

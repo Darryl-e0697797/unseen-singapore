@@ -1,0 +1,389 @@
+{
+  "modelBytes": 494952,
+  "packedModelBytes": 113525,
+  "modelSha256": "2f07d7cf0b0ec36bb46bc666620dc601e84ee474f2f0122bb59c79144f02b24e",
+  "buildId": "h9cj09gSbvuW7AEztsbV0",
+  "machine": "Apple M4 Pro / arm64",
+  "browser": "158.0.8127.88",
+  "conditions": "One cold desktop Chromium CDP sample on localhost. Cache disabled, 1.6 Mbps down, 750 Kbps up, 150 ms latency. Dedicated-worker throttling not independently verified. JS bytes recompressed with gzip. Pre-entry script bytes include the map.",
+  "viewport": "1440 × 1000",
+  "usefulTextMs": 5013,
+  "controlsReadyMs": 5015,
+  "modelReadyMs": 5175,
+  "modelRequestsBeforeEntry": 0,
+  "preEntryJsGzipBytes": 654555,
+  "requestedJsGzipBytes": 1100497,
+  "highPeaks": {
+    "calls": 31,
+    "triangles": 18260
+  },
+  "lowPeaks": {
+    "calls": 19,
+    "triangles": 9444
+  },
+  "variants": [
+    {
+      "quality": "full",
+      "view": "Bay skyline",
+      "calls": 29,
+      "triangles": 18260
+    },
+    {
+      "quality": "full",
+      "view": "Roof portion 1",
+      "calls": 31,
+      "triangles": 18260
+    },
+    {
+      "quality": "full",
+      "view": "Roof portion 2",
+      "calls": 30,
+      "triangles": 18260
+    },
+    {
+      "quality": "full",
+      "view": "Roof portion 3",
+      "calls": 30,
+      "triangles": 18260
+    },
+    {
+      "quality": "full",
+      "view": "Roof portion 4",
+      "calls": 30,
+      "triangles": 18260
+    },
+    {
+      "quality": "full",
+      "view": "Roof portion 5",
+      "calls": 30,
+      "triangles": 18260
+    },
+    {
+      "quality": "full",
+      "view": "Bridge bearing at rest",
+      "calls": 11,
+      "triangles": 1282
+    },
+    {
+      "quality": "full",
+      "view": "Bridge bearing shifted",
+      "calls": 11,
+      "triangles": 1282
+    },
+    {
+      "quality": "full",
+      "view": "Pool joint at rest",
+      "calls": 13,
+      "triangles": 1318
+    },
+    {
+      "quality": "full",
+      "view": "Pool joint shifted",
+      "calls": 13,
+      "triangles": 1318
+    },
+    {
+      "quality": "full",
+      "view": "Steel section on the ground",
+      "calls": 26,
+      "triangles": 14480
+    },
+    {
+      "quality": "full",
+      "view": "Steel section aloft",
+      "calls": 26,
+      "triangles": 14480
+    },
+    {
+      "quality": "full",
+      "view": "Workshop sample still",
+      "calls": 11,
+      "triangles": 2148
+    },
+    {
+      "quality": "full",
+      "view": "Workshop sample moving",
+      "calls": 11,
+      "triangles": 2148
+    },
+    {
+      "quality": "full",
+      "view": "Pool at the overflow rim",
+      "calls": 8,
+      "triangles": 592
+    },
+    {
+      "quality": "full",
+      "view": "Pool edge and supports",
+      "calls": 10,
+      "triangles": 4510
+    },
+    {
+      "quality": "full",
+      "view": "Teach-back: the bearing",
+      "calls": 13,
+      "triangles": 1282
+    },
+    {
+      "quality": "full",
+      "view": "Teach-back: the water seal",
+      "calls": 14,
+      "triangles": 1318
+    },
+    {
+      "quality": "low",
+      "view": "Bay skyline",
+      "calls": 17,
+      "triangles": 9444
+    },
+    {
+      "quality": "low",
+      "view": "Roof portion 1",
+      "calls": 19,
+      "triangles": 9444
+    },
+    {
+      "quality": "low",
+      "view": "Roof portion 2",
+      "calls": 18,
+      "triangles": 9444
+    },
+    {
+      "quality": "low",
+      "view": "Roof portion 3",
+      "calls": 18,
+      "triangles": 9444
+    },
+    {
+      "quality": "low",
+      "view": "Roof portion 4",
+      "calls": 18,
+      "triangles": 9444
+    },
+    {
+      "quality": "low",
+      "view": "Roof portion 5",
+      "calls": 18,
+      "triangles": 9444
+    },
+    {
+      "quality": "low",
+      "view": "Bridge bearing at rest",
+      "calls": 8,
+      "triangles": 682
+    },
+    {
+      "quality": "low",
+      "view": "Bridge bearing shifted",
+      "calls": 8,
+      "triangles": 682
+    },
+    {
+      "quality": "low",
+      "view": "Pool joint at rest",
+      "calls": 9,
+      "triangles": 766
+    },
+    {
+      "quality": "low",
+      "view": "Pool joint shifted",
+      "calls": 9,
+      "triangles": 766
+    },
+    {
+      "quality": "low",
+      "view": "Steel section on the ground",
+      "calls": 15,
+      "triangles": 7572
+    },
+    {
+      "quality": "low",
+      "view": "Steel section aloft",
+      "calls": 15,
+      "triangles": 7572
+    },
+    {
+      "quality": "low",
+      "view": "Workshop sample still",
+      "calls": 7,
+      "triangles": 1156
+    },
+    {
+      "quality": "low",
+      "view": "Workshop sample moving",
+      "calls": 7,
+      "triangles": 1156
+    },
+    {
+      "quality": "low",
+      "view": "Pool at the overflow rim",
+      "calls": 6,
+      "triangles": 352
+    },
+    {
+      "quality": "low",
+      "view": "Pool edge and supports",
+      "calls": 8,
+      "triangles": 2314
+    },
+    {
+      "quality": "low",
+      "view": "Teach-back: the bearing",
+      "calls": 10,
+      "triangles": 682
+    },
+    {
+      "quality": "low",
+      "view": "Teach-back: the water seal",
+      "calls": 10,
+      "triangles": 766
+    }
+  ],
+  "orbit": [
+    {
+      "quality": "full",
+      "samples": 39,
+      "medianBrowserIntervalMs": 16.69999999999891,
+      "p95BrowserIntervalMs": 16.80000000000109,
+      "webglDrawFrames": 20,
+      "webglDrawCalls": 600,
+      "medianSubmissionIntervalMs": 33.30000000000109,
+      "p95SubmissionIntervalMs": 33.400000000001455
+    },
+    {
+      "quality": "low",
+      "samples": 39,
+      "medianBrowserIntervalMs": 16.69999999999709,
+      "p95BrowserIntervalMs": 16.799999999999272,
+      "webglDrawFrames": 22,
+      "webglDrawCalls": 396,
+      "medianSubmissionIntervalMs": 33.29999999999927,
+      "p95SubmissionIntervalMs": 33.400000000001455
+    }
+  ],
+  "errors": [],
+  "unmeasured": [
+    "Physical phone",
+    "Ordinary integrated-GPU laptop",
+    "Active GPU memory",
+    "Minimum critical JS subset of the desktop atlas"
+  ],
+  "desktopReadingGatewayMs": 199,
+  "firstContentfulPaintMs": 472,
+  "modelDownloads": [
+    {
+      "path": "/models/world-mbs.glb.pack.gz",
+      "bytes": 113525,
+      "sha256": "90095025df5b8c4b09a14c3f4830805a39a7d29e028df592bb68dc4527889214"
+    }
+  ],
+  "graphicsRenderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+  "measurementNotes": {
+    "desktopReadingGatewayMs": "First visible server-rendered introduction, timed from navigation.",
+    "usefulTextMs": "First visible hydrated atlas overview heading, timed from navigation.",
+    "controlsReadyMs": "Atlas reports interactive controls, timed from navigation.",
+    "modelReadyMs": "Entry click until the GLB is attached to the teaching scene.",
+    "requestedJsGzipBytes": "All observed page JS responses, counted once per URL and recompressed with gzip, including the reading gateway, map and exhibit. Worker sources are outside this page-response measure.",
+    "variants": "Post-render Three.js gl.info.render counts for the drawn frame, including labels and plinth. Geometry totals in a GLB are a separate measure.",
+    "orbit": "650 ms active drag sample per quality. Browser intervals are requestAnimationFrame ticks. Submission intervals are the browser frames in which actual WebGL2 drawing calls were issued to the exhibit canvas. GPU presentation time is unmeasured."
+  },
+  "mobileReadingGateway": {
+    "viewport": "390 × 844, emulated touch",
+    "usefulTextMs": 193,
+    "scripts": 8,
+    "requestedJsGzipBytes": 136688,
+    "fetchedModels": 0
+  },
+  "mobileReadingStory": {
+    "viewport": "390 × 844, emulated touch",
+    "gatewayToLinkMs": 209,
+    "openedStoryMs": 379,
+    "firstWorkingStopMs": 1593,
+    "firstStopTaps": 6,
+    "requestedJsGzipBytes": 166277,
+    "uniqueScriptCount": 10,
+    "modelRequests": 0,
+    "description": "One cold same-origin journey from the gateway link to the MBS reading chapter. Includes JavaScript for its actual two-state artwork at the bridge and pool. Each page JavaScript URL counted once and gzip recompressed. Excludes video and map."
+  },
+  "ordinaryMotionOrbit": {
+    "buildId": "h9cj09gSbvuW7AEztsbV0",
+    "browser": "158.0.8127.88",
+    "motionPreference": "no-preference",
+    "setup": "Warm skyline after the camera settles, on the same host. A two-second CDP drag requests 240 mouse or touch moves. Full desktop at 1440 × 1000 and low 390 × 844 touch emulation.",
+    "method": "Trusted pointermove deliveries on canvas and frames issuing WebGL draw calls between first and last delivery. Hardware GPU presentation intervals and a physical phone are unmeasured.",
+    "observations": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "quality": "full",
+        "input": "mouse",
+        "rendererDpr": 1,
+        "deliveredPointermoves": 232,
+        "coalescedPointerSamples": 234,
+        "observedDragMs": 1991,
+        "deliveredPointerIntervals": {
+          "n": 231,
+          "medianMs": 8.3,
+          "p95Ms": 16.8
+        },
+        "browserFrameIntervals": {
+          "n": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.7
+        },
+        "webglDrawFrames": 120,
+        "webglDrawCalls": 3480,
+        "webglSubmissionIntervals": {
+          "n": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.7
+        },
+        "meanDrawFramesPerSecond": 60.3,
+        "initialCamera": "-19.98,57.00,67.00",
+        "finalCamera": "-14.18,58.46,-67.78"
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "quality": "low",
+        "input": "emulated touch",
+        "rendererDpr": 1,
+        "deliveredPointermoves": 221,
+        "coalescedPointerSamples": 240,
+        "observedDragMs": 1999,
+        "deliveredPointerIntervals": {
+          "n": 220,
+          "medianMs": 14.5,
+          "p95Ms": 17
+        },
+        "browserFrameIntervals": {
+          "n": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.8
+        },
+        "webglDrawFrames": 120,
+        "webglDrawCalls": 2040,
+        "webglSubmissionIntervals": {
+          "n": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.8
+        },
+        "meanDrawFramesPerSecond": 60,
+        "initialCamera": "-19.98,57.00,67.00",
+        "finalCamera": "-5.05,58.60,-69.28"
+      }
+    ]
+  },
+  "assetBreakdown": {
+    "authoredMeshes": 35,
+    "authoredTriangularFaces": 14880,
+    "embeddedImages": 0,
+    "declaredTextures": 0,
+    "decodedModelTextureBytes": 0,
+    "description": "This accounting covers texture assets defined in the served MBS GLB. Browser framebuffer, atlas resources and active GPU memory require separate instrumentation."
+  }
+}

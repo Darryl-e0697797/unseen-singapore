@@ -16,7 +16,7 @@ await page.getByRole('heading', { name: 'Singapore. Look closer.' }).waitFor({ t
 const usefulTextMs = Math.round(performance.now() - start);
 await page.locator('main[data-interactive=true]').waitFor({ timeout: 60000 });
 const controlsReadyMs = Math.round(performance.now() - start);
-await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
 const enter = performance.now();
 await page.locator('.catalog-list>button').filter({ hasText: 'Reclamation & the polder' }).click();
 await page.waitForFunction(() => document.querySelector('.world-canvas canvas')?.dataset.modelLoaded === 'reclamation', undefined, { timeout: 60000 });

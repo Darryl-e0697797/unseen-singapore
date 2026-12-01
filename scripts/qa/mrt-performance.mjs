@@ -26,7 +26,7 @@ const before = await page.evaluate(
     performance.getEntriesByType('resource').filter((r) => r.name.includes('world-mrt.glb')).length,
 );
 const enter = performance.now();
-await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
 await page.locator('.catalog-list>button').filter({ hasText: 'MRT' }).click();
 const canvas = page.locator('.world-canvas canvas');
 await page.waitForFunction(

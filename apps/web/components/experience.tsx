@@ -74,7 +74,7 @@ function Orientation() {
     </div>
   );
 }
-export default function Experience() {
+export default function Experience({ detailedCount, simplifiedCount, reviewCount }: { detailedCount: number; simplifiedCount: number; reviewCount: number }) {
   const [scene, setScene] = useState(initialScene),
     [answer, setAnswer] = useState<Answer>(welcome),
     [question, setQuestion] = useState(''),
@@ -166,11 +166,11 @@ export default function Experience() {
             </h1>
           </div>
           <p className="intro-copy">
-            From a first underground cutaway to a national engineering atlas: nine interactive exhibits, five detailed construction journeys, and five eras of Singapore’s story.
+            Follow five eras of Singapore’s engineering story, from a single underground cutaway to {detailedCount + simplifiedCount + reviewCount} interactive exhibits.
           </p>
         </section>
         <section className="portfolio-progress" aria-label="Project development and current experience">
-          <div><span className="eyebrow">THE CURRENT EXPERIENCE</span><h2>One island. Nine ways in.</h2><p>5 Detailed · 4 Simplified. Start on the map, enter an engineering environment, and discover why each structure exists.</p><Link href="/explore/">Explore the 3D world ↗</Link></div>
+          <div><span className="eyebrow">THE CURRENT EXPERIENCE</span><h2>Explore the engineering atlas.</h2><p>{detailedCount} Detailed · {simplifiedCount} Simplified{reviewCount > 0 && ` · ${reviewCount} In review`}. Start on the map, enter an engineering environment, and discover why each structure exists.</p><Link href="/explore/">Explore the 3D world ↗</Link></div>
           <div><span className="eyebrow">WHAT HAS GROWN</span><h2>Built to explain.</h2><p>Numbered drawing keys, guided camera views, construction playback, interactive mechanisms, source-linked explanations and clear return navigation.</p></div>
           <div><span className="eyebrow">HOW IT WAS MADE</span><h2>Research to interaction.</h2><p>Human direction and review, with Astra assisting research, code, reproducible Blender authoring and testing. The in-app guide is authored; it is not a live AI service.</p><a href="https://github.com/Darryl-e0697797/unseen-singapore" target="_blank" rel="noreferrer">View the open-source project ↗</a></div>
         </section>
@@ -421,10 +421,10 @@ export default function Experience() {
             </p>
           </div>
           <div>
-            <span className="eyebrow">FIVE DETAILED EXHIBITS</span>
+            <span className="eyebrow">{detailedCount} DETAILED EXHIBITS</span>
             <h3>From tunnels to a new coastline.</h3>
             <p>
-              Explore DTSS, Tuas Port, MRT & underground construction, Marina Barrage and Pulau Tekong. Four simplified exhibits introduce NEWater, Jurong Rock Caverns, power tunnels and coastal resilience.
+              Follow a tunnel beneath the city, walk through the rock cutaway beneath Jurong Island, or see how a dike and pumps keep land dry on Pulau Tekong.
             </p>
           </div>
           <div>

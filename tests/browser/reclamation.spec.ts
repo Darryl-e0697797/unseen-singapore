@@ -6,7 +6,7 @@ async function enter(page: import('@playwright/test').Page) {
     await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
   }
   await expect(page.locator('.reclamation-map-marker')).toHaveCount(0);
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page
     .locator('.catalog-list>button')
     .filter({ hasText: 'Reclamation & the polder' })
@@ -100,7 +100,7 @@ for (const failure of ['asset', 'webgl'])
     await page.getByText('Try the full experience on this device', { exact: true }).click();
     await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
   }
-    await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+    await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
     await page
       .locator('.catalog-list>button')
       .filter({ hasText: 'Reclamation & the polder' })

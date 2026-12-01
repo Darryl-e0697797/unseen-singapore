@@ -1,9 +1,8 @@
-import { projects, type Project } from '@unseen/world';
-import progress from '../../../../content/workflow/progress.json';
+import type { Project, ProjectId } from '@unseen/world';
 
-export function hasDetailedDemo(project: Project) {
-  return progress.projects.some((p) => p.project_id === project.project_id && p.stage === 'accepted') &&
-    (project.project_id === 'dtss' || Boolean(project.detailed_exhibit));
+export type CatalogueProps = { detailedIds: readonly ProjectId[]; reviewIds: readonly ProjectId[] };
+
+export function demoLabel(project: Project, detailedIds: readonly ProjectId[], reviewIds: readonly ProjectId[]) {
+  if (reviewIds.includes(project.project_id)) return 'In review';
+  return detailedIds.includes(project.project_id) ? 'Detailed' : 'Simplified';
 }
-export const detailedDemoCount = projects.filter(hasDetailedDemo).length;
-export const demoLabel = (project: Project) => hasDetailedDemo(project) ? 'Detailed' : 'Simplified';

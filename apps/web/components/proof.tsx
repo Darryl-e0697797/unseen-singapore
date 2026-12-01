@@ -3,8 +3,9 @@ import { Suspense, useState, useEffect } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls, useGLTF } from '@react-three/drei';
 import { SceneBoundary } from './scene-boundary';
+import { sitePath } from './site-path';
 function Model({ select, loaded }: { select: () => void; loaded: () => void }) {
-  const { scene } = useGLTF('/models/dtss-section.glb');
+  const { scene } = useGLTF(sitePath('/models/dtss-section.glb'));
   useEffect(() => loaded(), [loaded]);
   return <primitive object={scene} onClick={select} />;
 }

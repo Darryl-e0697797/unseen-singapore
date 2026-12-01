@@ -480,60 +480,69 @@
       1500
     ],
     "color": "#72bcd5",
-    "current_status": "Operating treatment and reuse systems",
+    "current_status": "Operating water reuse systems \u00b7 third Changi factory under construction",
     "metric": {
       "value": "2000 \u2192 2003",
       "label": "Demonstration to first factories"
     },
-    "summary": "A technology had to become reliable, affordable and trusted before it could become a national water source.",
+    "summary": "Follow treated water through three barriers. Then see why a chipmaker and a household receive it by different routes, and how Changi put a factory on a roof.",
     "source_ids": [
       "pub-newater",
-      "pub-newater-innovation",
-      "pub-history"
+      "newater-opening-2003",
+      "newater-changi-opening",
+      "newater-annual-2026",
+      "newater-ro-streams",
+      "pub-newater-innovation"
     ],
     "model_file": "/models/world-newater.glb",
     "accuracy_class": "schematic",
-    "location_note": "Approximate thematic marker; model scale and placement are exaggerated. Not a survey location or underground alignment.",
+    "location_note": "Eastern Singapore district context. The treatment train, two destination routes and rooftop example use separate schematic scales.",
     "chapters": [
       {
         "title": "Why revisit an old idea?",
-        "body": "PUB\u2019s account traces reclaimed-water research to the 1970s. Early feasibility was limited by cost and reliability. Improved membrane performance led to a fresh assessment in 1998 and a full-scale demonstration plant in 2000.",
+        "body": "Cost and reliability held back the early scheme. PUB revisited membrane treatment in 1998. A Bedok demonstration plant followed in 2000, with a two-year water-quality assessment and expert review.",
         "source_ids": [
-          "pub-newater"
+          "pub-newater",
+          "newater-decision-2002"
         ],
         "kind": "documented"
       },
       {
-        "title": "Three barriers, distinct jobs",
-        "body": "Conventional NEWater purification uses microfiltration or ultrafiltration, reverse osmosis, then ultraviolet disinfection. It starts with treated used water. The exhibit separates each barrier; deep-tunnel conveyance is not itself purification.",
+        "title": "What each barrier does",
+        "body": "A first membrane holds suspended material. Reverse osmosis separates product water from concentrate. UV light then inactivates remaining microorganisms. These jobs begin after upstream reclamation.",
         "source_ids": [
-          "pub-newater"
+          "pub-newater",
+          "newater-ro-streams"
         ],
         "kind": "documented"
       },
       {
-        "title": "Pilot, validate, then scale",
-        "body": "The first Bedok and Kranji factories were commissioned in February 2003. The story should show the demonstration and validation stage before the production-scale facility, rather than implying a technology jumps straight from invention into the national system.",
+        "title": "Two routes to users",
+        "body": "Industrial users such as chipmakers receive NEWater through a dedicated network. In dry periods, a reservoir can receive a top-up. The blend goes through a waterworks before reaching homes.",
         "source_ids": [
-          "pub-history"
+          "pub-newater",
+          "newater-opening-2003"
         ],
         "kind": "documented"
       },
       {
-        "title": "Innovation continues after launch",
-        "body": "PUB describes membrane bioreactors combining processes and later exploration of flow-reversal technology to improve reverse-osmosis recovery. The technology path is ongoing; an improvement reported in a trial is not automatically present at every plant.",
+        "title": "Building up at Changi",
+        "body": "The reclamation plant was planned to support further treatment on its roof. Sembcorp\u2019s first phase operated in 2009. Its completed plant officially opened in May 2010. The footprint serves both processes.",
         "source_ids": [
-          "pub-newater-innovation"
+          "newater-changi-award",
+          "newater-changi-opening"
         ],
         "kind": "documented"
       },
       {
-        "title": "The simple purpose, and the trade-offs",
-        "body": "Reuse makes a previously discarded stream useful again. A full engineering appraisal also asks about energy, membrane fouling, recovery, residuals and quality assurance. These are analysis topics; this exhibit does not calculate plant performance or certify water quality.",
+        "title": "Renewing the system",
+        "body": "Bedok\u2019s factory and visitor centre closed in July 2024. The third Changi factory had entered construction by March 2026, with completion scheduled in 2028. Its design takes filtered water from upstream membrane bioreactors.",
         "source_ids": [
-          "pub-newater-innovation"
+          "newater-bedok",
+          "newater-supply-2026",
+          "newater-annual-2026"
         ],
-        "kind": "interpretation"
+        "kind": "documented"
       }
     ],
     "stages": [
@@ -561,21 +570,69 @@
     "events": [
       {
         "year": 1998,
-        "title": "Membrane reassessment team formed",
+        "title": "PUB reopens the membrane study",
         "source_id": "pub-newater",
         "target": false
       },
       {
         "year": 2000,
-        "title": "Demonstration plant",
+        "title": "Bedok demonstration plant",
+        "source_id": "newater-study",
+        "target": false
+      },
+      {
+        "year": 2002,
+        "title": "NEWater introduced at National Day",
         "source_id": "pub-newater",
         "target": false
       },
       {
-        "year": 2003,
-        "title": "First factories commissioned",
-        "source_id": "pub-history",
+        "year": 2002,
+        "title": "Decision to introduce NEWater indirectly through reservoirs",
+        "source_id": "newater-decision-2002",
         "target": false
+      },
+      {
+        "year": 2003,
+        "title": "Bedok and Kranji officially open. Reservoir introduction begins",
+        "source_id": "newater-opening-2003",
+        "target": false
+      },
+      {
+        "year": 2008,
+        "title": "Sembcorp Changi contract awarded",
+        "source_id": "newater-changi-award",
+        "target": false
+      },
+      {
+        "year": 2009,
+        "title": "First rooftop increment in service",
+        "source_id": "newater-changi-opening",
+        "target": false
+      },
+      {
+        "year": 2010,
+        "title": "Sembcorp Changi plant officially opens at full design capacity",
+        "source_id": "newater-changi-opening",
+        "target": false
+      },
+      {
+        "year": 2024,
+        "title": "Bedok factory and visitor centre close",
+        "source_id": "pub-newater-innovation",
+        "target": false
+      },
+      {
+        "year": 2026,
+        "title": "Construction of Changi NEWater Factory 3 confirmed",
+        "source_id": "newater-supply-2026",
+        "target": false
+      },
+      {
+        "year": 2028,
+        "title": "Scheduled completion of Changi NEWater Factory 3",
+        "source_id": "newater-annual-2026",
+        "target": true
       }
     ],
     "snapshots": [
@@ -605,10 +662,11 @@
       },
       {
         "year": 2026,
-        "status": "operating",
-        "summary": "NEWater is an operating part of the water loop.",
+        "status": "mixed",
+        "summary": "PUB reported four operating factories in FY2025/26. Changi NEWater Factory 3 is under construction and scheduled for completion in 2028.",
         "source_ids": [
-          "pub-newater"
+          "newater-annual-2026",
+          "newater-supply-2026"
         ]
       },
       {
@@ -928,7 +986,7 @@
       7500
     ],
     "color": "#d6bd8b",
-    "current_status": "Studies underway \u00b7 preparatory works planned",
+    "current_status": "Land investigations underway \u00b7 marine preparation scheduled",
     "metric": {
       "value": "2050 \u2260 deadline",
       "label": "A planning lens, not a promised completion"
@@ -936,6 +994,7 @@
     "summary": "A coastal line of defence must also account for rainwater, existing uses and future adaptation.",
     "source_ids": [
       "ura-long-island",
+      "coast-ura-nov26",
       "pub-coastal",
       "pub-coastal-studies"
     ],
@@ -969,9 +1028,9 @@
       },
       {
         "title": "What is actually happening in 2026?",
-        "body": "URA\u2019s September 2026 page schedules first preparatory works from end-2026, west of Bedok Jetty. Preparatory work is explicitly different from the main reclamation and its area is not the eventual island profile. As of this research date it is planned, not already completed.",
+        "body": "Land investigations began at East Coast Park in September 2026. On 17 November, URA announced that marine preparatory works west of Bedok Jetty are scheduled from January 2027. The eastern phase follows the 2029 Southeast Asian Games. Studies of the main reclamation and future shoreline continue.",
         "source_ids": [
-          "ura-long-island"
+          "coast-ura-nov26"
         ],
         "kind": "documented"
       },
@@ -1027,8 +1086,14 @@
       },
       {
         "year": 2026,
-        "title": "First preparatory works planned from year end",
-        "source_id": "ura-long-island",
+        "title": "Land investigations begin at East Coast Park in September",
+        "source_id": "coast-ura-nov26",
+        "target": false
+      },
+      {
+        "year": 2027,
+        "title": "First marine preparatory works west of Bedok Jetty scheduled from January",
+        "source_id": "coast-ura-nov26",
         "target": true
       }
     ],
@@ -1060,9 +1125,9 @@
       {
         "year": 2026,
         "status": "planning",
-        "summary": "Studies underway; preparatory works scheduled from end-2026.",
+        "summary": "Land investigations are underway. Marine preparatory works west of Bedok Jetty are scheduled from January 2027.",
         "source_ids": [
-          "ura-long-island"
+          "coast-ura-nov26"
         ]
       },
       {
@@ -1087,10 +1152,10 @@
     "color": "#a7afd1",
     "current_status": "Commercial underground storage",
     "metric": {
-      "value": "150 m",
-      "label": "Depth below ground reported by JTC"
+      "value": "\u224860 ha",
+      "label": "Surface land saved across the completed facility"
     },
-    "summary": "A different answer to land scarcity: move a major storage function into deep rock.",
+    "summary": "Storing liquid hydrocarbons in rock freed industrial land on Jurong Island. Explore what engineers learned from the ground and where some excavated rock went next.",
     "source_ids": [
       "jtc-caverns",
       "jtc-engineering",
@@ -1102,7 +1167,7 @@
     "chapters": [
       {
         "title": "Why go beneath the seabed?",
-        "body": "JTC describes underground liquid-hydrocarbon storage beneath Jurong Island, with capacity of 1.47 million cubic metres. It reports approximately 60 hectares of surface land saved for other uses. This is a storage facility, not a public underground city.",
+        "body": "JTC reports a facility-wide capacity of up to 1.47 million cubic metres and about 60 hectares of surface land saved. One number measures volume and the other measures land.",
         "source_ids": [
           "jtc-caverns"
         ],
@@ -1110,7 +1175,7 @@
       },
       {
         "title": "A project measured in planning years",
-        "body": "JTC\u2019s engineering account describes a 15-year programme: six years of planning/design and nine of construction, with the first two caverns operational in 2014. The extraordinary part is the sequence of risk reduction before usable storage existed.",
+        "body": "JTC dates conceptual planning to 2001. The first two caverns were operating at the 2014 opening. The final three were completed in 2017.",
         "source_ids": [
           "jtc-engineering"
         ],
@@ -1118,7 +1183,7 @@
       },
       {
         "title": "The rock is part of the system",
-        "body": "The engineering presentation documents access shafts, cavern spaces and supporting works. The original model shows a rock envelope and a cavern void as different objects so the viewer can examine their relationship. It is not a reconstruction of an operational layout.",
+        "body": "The project engineer describes how groundwater pressure around the chamber helps contain the stored liquid. A separate support patch in the teaching model shows how exposed rock can be stabilised.",
         "source_ids": [
           "jtc-cavern-paper"
         ],
@@ -1165,8 +1230,32 @@
     ],
     "events": [
       {
+        "year": 2001,
+        "title": "Conceptual planning and design",
+        "source_id": "jtc-engineering",
+        "target": false
+      },
+      {
+        "year": 2007,
+        "title": "Groundbreaking",
+        "source_id": "jtc-cavern-paper",
+        "target": false
+      },
+      {
+        "year": 2009,
+        "title": "Main underground works begin",
+        "source_id": "jtc-cavern-paper",
+        "target": false
+      },
+      {
         "year": 2014,
         "title": "First two caverns operational",
+        "source_id": "jtc-engineering",
+        "target": false
+      },
+      {
+        "year": 2017,
+        "title": "Final three caverns completed",
         "source_id": "jtc-engineering",
         "target": false
       }
@@ -1190,8 +1279,8 @@
       },
       {
         "year": 2000,
-        "status": "pre-operation",
-        "summary": "Before first cavern operations in 2014; no completed facility is implied.",
+        "status": "pre-project",
+        "summary": "The main project had yet to begin. JTC dates conceptual planning and design to 2001.",
         "source_ids": [
           "jtc-engineering"
         ]
@@ -1207,7 +1296,7 @@
       {
         "year": 2050,
         "status": "scenario",
-        "summary": "Continued use is an illustrative future assumption, not a verified 2050 operating state.",
+        "summary": "The 2050 operating state remains unconfirmed. This view shows a geological reference.",
         "source_ids": [
           "jtc-caverns"
         ]
@@ -1217,68 +1306,74 @@
   {
     "project_id": "power",
     "title": "Transmission cable tunnels",
-    "short_title": "A serviceable spine for electricity",
+    "short_title": "What stays when the cable changes?",
     "theme": "Energy",
     "anchor": [
       -4500,
       -4500
     ],
     "color": "#cbad7b",
-    "current_status": "Underground transmission infrastructure",
+    "current_status": "Original tunnel programme in use · national expansion under study",
     "metric": {
       "value": "40 km",
-      "label": "Tunnel system reported complete in 2019"
+      "label": "Original tunnel project reported complete in 2019"
     },
-    "summary": "Long-lived underground space allows electricity assets to be renewed with fewer surface disruptions.",
+    "summary": "A cable eventually needs replacing. Singapore built permanent tunnels so that more of that work could take place below a busy street. Compare the civil structure with the electrical equipment inside.",
     "source_ids": [
-      "sp-tunnels",
+      "power-sp-2019",
       "sp-report",
-      "sp-protection"
+      "power-ema-plan"
     ],
     "model_file": "/models/world-power.glb",
     "accuracy_class": "schematic",
-    "location_note": "Approximate thematic marker; model scale and placement are exaggerated. Not a survey location or underground alignment.",
+    "location_note": "Island-wide thematic map. The street, tunnel bay and enlarged cable are original schematic drawings at separate scales.",
     "chapters": [
       {
-        "title": "Why a tunnel for cables?",
-        "body": "SP Group describes the tunnels as a way to install, repair, replace and upgrade transmission assets with less inconvenience at the surface. The civil space outlives individual cables, allowing network renewal to be planned differently.",
+        "title": "Why invest below the street?",
+        "kind": "documented",
+        "body": "A working space around transmission cables helps crews install and renew them with fewer repeat road openings. The original tunnel project was a civil investment intended to make later electrical work easier. URA also describes planned utility ducts as another way to reduce future digging.",
         "source_ids": [
-          "sp-tunnels"
-        ],
-        "kind": "documented"
+          "sp-report",
+          "power-ura-ducts"
+        ]
       },
       {
-        "title": "From construction to completed network",
-        "body": "An earlier SP account dates construction to 2012. Its FY2024/25 report confirms completion in 2019 of 40 kilometres of transmission tunnels. The later report resolves the earlier forward-looking schedule.",
+        "title": "How does the lined space take shape?",
+        "kind": "interpretation",
+        "body": "A cutterhead works at the ground face. Curved lining pieces fit together behind the machine to form a ring. The four-step teaching sequence combines public cable-project evidence with a Singapore tunnelling-method reference. The finished bay shows what the civil team hands over.",
         "source_ids": [
-          "sp-tunnels",
-          "sp-report"
-        ],
-        "kind": "documented"
+          "power-ew3",
+          "power-ground",
+          "lta-tbm"
+        ]
       },
       {
-        "title": "An underground working environment",
-        "body": "The exhibit separates a tunnel envelope, access shaft and cable racks. Its arrangement is original and intentionally generic: it contains no exact cable routes, substation connections or utility positions. It explains access for maintenance rather than claiming an as-built electrical design.",
+        "title": "What does each part carry?",
+        "kind": "interpretation",
+        "body": "A bracket supports the installed cable. Inside the enlarged specimen the conductor carries current, the insulation separates it electrically from its surroundings and the outer jacket protects it. Some intermediate cable layers are omitted to make these three jobs visible.",
         "source_ids": [
-          "sp-tunnels"
-        ],
-        "kind": "interpretation"
+          "sp-report",
+          "power-cable-specimen"
+        ]
       },
       {
-        "title": "Protection remains necessary",
-        "body": "SP\u2019s account of earthworks surveillance describes the need to detect and protect existing services around construction. Going underground does not remove the need for coordination and protection of other infrastructure.",
+        "title": "Two assets, different service lives",
+        "kind": "documented",
+        "body": "SP describes a design life of 120 years for the civil tunnels. A cable can be replaced within this reusable space. The example keeps the same lining and bracket so the visitor can see what changes in a renewal.",
         "source_ids": [
-          "sp-protection"
-        ],
-        "kind": "documented"
+          "sp-report",
+          "power-sp-2019"
+        ]
       },
       {
-        "title": "Planning across different asset lives",
-        "body": "A useful planning question is how long-lived civil infrastructure accommodates equipment replacement and evolving demand. That is an interpretation of SP\u2019s renewal rationale. Cable rating, thermal design, operating redundancy and exact inspection arrangements are outside this model.",
+        "title": "What do the dates and lengths measure?",
+        "kind": "documented",
+        "body": "SP’s reports date completion of the 40 km tunnel project to 2019. Seven circuits had been commissioned by FY2019/20. In October 2026 EMA put total national tunnel length at about 50 km and said a further expansion was under feasibility study. Tunnel length measures the passage itself. Cable length measures the electrical assets.",
         "source_ids": [
-          "sp-report"
-        ],
-        "kind": "interpretation"
+          "power-sp-2019",
+          "sp-report",
+          "power-ema-plan"
+        ]
       }
     ],
     "stages": [
@@ -1305,15 +1400,39 @@
     ],
     "events": [
       {
+        "year": 1953,
+        "title": "Pasir Panjang Power Station opens, decades before this programme",
+        "source_id": "power-ema-history",
+        "target": false
+      },
+      {
+        "year": 1963,
+        "title": "Rural electrification begins",
+        "source_id": "power-ema-history",
+        "target": false
+      },
+      {
         "year": 2012,
-        "title": "Tunnel construction starts",
-        "source_id": "sp-tunnels",
+        "title": "SP begins the transmission cable tunnel project",
+        "source_id": "power-sp-2019",
         "target": false
       },
       {
         "year": 2019,
-        "title": "40 km tunnel system complete",
+        "title": "SP reports completion of the original 40 km civil project",
         "source_id": "sp-report",
+        "target": false
+      },
+      {
+        "year": 2020,
+        "title": "SP reports seven circuits commissioned by FY2019/20",
+        "source_id": "power-sp-2019",
+        "target": false
+      },
+      {
+        "year": 2026,
+        "title": "EMA reports about 50 km nationally and identifies a feasibility study into further tunnels",
+        "source_id": "power-ema-plan",
         "target": false
       }
     ],
@@ -1321,41 +1440,244 @@
       {
         "year": 1958,
         "status": "pre-project",
-        "summary": "Before this transmission tunnel programme. Electricity existed through other infrastructure.",
+        "summary": "Pasir Panjang Power Station opened in 1953. The featured transmission tunnel programme lay decades ahead.",
         "source_ids": [
-          "sp-tunnels"
+          "power-ema-history",
+          "power-sp-2019"
         ]
       },
       {
         "year": 1965,
         "status": "pre-project",
-        "summary": "No claim that the modern tunnel system existed in 1965.",
+        "summary": "Rural electrification had begun in 1963 and generating capacity was growing. The featured cable tunnels were still in the future.",
         "source_ids": [
-          "sp-tunnels"
+          "power-ema-history",
+          "power-sp-2019"
         ]
       },
       {
         "year": 2000,
         "status": "pre-project",
-        "summary": "Before the 2012 construction programme.",
+        "summary": "Singapore already had an electricity grid. The cable tunnel project featured here began in 2012.",
         "source_ids": [
-          "sp-tunnels"
+          "power-sp-2019"
         ]
       },
       {
         "year": 2026,
         "status": "operating",
-        "summary": "Completed tunnel infrastructure supports transmission and renewal.",
+        "summary": "The original programme is in use. EMA reports about 50 km of tunnels nationally and is studying whether to more than triple that length.",
         "source_ids": [
-          "sp-report"
+          "sp-report",
+          "power-ema-plan"
         ]
       },
       {
         "year": 2050,
         "status": "scenario",
-        "summary": "Future cable use is a scenario; network topology is not predicted.",
+        "summary": "Envisioned renewal. Compare a cable replacement with the long-lived civil space around it. Future extent and commissioning dates are open.",
         "source_ids": [
-          "sp-report"
+          "sp-report",
+          "power-ema-plan"
+        ]
+      }
+    ]
+  },
+  {
+    "project_id": "mbs",
+    "title": "Marina Bay Sands",
+    "short_title": "How does one pool stay watertight?",
+    "theme": "Architecture & structures",
+    "anchor": [
+      3047,
+      5440
+    ],
+    "color": "#cfad81",
+    "current_status": "Original three-tower hotel and SkyPark in use",
+    "metric": {
+      "value": "3 + 2",
+      "label": "Tower-top portions and connecting steel bridges"
+    },
+    "summary": "From across the bay the SkyPark looks like one continuous roof. Move one tower in the cutaway and discover what still carries the deck and what keeps the water inside the pool.",
+    "source_ids": [
+      "mbs-safdie-hotel",
+      "mbs-arup-journal",
+      "mbs-safdie-paper",
+      "mbs-natare",
+      "mbs-innovez",
+      "mbs-ura-bay",
+      "mbs-deck",
+      "mbs-pool-access",
+      "mbs-lvs-quarter",
+      "mbs-osm-tower2"
+    ],
+    "model_file": "/models/world-mbs.glb",
+    "accuracy_class": "schematic",
+    "location_note": "The Tower 2 map marker is a rounded OSM footprint midpoint. Original teaching geometry uses a separate local frame.",
+    "chapters": [
+      {
+        "title": "Why split the hotel?",
+        "body": "A single hotel block would have interrupted views between downtown and the sea. Three towers leave openings through the site. Their shared ground-floor atrium and high roof garden give people routes between them.",
+        "source_ids": [
+          "mbs-safdie-hotel",
+          "mbs-safdie-paper"
+        ],
+        "kind": "documented"
+      },
+      {
+        "title": "Link three moving towers",
+        "body": "Three parts of the roof sit over towers. Two steel bridge spans join them. Bearings at the ends carry vertical load and accommodate relative tower movement. The observation deck projects north beyond Tower 3.",
+        "source_ids": [
+          "mbs-arup-journal",
+          "mbs-safdie-hotel"
+        ],
+        "kind": "documented"
+      },
+      {
+        "title": "Assemble, lift, test",
+        "body": "Steel arrived in smaller pieces. The team assembled large sections on the ground and lifted them into place. For the pool, the designers tested movement in a full-size local mock-up. The fabricator separately describes refining its seal after prototype tests.",
+        "source_ids": [
+          "mbs-arup-journal",
+          "mbs-safdie-paper",
+          "mbs-natare"
+        ],
+        "kind": "documented"
+      },
+      {
+        "title": "Hold the waterline",
+        "body": "Three stainless-steel pool shells occupy the central roof area. A moving underwater connection keeps adjoining sections watertight. Adjustable supports have another role over years of settlement. They let maintainers re-level the infinity edge.",
+        "source_ids": [
+          "mbs-natare",
+          "mbs-innovez",
+          "mbs-safdie-paper"
+        ],
+        "kind": "documented"
+      },
+      {
+        "title": "Look across the bay again",
+        "body": "The ticketed observation deck and the hotel guests’ pool occupy different parts of the roof. The later development on adjoining land has its own tower. The original SkyPark still spans the same three hotel towers.",
+        "source_ids": [
+          "mbs-deck",
+          "mbs-pool-access",
+          "mbs-pmo-expansion",
+          "mbs-lvs-quarter"
+        ],
+        "kind": "documented"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Across the bay",
+        "body": "Identify the three towers and trace the roof."
+      },
+      {
+        "title": "At the bridge end",
+        "body": "A sliding bearing remains seated as the tower moves."
+      },
+      {
+        "title": "Beneath the water",
+        "body": "A submerged flexible connection accommodates the shell ends."
+      },
+      {
+        "title": "Steel lift and joint test",
+        "body": "Compare a steel erection sequence with a separate full-size movement test."
+      },
+      {
+        "title": "Overflow edge",
+        "body": "Adjustable supports allow levelling over the life of the edge."
+      }
+    ],
+    "events": [
+      {
+        "year": 1971,
+        "title": "Marina Bay reclamation programme begins",
+        "source_id": "mbs-ura-bay",
+        "target": false
+      },
+      {
+        "year": 1994,
+        "title": "Final Bayfront reclamation of 38 hectares",
+        "source_id": "mbs-ura-bay",
+        "target": false
+      },
+      {
+        "year": 2006,
+        "title": "Original resort project awarded",
+        "source_id": "mbs-ministry-award",
+        "target": false
+      },
+      {
+        "year": 2009,
+        "title": "SkyPark steel erection completed",
+        "source_id": "mbs-arup-journal",
+        "target": false
+      },
+      {
+        "year": 2010,
+        "title": "First resort phase opens in April, followed by a June ceremony",
+        "source_id": "mbs-arup-journal",
+        "target": false
+      },
+      {
+        "year": 2025,
+        "title": "Construction of the adjacent development begins",
+        "source_id": "mbs-lvs-quarter",
+        "target": false
+      },
+      {
+        "year": 2026,
+        "title": "Main construction contract awarded for the adjoining parcel",
+        "source_id": "mbs-contract",
+        "target": false
+      }
+    ],
+    "snapshots": [
+      {
+        "year": 1958,
+        "status": "pre-project",
+        "summary": "Singapore adopted its first statutory Master Plan. The present-day Tower 2 marker locates the later site. The hotel had yet to be conceived.",
+        "source_ids": [
+          "mbs-nas-1958",
+          "mbs-arup-journal"
+        ]
+      },
+      {
+        "year": 1965,
+        "status": "pre-project",
+        "summary": "Boats crowded the downtown river waterfront. Reclamation for the area now called Marina Bay began in 1971. The modern basemap provides orientation.",
+        "source_ids": [
+          "mbs-nlb-river",
+          "mbs-ura-bay"
+        ]
+      },
+      {
+        "year": 2000,
+        "status": "pre-project",
+        "summary": "Reclamation had added the final 38 hectares at Bayfront in 1994. The resort award came in 2006 and the original hotel opened in phases in 2010.",
+        "source_ids": [
+          "mbs-ura-bay",
+          "mbs-ministry-award",
+          "mbs-ministry-opening"
+        ]
+      },
+      {
+        "year": 2026,
+        "status": "operating",
+        "summary": "The original hotel and SkyPark are operating. Hotel guests use the pool. The observation deck admits ticket holders. Construction on the adjoining development is a separate project.",
+        "source_ids": [
+          "mbs-deck",
+          "mbs-pool-access",
+          "mbs-contract",
+          "mbs-lvs-quarter"
+        ]
+      },
+      {
+        "year": 2050,
+        "status": "scenario",
+        "summary": "Envisioned inspection exercise. Use the original overflow-edge detail to decide which part an engineer would inspect to keep the edge even.",
+        "source_ids": [
+          "mbs-safdie-paper",
+          "mbs-natare"
         ]
       }
     ]

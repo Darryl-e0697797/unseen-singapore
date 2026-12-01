@@ -6,7 +6,7 @@ async function enter(page: import('@playwright/test').Page) {
     await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
   }
   await expect(page.locator('.barrage-map-marker')).toHaveCount(0);
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').filter({ hasText: 'Marina Barrage' }).click();
   await expect(page.locator('.world-canvas canvas')).toHaveAttribute(
     'data-model-loaded',
@@ -87,7 +87,7 @@ test('Barrage asset failure retains readable engineering and evidence', async ({
     await page.getByText('Try the full experience on this device', { exact: true }).click();
     await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
   }
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').filter({ hasText: 'Marina Barrage' }).click();
   await expect(page.getByText('The story is still here.')).toBeVisible();
   const tour = page.getByRole('region', { name: 'Marina Barrage guided engineering tour' });
@@ -110,7 +110,7 @@ test('Barrage WebGL failure preserves its reading journey', async ({ page }) => 
     await page.getByText('Try the full experience on this device', { exact: true }).click();
     await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
   }
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').filter({ hasText: 'Marina Barrage' }).click();
   await expect(page.getByRole('heading', { name: 'What am I looking at?' })).toBeVisible();
   await page.getByRole('button', { name: '06 Rain at high tide' }).click();

@@ -1,6 +1,6 @@
 # Mobile launch gateway
 
-Phone and touch-device visitors to `/` and `/explore` receive a static-readable introduction, the real 60-second showcase, five plain-language summaries, desktop guidance, and a copyable public link. Large screens with a fine pointer open the existing atlas. Detection runs once, so rotation does not unexpectedly enter 3D.
+Phone and touch-device visitors to `/` and `/explore` receive a static-readable introduction, the 60-second showcase, plain-language summaries of the accepted Detailed exhibits, desktop guidance and a copyable public link. The local build lists all ten accepted stories. The Marina Bay Sands reading link opens five illustrated stops on the SkyPark bridge and pool without loading a model. The coastal entry invites readers to raise the tide at an East Coast Park drain and follow rainwater through a gate and pump. Large screens with a fine pointer open the existing atlas. Detection runs once, so rotation does not unexpectedly enter 3D.
 
 The mobile gateway does not mount the map or scene. Models, geography, workers and map tiles are deferred until explicit launch. The film uses native inline controls, `preload=none`, a 56 KB poster and English WebVTT captions. The 720p MP4 is 3,176,041 bytes (about 3 MB), with H.264/AAC and fast-start metadata. No autoplay or motion is required. Failure retains readable descriptions and a direct video link. Clipboard denial retains the visible URL. Users can opt into the full experience and return to the preview.
 

@@ -3,5 +3,14 @@
   "selected_remaining": ["mrt", "barrage", "reclamation"],
   "recommended_remaining": [],
   "deferred": ["caverns", "newater", "power", "coast"],
-  "recommendations_approved": false
+  "recommendations_approved": false,
+  "follow_on": {
+    "projects": ["caverns", "newater", "power", "coast"],
+    "request": {
+      "date": "2026-11-30",
+      "quote": "please go ahead and build out the rest of the four items.",
+      "evidence_file": "content/workflow/approval-evidence.md"
+    }
+  },
+  "additional_projects": ["mbs"]
 }

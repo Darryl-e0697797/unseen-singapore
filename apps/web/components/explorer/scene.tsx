@@ -1,7 +1,7 @@
 'use client';
 import { ownDtssMaterials } from './dtss-materials';
 import { useModel } from './use-model';
-import { Suspense, useEffect, useMemo, useRef } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Html, OrbitControls, Line } from '@react-three/drei';
 import {
@@ -15,6 +15,16 @@ import {
   PCFShadowMap,
   PCFSoftShadowMap,
 } from 'three';
+import type { MbsControls } from './mbs-controls';
+import { mbsCamera } from './mbs-camera';
+import CoastScene from './coast-scene';
+import { coastStop, type CoastControls } from './coast-controls';
+import PowerScene from './power-scene';
+import { powerStop, type PowerControls } from './power-controls';
+import NewaterScene from './newater-scene';
+import { newaterExhibit, newaterStop, type NewaterControls } from './newater-controls';
+import CavernsScene from './caverns-scene';
+import { cavernsExhibit, cavernStop, type CavernsControls } from './caverns-controls';
 import ReclamationScene from './reclamation-scene';
 import { reclamationExhibit, type ReclamationControls } from './reclamation-controls';
 import BarrageScene from './barrage-scene';
@@ -338,6 +348,8 @@ function DtssDetails({
     </group>
   );
 }
+const MbsScene = lazy(() => import('./mbs-scene'));
+
 function Navigation({
   project,
   flight,
@@ -352,6 +364,11 @@ function Navigation({
   mrt,
   barrage,
   reclamation,
+  cavernFocus,
+  waterFocus,
+  powerFocus,
+  coastFocus,
+  mbsPose,
 }: {
   project: Project | null;
   flight: boolean;
@@ -366,6 +383,11 @@ function Navigation({
   mrt: MrtControls;
   barrage: BarrageControls;
   reclamation: ReclamationControls;
+  cavernFocus: number;
+  waterFocus: number;
+  powerFocus: number;
+  coastFocus: number;
+  mbsPose?: ReturnType<typeof mbsCamera>;
 }) {
   const controls = useRef<OrbitType>(null);
   const { camera, invalidate, size, gl } = useThree();
@@ -427,7 +449,19 @@ function Navigation({
         .multiplyScalar(Math.max(1, 1.25 / (size.width / size.height)))
         .add(target.current);
     }
-    if (project && inspect) {
+    const teachingStop =
+      project?.project_id === 'mbs' ? mbsPose :
+      project?.project_id === 'coast' ? project.detailed_exhibit?.stops[coastFocus] :
+      project?.project_id === 'power' ? project.detailed_exhibit?.stops[powerFocus] :
+      project?.project_id === 'newater' ? newaterExhibit.stops[waterFocus] :
+      project?.project_id === 'caverns' ? cavernsExhibit.stops[cavernFocus] : undefined;
+    if (teachingStop) {
+      target.current.fromArray(teachingStop.target);
+      goal.current.fromArray(teachingStop.camera).sub(target.current)
+        .multiplyScalar(Math.max(1, 1.36 / (size.width / size.height)) * (inspect ? 0.74 : 1))
+        .add(target.current);
+    }
+    if (project && !teachingStop && inspect) {
       const enclosed = ['dtss', 'mrt', 'caverns', 'power'].includes(project.project_id);
       goal.current.set(enclosed ? 23 : 30, enclosed ? 5 : 14, enclosed ? -2 : 29);
       target.current.set(0, 4, 0);
@@ -463,6 +497,11 @@ function Navigation({
     mrt.focus,
     barrage.focus,
     reclamation.focus,
+    cavernFocus,
+    waterFocus,
+    powerFocus,
+    coastFocus,
+    mbsPose,
     invalidate,
     size.width,
     size.height,
@@ -501,6 +540,7 @@ function Navigation({
       pressed.clear();
     };
   }, [flight, invalidate, onFlightEnd]);
+  // Apply camera movement after OrbitControls and before any drawing labels project their anchors.
   useFrame((_, dt) => {
     const c = controls.current;
     if (!c) return;
@@ -549,7 +589,7 @@ function Navigation({
       c.update();
       invalidate();
     }
-  });
+  }, -0.5);
   return (
     <OrbitControls
       ref={controls}
@@ -594,10 +634,21 @@ export default function Scene({
   onMrtInspect,
   onBarrageInspect,
   onReclamationInspect,
+  onCavernsInspect,
+  onNewaterInspect,
+  onPowerInspect,
+  onCoastInspect,
+  onMbsInspect,
+  onMbsRetry,
+  mbs,
+  coast,
+  power,
+  newater,
   tuas,
   mrt,
   barrage,
   reclamation,
+  caverns,
   state,
   dtssFocus,
   dtssReveal,
@@ -617,11 +668,22 @@ export default function Scene({
   onMrtInspect: (id: number) => void;
   onBarrageInspect: (id: number) => void;
   onReclamationInspect: (id: number) => void;
+  onCavernsInspect: (id: number) => void;
+  onNewaterInspect: (id: number) => void;
+  onPowerInspect: (id: number) => void;
+  onCoastInspect: (id: number) => void;
+  coast: CoastControls;
+  mbs: MbsControls;
+  onMbsInspect: (id: number) => void;
+  onMbsRetry: () => void;
+  power: PowerControls;
+  newater: NewaterControls;
   state: WorldState;
   tuas: TuasControls;
   mrt: MrtControls;
   barrage: BarrageControls;
   reclamation: ReclamationControls;
+  caverns: CavernsControls;
   dtssFocus: number;
   dtssReveal: boolean;
   onDtssRevealEnd: () => void;
@@ -648,28 +710,24 @@ export default function Scene({
       return false;
     }
   }, []);
-  if (!webglAvailable) return <SceneFallback />;
+  if (!webglAvailable) return <SceneFallback onRetry={p?.project_id === 'mbs' ? onMbsRetry : undefined} />;
+  const lowQuality = Boolean(
+    (p?.project_id === 'dtss' && dtssLow) ||
+    (p?.project_id === 'tuas' && tuas.low) ||
+    (p?.project_id === 'mrt' && mrt.low) ||
+    (p?.project_id === 'barrage' && barrage.low) ||
+    (p?.project_id === 'reclamation' && reclamation.low) ||
+    (p?.project_id === 'caverns' && caverns.low) ||
+    (p?.project_id === 'newater' && newater.low) ||
+    (p?.project_id === 'power' && power.low) ||
+    (p?.project_id === 'mbs' && mbs.low) ||
+    (p?.project_id === 'coast' && coast.low)
+  );
   return (
     <Canvas
       frameloop="demand"
-      dpr={
-        (p?.project_id === 'dtss' && dtssLow) ||
-        (p?.project_id === 'tuas' && tuas.low) ||
-        (p?.project_id === 'mrt' && mrt.low) ||
-        (p?.project_id === 'barrage' && barrage.low) ||
-        (p?.project_id === 'reclamation' && reclamation.low)
-          ? 1
-          : [1, 1.5]
-      }
-      shadows={
-        (p?.project_id === 'dtss' && dtssLow) ||
-        (p?.project_id === 'tuas' && tuas.low) ||
-        (p?.project_id === 'mrt' && mrt.low) ||
-        (p?.project_id === 'barrage' && barrage.low) ||
-        (p?.project_id === 'reclamation' && reclamation.low)
-          ? false
-          : { type: p?.project_id === 'dtss' ? PCFSoftShadowMap : PCFShadowMap }
-      }
+      dpr={lowQuality ? 1 : [1, 1.5]}
+      shadows={lowQuality ? false : { type: p?.project_id === 'dtss' ? PCFSoftShadowMap : PCFShadowMap }}
       camera={{ position: [40, 45, 58], fov: 43, near: 0.1, far: 650 }}
       gl={{ antialias: true }}
       onCreated={({ gl }) => {
@@ -711,7 +769,7 @@ export default function Scene({
         />
       </mesh>
       <gridHelper
-        visible={p?.project_id !== 'dtss'}
+        visible={p?.project_id !== 'dtss' && p?.project_id !== 'caverns' && p?.project_id !== 'newater' && p?.project_id !== 'power' && p?.project_id !== 'coast' && p?.project_id !== 'mbs'}
         args={[p ? 210 : 120, p ? 42 : 40, '#28454d', '#193c46']}
         position={[0, p ? -3.5 : -0.5, 0]}
       />
@@ -723,7 +781,18 @@ export default function Scene({
             </Html>
           }
         >
-          {p.project_id === 'reclamation' ? (
+          {p.project_id === 'mbs' ? (
+            <MbsScene value={mbs} onInspect={onMbsInspect} year={state.year} reduceMotion={reduceMotion} />
+          ) : p.project_id === 'coast' ? (
+            <CoastScene value={coast} onInspect={onCoastInspect} mode={state.mode} stage={state.stage} year={state.year} reduceMotion={reduceMotion} />
+          ) : p.project_id === 'power' ? (
+            <PowerScene value={power} onInspect={onPowerInspect} mode={state.mode}
+              stage={state.stage} year={state.year} reduceMotion={reduceMotion} />
+          ) : p.project_id === 'newater' ? (
+            <NewaterScene value={newater} onInspect={onNewaterInspect} mode={state.mode} stage={state.stage} year={state.year} reduceMotion={reduceMotion}/>
+          ) : p.project_id === 'caverns' ? (
+            <CavernsScene value={caverns} onInspect={onCavernsInspect} year={state.year} mode={state.mode} stage={state.stage} />
+          ) : p.project_id === 'reclamation' ? (
             <ReclamationScene
               value={reclamation}
               onInspect={onReclamationInspect}
@@ -786,6 +855,11 @@ export default function Scene({
         mrt={mrt}
         barrage={barrage}
         reclamation={reclamation}
+        cavernFocus={cavernStop(caverns,state.mode)}
+        mbsPose={p?.project_id === 'mbs' ? mbsCamera(mbs, state.year) : undefined}
+        coastFocus={coastStop(coast,state.mode,state.year)}
+        powerFocus={state.year === 2050 ? 3 : state.year === 2026 ? powerStop(power, state.mode) : 0}
+        waterFocus={state.year===2026 ? newaterStop(newater,state.mode) : state.year===2050 ? 2 : 0}
         dtssFocus={dtssFocus}
         dtssReveal={dtssReveal}
         onDtssRevealEnd={onDtssRevealEnd}

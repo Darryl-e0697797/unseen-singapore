@@ -19,6 +19,10 @@ export const upgradesSchema = z.strictObject({
         .extend({ revision: z.string().min(1), brief_sha256: z.string().regex(/^[a-f0-9]{64}$/) })
         .nullable(),
       acceptance: evidence.nullable(),
+      accepted_build_commit: z
+        .string()
+        .regex(/^[a-f0-9]{7,40}$/)
+        .optional(),
     }),
   ),
 });
@@ -46,8 +50,8 @@ export function validateUpgrades(input: unknown, progress: Progress): string[] {
         r.approval.brief_sha256 !== r.brief_sha256)
     )
       errors.push(`${r.revision}: matching Gate A approval required`);
-    if (r.stage === 'accepted' && !r.acceptance)
-      errors.push(`${r.revision}: Gate B acceptance required`);
+    if (r.stage === 'accepted' && (!r.acceptance || !r.accepted_build_commit))
+      errors.push(`${r.revision}: Gate B acceptance and reviewed build commit required`);
   }
   return errors;
 }

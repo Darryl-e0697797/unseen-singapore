@@ -1,6 +1,6 @@
-# DTSS visual r1 — local candidate for visual acceptance
+# DTSS visual r1 · Accepted visual revision
 
-2026-09-24. Gate A approved by the user’s “Approve” after presentation of dtss-visual-r1. Gate B pending. No deployment or public posting.
+Gate A was approved on 24 September 2026. The user accepted Gate B on 30 November 2026 after the three films were updated. The reviewed build is `04af175e7aa278a4262ba3292ec2772e67c2faa6`. The runtime source, GLB, approved brief, before/after comparison and performance record were matched to that commit. The November browser check exercised the reveal, keyboard selection of part 04 and return to Singapore. The cold-load, payload and device limits below remain open. [Decision and verbatim instruction](../../../content/workflow/approval-evidence.md)
 
 ## Review the candidate
 
@@ -25,7 +25,8 @@ New upgrade records preserve historical acceptance and hash-lock the approved br
 - Phone and low rendering: `docs/qa/dtss-visual/after/mobile.png`, `low.png`.
 - Local metrics: before/metrics.json and after/metrics.json.
 - Cold-network sample: after/performance.json.
-- Tests: 39 deterministic tests pass; lint/type checks and production build pass; content/geography/assets/workflow validation passes. 26 existing exhibit regressions pass. Three new DTSS visual/reveal/phone checks pass (phone assertion corrected to verify mobile map return rather than a desktop-only heading).
+- At the September build review, 39 deterministic tests, 26 existing exhibit regressions and three DTSS visual, reveal and phone checks passed. Lint, type checks, the production build and the content, geography, asset and workflow checks passed. The phone check verified return to the mobile map.
+- At the November acceptance, all 40 current unit tests passed alongside lint, type, content, geography, asset and workflow checks. The production browser check exercised the reveal, selected part 04 with Enter and returned to the Singapore overview.
 - Actual browser reveal sampled visually and normal/reduced-motion/skip transitions exercised in automated browser checks. Screenshots are not treated as a complete human motion review.
 
 ## Performance and release limits
@@ -36,6 +37,6 @@ One cold CDP sample (1.6 Mbps down, 750 Kbps up, 150 ms latency, local Mac CPU/G
 
 Reveal browser animation-frame intervals: median and p95 approximately 16.7 ms on this machine. This is browser cadence, not GPU timing or an ordinary-laptop guarantee. Physical phone, ordinary integrated-GPU laptop and active GPU memory remain unmeasured. Real-device and whole-app payload/first-text budgets remain release requirements.
 
-## Acceptance requested
+## Scope of the recorded acceptance
 
-Review visual clarity, the reveal and component navigation. Acceptance would approve this bounded DTSS presentation, not resolve the documented release limits or authorise deployment/other exhibit upgrades. Scope remains dtss-visual-r1. Existing phase/site/gradient/shaft-adjacency limitations remain in force.
+The decision covers visual clarity, the reveal and component navigation for dtss-visual-r1. Existing phase, site, gradient and shaft-adjacency limitations remain in force.

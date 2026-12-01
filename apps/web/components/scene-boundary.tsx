@@ -1,16 +1,16 @@
 'use client';
 import { Component, type ReactNode } from 'react';
-export class SceneBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+export class SceneBoundary extends Component<{ children: ReactNode; onRetry?: () => void }, { failed: boolean }> {
   state = { failed: false };
   static getDerivedStateFromError() {
     return { failed: true };
   }
   render() {
-    return this.state.failed ? <SceneFallback /> : this.props.children;
+    return this.state.failed ? <SceneFallback onRetry={this.props.onRetry} /> : this.props.children;
   }
 }
 
-export function SceneFallback() {
+export function SceneFallback({onRetry}: {onRetry?: () => void} = {}) {
   return (
     <div className="scene-fallback" role="status">
       <span className="eyebrow">READING MODE</span>
@@ -19,7 +19,7 @@ export function SceneFallback() {
         The 3D model could not load on this device. You can explore every explanation and source
         using the chapter controls.
       </p>
-      <button onClick={() => window.location.reload()}>Retry 3D</button>
+      <button onClick={onRetry ?? (() => window.location.reload())}>Retry 3D</button>
     </div>
   );
 }

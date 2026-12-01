@@ -36,6 +36,13 @@ export const mapLocations: Record<ProjectId, MapLocation> = {
     placement: 'regional-context',
     note: 'Eastern Singapore water-reuse story marker. It is not a live plant access location.',
   },
+  mbs: {
+    coordinate: [103.8607, 1.2836],
+    zoom: 15.4,
+    label: 'Bayfront · Tower 2',
+    placement: 'public-landmark',
+    note: 'Rounded midpoint of the original hotel’s Tower 2 footprint. © OpenStreetMap contributors, ODbL. The teaching sections use separate local coordinates.',
+  },
   barrage: {
     coordinate: [103.871, 1.28],
     zoom: 15.6,
@@ -66,10 +73,10 @@ export const mapLocations: Record<ProjectId, MapLocation> = {
   },
   power: {
     coordinate: [103.789, 1.343],
-    zoom: 12.7,
-    label: 'Western transmission context',
+    zoom: 11,
+    label: 'National electricity grid',
     placement: 'regional-context',
-    note: 'Regional story marker, not an electrical tunnel route or an access location.',
+    note: 'The marker introduces the island-wide engineering story. The section and street are illustrative.',
   },
 };
 export const mapViews = {

@@ -1,15 +1,28 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import progress from '../content/workflow/progress.json';
+import programme from '../content/workflow/programme.json';
 import claims from '../content/workflow/tuas-claims.json';
 import sources from '../content/workflow/tuas-sources.json';
-import mrtClaims from '../content/workflow/mrt-claims.json';
-import mrtSources from '../content/workflow/mrt-sources.json';
-import reclamationClaims from '../content/workflow/reclamation-claims.json';
-import reclamationSources from '../content/workflow/reclamation-sources.json';
-import barrageClaims from '../content/workflow/barrage-claims.json';
-import barrageSources from '../content/workflow/barrage-sources.json';
-import { validateWorkflow } from '../packages/workflow';
+import {
+  cpSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+const workflowDirectory = new URL('../content/workflow/', import.meta.url);
+function otherInputs(suffix: string) {
+  return readdirSync(workflowDirectory)
+    .filter((name) => name.endsWith(suffix) && !name.startsWith('tuas-'))
+    .map((name) => JSON.parse(readFileSync(new URL(name, workflowDirectory), 'utf8')));
+}
+import { progressSchema, validateWorkflow } from '../packages/workflow';
+import { workflowErrors } from '../packages/workflow/check-files';
 import {
   projects,
   researchSources,
@@ -23,11 +36,11 @@ import { detailedExhibitSchema } from '../packages/world/detail';
 const check = (p: unknown = progress, l: unknown = claims, s: unknown[] = sources, c = projects) =>
   validateWorkflow(
     p,
-    [l, mrtClaims, barrageClaims, reclamationClaims],
-    [...researchSources, ...s, ...mrtSources, ...barrageSources, ...reclamationSources],
+    [l, ...otherInputs('-claims.json')],
+    [...researchSources, ...s, ...otherInputs('-sources.json').flat()],
     c,
   );
-test('baseline records accepted demos and approved Tekong build', () =>
+test('the current programme and research ledgers validate together', () =>
   assert.deepEqual(check(), []));
 test('cannot build without approval or with stale approval', () => {
   const p = structuredClone(progress);
@@ -165,10 +178,152 @@ test('project-specific stages work beyond five and invalid batches remain atomic
   assert.equal(runCommands(s, [{ type: 'focus', project: 'mrt' }], catalog).stage, 8);
 });
 
-test('unselected recommendations and deferred marvels cannot start research', () => {
+test('the five-exhibit release excludes deferred exhibits until selected for a later release', () => {
+  const { follow_on, additional_projects, ...fiveExhibits } = programme;
   for (const id of ['caverns', 'newater', 'power', 'coast']) {
     const p = structuredClone(progress);
+    p.projects = p.projects.filter((project) => !additional_projects.includes(project.project_id));
     p.projects.find((project) => project.project_id === id)!.stage = 'researching';
-    assert.match(check(p).join(' '), /outside selected reduced programme/);
+    assert.ok(
+      validateWorkflow(p, [], [], projects, fiveExhibits).includes(
+        id + ': outside selected programme',
+      ),
+    );
+    assert.doesNotMatch(check(p).join(' '), /outside selected programme/);
   }
+  assert.deepEqual(follow_on.projects, ['caverns', 'newater', 'power', 'coast']);
+  const invalid = structuredClone(programme);
+  invalid.follow_on.projects.push('mrt');
+  assert.match(
+    validateWorkflow(progress, [], [], projects, invalid).join(' '),
+    /Invalid programme/,
+  );
+});
+test('selecting the next four retains the research and predecessor gates', () => {
+  const p = structuredClone(progress);
+  const cavern = p.projects.find((project) => project.project_id === 'caverns')!;
+  cavern.stage = 'building';
+  cavern.research_approval = null;
+  assert.match(check(p).join(' '), /caverns: Gate A approval missing/);
+  const later = structuredClone(progress);
+  later.projects.find((project) => project.project_id === 'caverns')!.stage = 'awaiting-acceptance';
+  later.projects.find((project) => project.project_id === 'newater')!.stage = 'researching';
+  assert.match(check(later).join(' '), /newater: predecessor not accepted/);
+});
+
+test('the original nine-entry programme validates on its own; additions require registration and keep their place', () => {
+  const { additional_projects, ...originalProgramme } = programme;
+  const original = {
+    version: progress.version,
+    projects: progress.projects.filter((p) => !additional_projects.includes(p.project_id)),
+  };
+  const ledgers = [claims, ...otherInputs('-claims.json')].filter(
+    (l) => !additional_projects.includes(l.project_id),
+  );
+  const provenance = [...researchSources, ...sources, ...otherInputs('-sources.json').flat()];
+  const review = (p: unknown, programmeInput: unknown) =>
+    validateWorkflow(p, ledgers, provenance, projects, programmeInput);
+  assert.equal(original.projects.length, 9);
+  assert.deepEqual(review(original, originalProgramme), []);
+  assert.match(review(progress, originalProgramme).join(), /order/);
+  assert.match(review(original, programme).join(), /order/);
+  assert.match(
+    review(progress, { ...programme, additional_projects: ['coast'] }).join(),
+    /Invalid programme/,
+  );
+  assert.match(
+    review(progress, { ...programme, additional_projects: ['mbs', 'mbs'] }).join(),
+    /Invalid programme/,
+  );
+
+  const rows = progressSchema.parse(progress);
+  const mbs = rows.projects.find((p) => p.project_id === 'mbs')!;
+  const coast = rows.projects.find((p) => p.project_id === 'coast')!;
+  mbs.stage = 'researching';
+  coast.stage = 'awaiting-acceptance';
+  assert.match(review(rows, programme).join(), /mbs: predecessor not accepted/);
+  assert.match(review(rows, programme).join(), /More than one active/);
+  coast.baseline_model_sha256 = null;
+  assert.equal(progressSchema.safeParse(rows).success, false);
+  assert.equal(
+    progressSchema.safeParse({
+      ...progress,
+      projects: progress.projects.map((p) =>
+        p.project_id === 'mbs' ? { ...p, baseline_model_sha256: '0'.repeat(64) } : p,
+      ),
+    }).success,
+    false,
+  );
+});
+
+test('a new exhibit starts without a model and can enter building only after its own Gate A', (t) => {
+  const root = mkdtempSync(join(tmpdir(), 'unseen-new-exhibit-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  for (const path of ['content/workflow', 'docs/briefs'])
+    cpSync(path, join(root, path), { recursive: true });
+  const modelDirectory = join(root, 'apps/web/public/models');
+  mkdirSync(modelDirectory, { recursive: true });
+  const model = join(modelDirectory, 'world-mbs.glb');
+  const rows = progressSchema.parse(progress);
+  const mbs = rows.projects.find((p) => p.project_id === 'mbs')!;
+  const decision = {
+    date: '2026-12-01',
+    evidence_file: 'content/workflow/fixture-decisions.md',
+    quote: 'Fixture: start the research',
+    revision: null,
+  };
+  writeFileSync(
+    join(root, decision.evidence_file),
+    'Fixture: start the research\nFixture: approve mbs-r1',
+  );
+  Object.assign(mbs, {
+    stage: 'researching',
+    research_revision: 'mbs-r1',
+    research_approval: null,
+    acceptance: null,
+    accepted_build_commit: null,
+    start_authorisation: decision,
+  });
+  writeFileSync(
+    join(root, 'content/workflow/mbs-claims.json'),
+    JSON.stringify({
+      project_id: 'mbs',
+      revision: 'mbs-r1',
+      claims: [{ ...claims.claims[0], project_id: 'mbs', claim_id: 'mbs-fixture' }],
+    }),
+  );
+  const catalogueBeforeMbs = projects.filter((project) => project.project_id !== 'mbs');
+  const check = (target?: string) => workflowErrors(root, rows, target, catalogueBeforeMbs).errors;
+  assert.deepEqual(check(), []);
+  for (const stage of ['researching', 'awaiting-research-approval'] as const) {
+    mbs.stage = stage;
+    assert.match(check('mbs').join(), /explicit Gate A approval required/);
+    for (const candidate of [model, model + '.pack.gz']) {
+      writeFileSync(candidate, '');
+      assert.match(check().join(), /mbs: new model must be absent/);
+      rmSync(candidate);
+    }
+  }
+  mbs.stage = 'building';
+  assert.match(check('mbs').join(), /Gate A approval missing or stale/);
+  const powerApproval = rows.projects.find((p) => p.project_id === 'power')!.research_approval!;
+  mbs.research_approval = { ...powerApproval, revision: 'mbs-r1' };
+  assert.match(check('mbs').join(), /delegated authority is outside its revision or stage/);
+  mbs.research_approval = {
+    ...decision,
+    quote: 'Fixture: approve mbs-r1',
+    revision: 'mbs-r0',
+  };
+  assert.match(check('mbs').join(), /Gate A approval missing or stale/);
+  mbs.research_approval.revision = 'mbs-r1';
+  assert.deepEqual(check('mbs'), []);
+  writeFileSync(model, 'fixture model created after Gate A');
+  assert.deepEqual(check('mbs'), []);
+
+  // A missing original starter must still fail even when the newly commissioned exhibit has no baseline.
+  mbs.stage = 'queued';
+  mbs.research_approval = null;
+  rmSync(model);
+  rows.projects.find((p) => p.project_id === 'coast')!.stage = 'queued';
+  assert.match(check().join(), /coast: model changed before Gate A/);
 });

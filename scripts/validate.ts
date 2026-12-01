@@ -14,15 +14,15 @@ for (const asset of assets) {
 console.log(
   `Validated ${assets.length} assets, ${sources.length} sources, ${stories.length} stories and their command batches.`,
 );
-import { projects, researchSources, validateWorld } from '../packages/world';
+import { projects, catalogueSources, validateWorld } from '../packages/world';
 assert.deepEqual(validateWorld(), [], 'Engineering atlas provenance failed');
 for (const p of projects)
   assert(existsSync(`apps/web/public${p.model_file}`), `Missing world exhibit ${p.model_file}`);
 console.log(
-  `Validated ${projects.length} engineering dossiers, ${researchSources.length} research sources and 45 temporal snapshots.`,
+  `Validated ${projects.length} engineering dossiers, ${catalogueSources.length} research sources and ${projects.reduce((count, project) => count + project.snapshots.length, 0)} temporal snapshots.`,
 );
 import geography from '../content/geography/singapore.json';
-const geographySource = researchSources.find((s) => s.source_id === geography.source_id);
+const geographySource = catalogueSources.find((s) => s.source_id === geography.source_id);
 assert.equal(
   geographySource?.redistribution_status,
   'permitted',

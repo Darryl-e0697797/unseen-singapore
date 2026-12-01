@@ -4,7 +4,7 @@
     {
       "project_id": "dtss",
       "revision": "dtss-visual-r1",
-      "stage": "awaiting-acceptance",
+      "stage": "accepted",
       "brief": "docs/briefs/dtss-visual-r1/BUILD-BRIEF.md",
       "brief_sha256": "877096d2b814f9b0537382881a3e2b9b7cb4248cd5da36e954ab219a4fa5113a",
       "start_authorisation": {
@@ -19,7 +19,12 @@
         "revision": "dtss-visual-r1",
         "brief_sha256": "877096d2b814f9b0537382881a3e2b9b7cb4248cd5da36e954ab219a4fa5113a"
       },
-      "acceptance": null
+      "acceptance": {
+        "date": "2026-11-30",
+        "quote": "Then after go ahead with accepting the build  review",
+        "evidence_file": "content/workflow/approval-evidence.md"
+      },
+      "accepted_build_commit": "04af175e7aa278a4262ba3292ec2772e67c2faa6"
     }
   ]
 }

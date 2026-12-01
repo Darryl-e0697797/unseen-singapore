@@ -1,7 +1,8 @@
 {
   "project_id": "dtss",
   "revision": "dtss-visual-r1",
-  "stage": "awaiting-acceptance",
+  "stage": "accepted",
+  "accepted_build_commit": "04af175e7aa278a4262ba3292ec2772e67c2faa6",
   "start_authorisation": {
     "quote": "Start next milestone",
     "date": "2026-09-24",

@@ -1,0 +1,198 @@
+{
+  "research_revision": "caverns-r1",
+  "claim_ids": ["caverns-purpose", "caverns-land", "caverns-capacity", "caverns-teaching"],
+  "accuracy_class": "schematic",
+  "components": [
+    {
+      "id": "land",
+      "title": "Industrial surface land",
+      "description": "Land available for another industrial activity when the storage volume moves into rock. The building shows one possible use.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-land", "caverns-tradeoff"]
+    },
+    {
+      "id": "beds",
+      "title": "Rock beds",
+      "description": "Mudstone, siltstone and sandstone occur in the studied rock. Changes in colour here help you follow the bedding.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-bedding"]
+    },
+    {
+      "id": "sample",
+      "title": "Rock sample",
+      "description": "An enlarged specimen lets you compare layers with the exposed ground. Its size and markings are illustrative.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-bedding", "caverns-ground-review"]
+    },
+    {
+      "id": "access",
+      "title": "Construction access",
+      "description": "People, machinery and excavated rock need a way into and out of the works. This isolated construction vignette illustrates that job.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-earlyworks", "caverns-excavation"]
+    },
+    {
+      "id": "chamber",
+      "title": "Excavated chamber",
+      "description": "A space created by removing rock. The cut face reveals one representative chamber.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-purpose", "caverns-excavation"]
+    },
+    {
+      "id": "support",
+      "title": "Local rock support",
+      "description": "A local patch helps exposed rock remain stable. Engineers reviewed the support against the ground they encountered.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-ground-review", "caverns-support-vs-store"]
+    },
+    {
+      "id": "groundwater",
+      "title": "Surrounding groundwater",
+      "description": "Water pressure around the chamber helps contain the liquid. The arrows indicate direction only.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-containment"]
+    },
+    {
+      "id": "product",
+      "title": "Stored liquid",
+      "description": "The amber volume represents stored liquid hydrocarbons. Its illustrated level is arbitrary.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-purpose", "caverns-capacity"]
+    },
+    {
+      "id": "seepage",
+      "title": "Seepage-water collection",
+      "description": "Water entering the space is collected separately from the stored product. The blue symbol shows that function.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-seepage"]
+    },
+    {
+      "id": "aggregate",
+      "title": "Recovered aggregate",
+      "description": "Excavated rock can be prepared and tested for use as an ingredient in construction materials.",
+      "accuracy_class": "schematic",
+      "claim_ids": ["caverns-reuse", "caverns-tested-material"]
+    }
+  ],
+  "stops": [
+    {
+      "id": "land-choice",
+      "title": "Two uses of land",
+      "body": "Where would you put a storage facility on an island where industry also needs the surface? Compare the same plot twice. Choosing to build underground cost more and released land for other uses.",
+      "camera": [33, 27, 63],
+      "target": [0, 9, 0],
+      "component_ids": ["land", "beds", "chamber", "product"],
+      "claim_ids": [
+        "caverns-purpose",
+        "caverns-land",
+        "caverns-capacity",
+        "caverns-tradeoff",
+        "caverns-depth",
+        "caverns-teaching"
+      ]
+    },
+    {
+      "id": "rock-reading",
+      "title": "Read the rock",
+      "body": "Match a bed in an enlarged sample to a band on the cut face. Observations of mudstone, siltstone and sandstone helped engineers interpret the changing ground.",
+      "camera": [13, 21, 62],
+      "target": [-2, 7, 2],
+      "component_ids": ["beds", "sample"],
+      "claim_ids": ["caverns-planning", "caverns-bedding", "caverns-ground-review"]
+    },
+    {
+      "id": "make-space",
+      "title": "Make space",
+      "body": "Step through the work. Watch solid ground give way to an empty chamber. The temporary access leaves the section when the works reach handover.",
+      "camera": [23, 24, 65],
+      "target": [0, 7, 1],
+      "component_ids": ["beds", "sample", "access", "chamber", "support", "product"],
+      "claim_ids": [
+        "caverns-earlyworks",
+        "caverns-excavation",
+        "caverns-ground-review",
+        "caverns-handover"
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "Read the wall",
+      "body": "What keeps the rock stable, and what helps keep liquid inside? Compare both jobs on the same enlarged cut face.",
+      "camera": [9, 14, 52],
+      "target": [0, 8, 2],
+      "component_ids": ["beds", "chamber", "support", "groundwater", "product", "seepage"],
+      "claim_ids": ["caverns-support-vs-store", "caverns-containment", "caverns-seepage"]
+    },
+    {
+      "id": "handover",
+      "title": "Open in stages",
+      "body": "Two caverns were operating at the official opening. Follow the remaining three to completion. Each mark below counts one cavern across the whole project.",
+      "camera": [22, 22, 62],
+      "target": [0, 7, 1],
+      "component_ids": ["chamber", "product"],
+      "claim_ids": ["caverns-handover", "caverns-maintenance"]
+    },
+    {
+      "id": "rock-reuse",
+      "title": "Follow the rock",
+      "body": "Some excavated rock found a second use in structural concrete at Samwoh Smart Hub. Follow a sample through preparation and testing to the material in the building.",
+      "camera": [12, 20, 56],
+      "target": [0, 4, 0],
+      "component_ids": ["aggregate"],
+      "claim_ids": ["caverns-reuse", "caverns-tested-material"]
+    },
+    {
+      "id": "teach-back",
+      "title": "Explain it back",
+      "body": "Imagine you are briefing another island city. What did going underground free up, what would you look for in the ground, and how would you decide whether the removed rock could be reused?",
+      "camera": [33, 27, 63],
+      "target": [0, 9, 0],
+      "component_ids": ["land", "beds", "chamber", "product"],
+      "claim_ids": ["caverns-tradeoff", "caverns-bedding", "caverns-reuse", "caverns-future"]
+    }
+  ],
+  "stages": [
+    {
+      "title": "Investigation",
+      "body": "Inspect a sample beside intact ground. JTC dates conceptual planning and design to 2001.",
+      "model_stage": 0,
+      "accuracy_class": "reconstructed",
+      "claim_ids": ["caverns-planning", "caverns-bedding", "caverns-ground-review"]
+    },
+    {
+      "title": "Construction access",
+      "body": "An isolated approach represents the movement of people, equipment and excavated rock. The groundbreaking took place in 2007.",
+      "model_stage": 1,
+      "accuracy_class": "reconstructed",
+      "claim_ids": ["caverns-earlyworks", "caverns-excavation"]
+    },
+    {
+      "title": "Excavation",
+      "body": "Main underground works began in 2009. The cutaway distinguishes the remaining ground, excavated void and removed material.",
+      "model_stage": 2,
+      "accuracy_class": "reconstructed",
+      "claim_ids": ["caverns-excavation", "caverns-bedding"]
+    },
+    {
+      "title": "Ground review and support",
+      "body": "Engineers compared the ground they found with their design assumptions. A local patch illustrates a support decision.",
+      "model_stage": 3,
+      "accuracy_class": "reconstructed",
+      "claim_ids": ["caverns-ground-review", "caverns-support-vs-store"]
+    },
+    {
+      "title": "Fit-out and handover",
+      "body": "The prepared space moved from civil works into fit-out and handover. The opening and the later completion have separate dated records.",
+      "model_stage": 4,
+      "accuracy_class": "reconstructed",
+      "claim_ids": ["caverns-handover", "caverns-maintenance"]
+    },
+    {
+      "title": "In service",
+      "body": "The amber fill marks the operating use. In the wall view you can examine the part played by surrounding groundwater.",
+      "model_stage": 5,
+      "accuracy_class": "reconstructed",
+      "claim_ids": ["caverns-purpose", "caverns-capacity", "caverns-containment", "caverns-seepage"]
+    }
+  ]
+}

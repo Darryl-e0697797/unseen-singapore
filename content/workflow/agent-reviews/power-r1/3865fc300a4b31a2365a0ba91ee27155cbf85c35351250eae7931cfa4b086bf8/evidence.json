@@ -1,0 +1,34 @@
+{
+  "revision": "power-r1",
+  "digest": "3865fc300a4b31a2365a0ba91ee27155cbf85c35351250eae7931cfa4b086bf8",
+  "role": "evidence",
+  "agent": "/root/evidence_reviewer",
+  "decision": "approve",
+  "summary": "I approve the evidence in power-r1 for the proposed schematic exhibit, with the documented chronology, source applicability and publication limits.",
+  "findings": [
+    {
+      "area": "Civil scope and handover",
+      "finding": "I checked the original 35 km scope for two groups against the later three-group, 40 km account. SP reported the tunnels complete in 2019 and seven circuits installed and commissioned by FY2019/20. The research and build brief acknowledge the SP executive’s conflicting 2018 recollection in EMA’s anniversary book and avoid supplying an unsupported explanation. The dates stop and storyboard keep the civil and electrical milestones separate.",
+      "evidence": "SP, Planning for Singapore’s Long-Term Network Reliability, 26 June 2018, opening and three groups. SP Sustainability Review FY2019/20, printed p. 8, final two paragraphs. SP Sustainability Report FY2024/25, printed p. 14. EMA, Energise, Electrify, Empower, chapter two, “Out with the old, in with the new”, third paragraph. Ledger power-programme, power-completion and power-commissioning.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Present stock, future study and the early eras",
+      "finding": "EMA’s figure of about 50 km in October 2026 refers to national tunnel length. More than tripling it was a feasibility study. The separate 7,700 km inventory and 9,100 km projection concern transmission cables. The projected expansion is absent from the schematic map and the 2050 choice is labelled envisioned. I also checked the 1953 station opening, 1963 rural programme and 1965 expansion against EMA’s dated history.",
+      "evidence": "EMA, Five-Year Energy Infrastructure Plan, 26 October 2026, “Expanding the Power Grid”, paragraphs 7–8. EMA, History, entries for 1963 and 1965. Research table, brief “Map, era and return”, storyboard dates and power-history/power-outlook/power-measure.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Construction, cable layers and component key",
+      "finding": "Nishimatsu documents shield machines and a local composite-segment exception. LTA describes precast checks and ring assembly in a rail context. SP’s interior photographs show support racks in a lined enclosure. The separate UK cable drawing supports the three highlighted functions, with intermediate layers omitted and the scale change disclosed. The eight numbers, five stops and four construction states in the brief and drawing are consistent with those limits.",
+      "evidence": "Nishimatsu, EW3 “Project Overview” and contractor interviews. Maxwell GeoSystems, introduction and ground conditions. LTA, “Safe shelter in the cool tunnels”. SP FY2024/25, printed pp. 14–15. National Grid, Strategic Options Report Update, February 2025, Appendix C, figure C.4, printed p. C5. power-bore, power-ring, power-support, power-cable and power-sequence.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Reuse, civic benefit and release evidence",
+      "finding": "SP describes a 120-year civil design life and less need to reopen the road during subsequent work. The renewal comparison gives no cable service life, guarantee of uninterrupted service or prescription for live electrical work. All 18 claims resolve to eight supplementary and three existing sources. The original schematic has no copied operator image. SP’s terms separately restrict reproduction and public hyperlinking, which the research register carries to release review.",
+      "evidence": "SP Sustainability Report FY2024/25, printed p. 15, design life and benefits 2–4. URA, Utility Specific Ducts, conventional-versus-duct comparison. SP Terms of Use, intellectual property and hyperlinking clauses. Frozen publication register and original power-r1 storyboard.",
+      "disposition": "limitation"
+    }
+  ]
+}

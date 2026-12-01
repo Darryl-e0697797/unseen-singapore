@@ -23,3 +23,5 @@ class CompressedModelLoader extends GLTFLoader {
 
 /** Lossless transport only: scene geometry is byte-for-byte unchanged after decompression. */
 export const useModel = (path: string) => useLoader(CompressedModelLoader, modelUrl(path));
+
+export const clearModel = (path: string) => useLoader.clear(CompressedModelLoader, modelUrl(path));

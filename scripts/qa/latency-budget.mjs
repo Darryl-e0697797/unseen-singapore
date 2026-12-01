@@ -23,7 +23,7 @@ for (const [id, title] of exhibits) {
   const usefulTextMs = Math.round(performance.now() - start);
   await page.locator('main[data-interactive=true]').waitFor();
   const controlsReadyMs = Math.round(performance.now() - start);
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   const selected = performance.now();
   await page.locator('.catalog-list>button').filter({ hasText: title }).click();
   await page.waitForFunction((id) => document.querySelector('.world-canvas canvas')?.dataset.modelLoaded === id, id, { timeout: 60000 });

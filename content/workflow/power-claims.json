@@ -1,0 +1,368 @@
+{
+  "revision": "power-r1",
+  "project_id": "power",
+  "claims": [
+    {
+      "claim_id": "power-street",
+      "project_id": "power",
+      "statement": "A tunnel gives crews room to install and renew cables underground. Fewer repeat road openings can reduce disruption for people travelling or working above.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, “Underground Tunnels: The Hidden Heroes”; p. 15, benefits"
+        },
+        {
+          "source_id": "power-ema-plan",
+          "locator": "26 October 2026, “Expanding the Power Grid”, paragraphs 7–8"
+        },
+        {
+          "source_id": "power-ew3",
+          "locator": "“Project Overview” and “This major project will support the next generation of power supply infrastructure in Singapore”, paragraphs 1–3"
+        }
+      ],
+      "phase": "Purpose and public benefit",
+      "limitations": "A two-street-state comparison illustrates one local renewal. Initial tunnel works and other street works can still affect the surface."
+    },
+    {
+      "claim_id": "power-grid",
+      "project_id": "power",
+      "statement": "Transmission carries electricity in bulk across the grid. Lower-voltage distribution supplies homes and businesses. The tunnel houses transmission cables.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "power-ema-plan",
+          "locator": "26 October 2026, “Expanding the Power Grid”, paragraphs 7–8"
+        },
+        {
+          "source_id": "power-ema-retrospective",
+          "locator": "Chapter two, “Out with the old, in with the new”, paragraphs 1–2, and “Underground for the first time”, first paragraph"
+        }
+      ],
+      "phase": "Role in the electricity system",
+      "limitations": "Arrows show a functional chain. They give no route, specific customer or geographic connection."
+    },
+    {
+      "claim_id": "power-history",
+      "project_id": "power",
+      "statement": "Pasir Panjang Power Station opened in 1953. Rural electrification began in 1963, and generating capacity at Pasir Panjang expanded in 1965. The featured tunnel programme began later, in 2012.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "power-ema-history",
+          "locator": "Timeline entries for 1963 and 1965; 1965 entry also records the 1953 generating-station opening"
+        },
+        {
+          "source_id": "power-sp-2019",
+          "locator": "FY2019/20, printed p. 8, “Investing in Network Infrastructure Upgrades”, final paragraph"
+        }
+      ],
+      "phase": "Pre-project eras and project start",
+      "limitations": "Use the generic street for 1958, 1965 and 2000. The present basemap does not depict historic city form."
+    },
+    {
+      "claim_id": "power-programme",
+      "project_id": "power",
+      "statement": "SP dates the start of construction to 2012. Its original 40 km programme comprised the North–South, East–West and Jurong Island–Pioneer groups.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "sp-tunnels",
+          "locator": "26 June 2018, opening two paragraphs and three named tunnel groups"
+        },
+        {
+          "source_id": "power-sp-2019",
+          "locator": "FY2019/20, printed p. 8, “Investing in Network Infrastructure Upgrades”, final paragraph"
+        },
+        {
+          "source_id": "power-ground",
+          "locator": "Introduction, the three named works described by the technical project team"
+        }
+      ],
+      "phase": "2012 programme and historical scope",
+      "limitations": "North–South and East–West together accounted for 35 km. The three groups form SP’s 40 km project total."
+    },
+    {
+      "claim_id": "power-completion",
+      "project_id": "power",
+      "statement": "SP’s FY2019/20 and FY2024/25 reports give 2019 for completion of the original civil tunnels. A 2021 EMA book quotes an SP executive recalling 2018.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "power-sp-2019",
+          "locator": "FY2019/20, printed p. 8, “Investing in Network Infrastructure Upgrades”, final paragraph"
+        },
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, “Underground Tunnels: The Hidden Heroes”; p. 15, benefits"
+        },
+        {
+          "source_id": "power-ema-retrospective",
+          "locator": "Chapter two, “Out with the old, in with the new”, paragraph 3, attributed quotation"
+        }
+      ],
+      "phase": "Programme handover and conflicting historical accounts",
+      "limitations": "Display 2019 attributed to SP’s reports. The sources do not establish why the other date differs."
+    },
+    {
+      "claim_id": "power-commissioning",
+      "project_id": "power",
+      "statement": "By FY2019/20 SP reported that it had installed and commissioned seven transmission cable circuits in the completed tunnels.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "power-sp-2019",
+          "locator": "FY2019/20, printed p. 8, “Investing in Network Infrastructure Upgrades”, final paragraph"
+        }
+      ],
+      "phase": "Electrical fit-out and reported service",
+      "limitations": "A circuit is an electrical asset. The reported count belongs to that financial year and is separate from the physical length of tunnel."
+    },
+    {
+      "claim_id": "power-ground",
+      "project_id": "power",
+      "statement": "The project team described mixed ground conditions and coordination across civil contracts. Comparing ground observations with excavation progress helped the participants interpret what the machine was encountering.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "power-ground",
+          "locator": "Introduction and sections 1–2, including ground variability and shared information between project parties"
+        },
+        {
+          "source_id": "power-ew3",
+          "locator": "“Project Overview” and “This major project will support the next generation of power supply infrastructure in Singapore”, paragraphs 1–3"
+        }
+      ],
+      "phase": "Planning and ground conditions",
+      "limitations": "Use this as an engineer’s planning question. Geological colours are generic and do not locate any actual feature."
+    },
+    {
+      "claim_id": "power-bore",
+      "project_id": "power",
+      "statement": "The EW3 contractor used shield tunnel boring machines. A cutterhead excavates at the front and the machine shields the area where lining can be assembled.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "power-ew3",
+          "locator": "“Project Overview” and “This major project will support the next generation of power supply infrastructure in Singapore”, paragraphs 1–3"
+        },
+        {
+          "source_id": "lta-tbm",
+          "locator": "28 January 2022, “Safe shelter in the cool tunnels”, paragraphs about assembling and checking concrete segments"
+        },
+        {
+          "source_id": "lta-tbm",
+          "locator": "“What’s in a name”, explanations of shield TBM types"
+        }
+      ],
+      "phase": "Representative mechanised civil construction",
+      "limitations": "Nishimatsu documents one cable-tunnel package. LTA explains the general mechanics with rail examples. Use a schematic cutterhead and shield."
+    },
+    {
+      "claim_id": "power-ring",
+      "project_id": "power",
+      "statement": "Curved segments fit together to make a permanent tunnel lining. Singapore tunnelling teams check precast segments before assembly.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "lta-tbm",
+          "locator": "28 January 2022, “Safe shelter in the cool tunnels”, paragraphs about assembling and checking concrete segments"
+        },
+        {
+          "source_id": "power-ew3",
+          "locator": "Project director’s description of special composite segments for a particular curved section"
+        },
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, two interior photographs captioned “Underground transmission cable tunnels”; p. 15, benefit 2"
+        }
+      ],
+      "phase": "Representative construction and materials",
+      "limitations": "The EW3 team reported a special composite segment on a curve. The model uses a generic ring with no segment count, grade or detail specified as built."
+    },
+    {
+      "claim_id": "power-support",
+      "project_id": "power",
+      "statement": "SP’s photographs show cable supports in the lined tunnel. The supports carry the cables and the curved lining forms the permanent underground enclosure.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, two interior photographs captioned “Underground transmission cable tunnels”; p. 15, benefit 2"
+        },
+        {
+          "source_id": "lta-tbm",
+          "locator": "28 January 2022, “Safe shelter in the cool tunnels”, paragraphs about assembling and checking concrete segments"
+        }
+      ],
+      "phase": "Civil and electrical interface",
+      "limitations": "Use a single illustrative bracket to show the function. Dimensions, load ratings and arrangement are illustrative."
+    },
+    {
+      "claim_id": "power-cable",
+      "project_id": "power",
+      "statement": "In a representative underground transmission cable, the central conductor carries current, the surrounding electrical insulation separates it electrically from outer parts, and the outer jacket provides physical protection.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "power-cable-specimen",
+          "locator": "Appendix C, paragraph 1.3.3 and Figure C.4, “Cable Cross-Section and Joint”"
+        }
+      ],
+      "phase": "Enlarged teaching specimen",
+      "limitations": "The specimen highlights three functions and can include an unnumbered sheath. Real cables have other layers. UK technical evidence does not identify a Singapore cable product or voltage."
+    },
+    {
+      "claim_id": "power-renewal",
+      "project_id": "power",
+      "statement": "The completed civil space allows cable maintenance and renewal from inside. SP gives these tunnels a 120-year design life and describes long-term renewal of ageing electrical assets.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, “Underground Tunnels: The Hidden Heroes”; p. 15, benefits"
+        },
+        {
+          "source_id": "power-sp-2019",
+          "locator": "FY2019/20, printed p. 8, “Investing in Network Infrastructure Upgrades”, final paragraph"
+        },
+        {
+          "source_id": "power-ew3",
+          "locator": "“Project Overview” and “This major project will support the next generation of power supply infrastructure in Singapore”, paragraphs 1–3"
+        }
+      ],
+      "phase": "Operation and asset renewal",
+      "limitations": "120 years is a civil design-life figure. The cable example carries no lifespan, service commitment or operating state."
+    },
+    {
+      "claim_id": "power-outlook",
+      "project_id": "power",
+      "statement": "EMA reported about 50 km of cable tunnels nationally in October 2026 and a feasibility study into more than tripling the length.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "power-ema-plan",
+          "locator": "26 October 2026, “Expanding the Power Grid”, paragraphs 7–8"
+        }
+      ],
+      "phase": "October 2026 national inventory and study",
+      "limitations": "Keep the 2019 cohort distinct. The announcement provides no committed tunnel alignment, construction programme or completion year for the study."
+    },
+    {
+      "claim_id": "power-measure",
+      "project_id": "power",
+      "statement": "Tunnel length measures the civil passage. Transmission cable length counts electrical assets. EMA discusses those inventories separately.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "power-ema-plan",
+          "locator": "26 October 2026, “Expanding the Power Grid”, paragraphs 7–8"
+        },
+        {
+          "source_id": "power-sp-2019",
+          "locator": "FY2019/20, printed p. 8, “Investing in Network Infrastructure Upgrades”, final paragraph"
+        },
+        {
+          "source_id": "sp-tunnels",
+          "locator": "26 June 2018, opening two paragraphs and three named tunnel groups"
+        }
+      ],
+      "phase": "Reading the engineering figures",
+      "limitations": "Use a drawing legend with separate units. The 2030 projection for cable length is not a tunnel construction target."
+    },
+    {
+      "claim_id": "power-ducts",
+      "project_id": "power",
+      "statement": "URA also describes utility-specific ducts as a way of planning ahead for cables and reducing later road openings. Singapore has multiple options for managing underground services.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "power-ura-ducts",
+          "locator": "Overview and “A comparison between existing conventional laying and USD for electricity cables”"
+        }
+      ],
+      "phase": "Separate 2026 utility planning context",
+      "limitations": "Duct banks are a different type of infrastructure. Use a research note or caption only. Give them no place in the tunnel inventory or model."
+    },
+    {
+      "claim_id": "power-sequence",
+      "project_id": "power",
+      "statement": "The exhibit reconstructs four states from undisturbed ground through a machine at the face, assembly of a ring, and a lined bay holding supported cable.",
+      "accuracy_class": "reconstructed",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "power-ew3",
+          "locator": "“Project Overview” and “This major project will support the next generation of power supply infrastructure in Singapore”, paragraphs 1–3"
+        },
+        {
+          "source_id": "lta-tbm",
+          "locator": "28 January 2022, “Safe shelter in the cool tunnels”, paragraphs about assembling and checking concrete segments"
+        },
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, two interior photographs captioned “Underground transmission cable tunnels”; p. 15, benefit 2"
+        },
+        {
+          "source_id": "power-sp-2019",
+          "locator": "FY2019/20, printed p. 8, “Investing in Network Infrastructure Upgrades”, final paragraph"
+        }
+      ],
+      "phase": "Four construction views",
+      "limitations": "The states compress different trades and timescales. A selected bay represents the system, without implying a construction or commissioning procedure."
+    },
+    {
+      "claim_id": "power-drawing",
+      "project_id": "power",
+      "statement": "The same street and lining frame an example renewal. An enlarged cable specimen lets the visitor inspect electrical layers at a second scale.",
+      "accuracy_class": "schematic",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, “Underground Tunnels: The Hidden Heroes”; p. 15, benefits"
+        },
+        {
+          "source_id": "power-cable-specimen",
+          "locator": "Appendix C, paragraph 1.3.3 and Figure C.4, “Cable Cross-Section and Joint”"
+        }
+      ],
+      "phase": "Drawing key, controls and scales",
+      "limitations": "All geometry is original. The street has no site identity, the magnification is uncalibrated, and the excerpt ends at the edge of the teaching bay."
+    },
+    {
+      "claim_id": "power-future",
+      "project_id": "power",
+      "statement": "A 2050 teaching question asks which part of an underground system a future team might renew while retaining the civil space.",
+      "accuracy_class": "envisioned",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "sp-report",
+          "locator": "FY2024/25, printed p. 14, “Underground Tunnels: The Hidden Heroes”; p. 15, benefits"
+        },
+        {
+          "source_id": "power-ema-plan",
+          "locator": "26 October 2026, “Expanding the Power Grid”, paragraphs 7–8"
+        }
+      ],
+      "phase": "2050 horizon",
+      "limitations": "A choice and its illustrated consequence form an educational scenario. No future tunnel size, location, renewal date or service condition is forecast."
+    }
+  ]
+}

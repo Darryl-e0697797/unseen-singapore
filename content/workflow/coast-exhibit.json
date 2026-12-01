@@ -1,0 +1,288 @@
+{
+  "research_revision": "coast-r1",
+  "accuracy_class": "schematic",
+  "claim_ids": [
+    "coast-context",
+    "coast-drainage",
+    "coast-drawing"
+  ],
+  "components": [
+    {
+      "id": "outlet",
+      "title": "Outlet drain",
+      "description": "The open passage carries water between inland drains and the coast. When the sea stands higher, water can travel back towards land.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-compound",
+        "coast-drainage"
+      ]
+    },
+    {
+      "id": "path",
+      "title": "Park path",
+      "description": "This path gives people access along the shore. Compare the space available to visitors in the two protection options.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-place",
+        "coast-options"
+      ]
+    },
+    {
+      "id": "reservoir",
+      "title": "Proposed reservoir",
+      "description": "In the offshore concept, this water body could receive runoff from the existing drains and store it before discharge to sea.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-reservoir"
+      ]
+    },
+    {
+      "id": "gate",
+      "title": "Tidal gate",
+      "description": "The gate opens the direct passage when inland water can drain by gravity. Closing it helps keep a higher sea out.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-barrage",
+        "coast-drainage"
+      ]
+    },
+    {
+      "id": "pump",
+      "title": "Drainage pump",
+      "description": "When the direct passage is closed, the pump can lift excess inland water to sea through a separate route.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-barrage",
+        "coast-reservoir"
+      ]
+    },
+    {
+      "id": "raised",
+      "title": "Raised coastal land",
+      "description": "The higher land could form a continuous coastal defence and enclose a reservoir between the existing park and the new shore.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-reservoir"
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "Park-edge wall",
+      "description": "In the studied shoreline option the wall would keep high seawater off the park. The outlets would still need gates and pumping provision.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-options"
+      ]
+    },
+    {
+      "id": "rig",
+      "title": "Ground investigation rig",
+      "description": "A temporary rig lets investigators sample the ground before deciding how the permanent works could be built.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-studies",
+        "coast-prep"
+      ]
+    },
+    {
+      "id": "bund",
+      "title": "Temporary sand bund",
+      "description": "A bund encloses the preparatory work area so sand placed inside it stays contained. Its location says little about the eventual coastline.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-works"
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "Silt screen",
+      "description": "The suspended curtain helps limit the spread of sediment stirred up during work. Water quality and suspended sediment would also be monitored.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "coast-works",
+        "coast-environment"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "drain",
+      "title": "At the park drain",
+      "body": "At East Coast Park, an outlet beneath the path can carry water in either direction. Change the sea and the rain separately.",
+      "camera": [
+        5,
+        24,
+        63
+      ],
+      "target": [
+        0,
+        4.5,
+        0
+      ],
+      "component_ids": [
+        "outlet",
+        "path"
+      ],
+      "claim_ids": [
+        "coast-place",
+        "coast-compound",
+        "coast-drainage",
+        "coast-drawing"
+      ]
+    },
+    {
+      "id": "options",
+      "title": "Where would the machinery go?",
+      "body": "Compare the same 12 existing outlets. Where would the gates and pumps go, and where would there still be space to walk?",
+      "camera": [
+        6,
+        27,
+        66
+      ],
+      "target": [
+        0,
+        5,
+        0
+      ],
+      "component_ids": [
+        "outlet",
+        "path",
+        "wall",
+        "reservoir",
+        "gate",
+        "pump",
+        "raised"
+      ],
+      "claim_ids": [
+        "coast-options",
+        "coast-reservoir",
+        "coast-engagement",
+        "coast-environment"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Move water past a closed gate",
+      "body": "During heavy rain, Marina Barrage can discharge by gravity at low tide or pump excess water to sea at high tide. Follow both routes.",
+      "camera": [
+        4,
+        23,
+        62
+      ],
+      "target": [
+        0,
+        5,
+        0
+      ],
+      "component_ids": [
+        "gate",
+        "pump",
+        "reservoir"
+      ],
+      "claim_ids": [
+        "coast-drainage",
+        "coast-barrage",
+        "coast-reservoir",
+        "coast-drawing"
+      ]
+    },
+    {
+      "id": "work",
+      "title": "What could a park visitor see, and when?",
+      "body": "A land investigation rig, a sand bund and a silt screen serve different purposes. Step from the ground surveys into the announced marine sequence.",
+      "camera": [
+        10,
+        26,
+        65
+      ],
+      "target": [
+        0,
+        5,
+        0
+      ],
+      "component_ids": [
+        "rig",
+        "bund",
+        "screen"
+      ],
+      "claim_ids": [
+        "coast-studies",
+        "coast-prep",
+        "coast-works",
+        "coast-areas",
+        "coast-environment"
+      ]
+    },
+    {
+      "id": "future",
+      "title": "What would you keep at the water’s edge?",
+      "body": "Try two ideas for the waterfront. Each choice changes the edge while preserving a route for inland water to reach the sea.",
+      "camera": [
+        8,
+        28,
+        66
+      ],
+      "target": [
+        0,
+        5,
+        0
+      ],
+      "component_ids": [
+        "outlet",
+        "path",
+        "reservoir",
+        "raised"
+      ],
+      "claim_ids": [
+        "coast-engagement",
+        "coast-habitat",
+        "coast-reservoir",
+        "coast-future"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "title": "Land investigation",
+      "body": "HDB began land investigations in September 2026. The rig represents work to learn about the ground at the park.",
+      "model_stage": 0,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "coast-studies",
+        "coast-prep"
+      ]
+    },
+    {
+      "title": "Clear obstructions",
+      "body": "From January 2027, agencies scheduled preparation west of Bedok Jetty, beginning with the removal of seabed obstructions. The grab illustrates removal.",
+      "model_stage": 1,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "coast-prep",
+        "coast-works",
+        "coast-environment"
+      ]
+    },
+    {
+      "title": "Place sand bund",
+      "body": "A temporary sand bund will enclose an area for fill. Silt screens will help contain suspended sediment.",
+      "model_stage": 2,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "coast-works",
+        "coast-environment"
+      ]
+    },
+    {
+      "title": "Infill with sand",
+      "body": "Place sand inside the bund. The eastern marine phase is planned after the 2029 Southeast Asian Games. The final offshore layout is under study.",
+      "model_stage": 3,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "coast-works",
+        "coast-prep",
+        "coast-areas"
+      ]
+    }
+  ]
+}

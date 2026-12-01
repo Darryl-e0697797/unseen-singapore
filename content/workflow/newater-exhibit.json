@@ -1,0 +1,330 @@
+{
+  "research_revision": "newater-r1",
+  "accuracy_class": "schematic",
+  "claim_ids": [
+    "newater-why",
+    "newater-drawing"
+  ],
+  "components": [
+    {
+      "id": "inlet",
+      "title": "Treated-water inlet",
+      "description": "Brings water that has already been treated at a reclamation plant into the purification train.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-feed"
+      ]
+    },
+    {
+      "id": "first-membrane",
+      "title": "First membrane",
+      "description": "Retains suspended material. Dissolved salts can travel on with the filtered water. In the integrated variant this membrane sits in the upstream reclamation process.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-first-membrane",
+        "newater-mbr"
+      ]
+    },
+    {
+      "id": "ro",
+      "title": "Reverse-osmosis membrane",
+      "description": "Pressure moves water across the membrane into a product stream called permeate. Much of the dissolved salt stays on the feed side.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-ro"
+      ]
+    },
+    {
+      "id": "concentrate",
+      "title": "Concentrate outlet",
+      "description": "Carries some water and the material rejected by reverse osmosis away from the product stream. The remainder of its route is outside this section.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-ro",
+        "newater-tradeoffs"
+      ]
+    },
+    {
+      "id": "uv",
+      "title": "UV chamber",
+      "description": "Exposes the water that crossed the RO membrane to ultraviolet light. This additional barrier inactivates remaining microorganisms.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-uv"
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industrial customer",
+      "description": "A dedicated pipe delivers NEWater to industrial users such as a wafer fabrication plant. It can also supply commercial cooling.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-industry"
+      ]
+    },
+    {
+      "id": "reservoir",
+      "title": "Reservoir",
+      "description": "During dry periods, NEWater can supplement the raw water already stored here. The two waters blend.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-reservoir"
+      ]
+    },
+    {
+      "id": "waterworks",
+      "title": "Waterworks",
+      "description": "Treats blended reservoir water before it is supplied to homes as drinking water.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-reservoir"
+      ]
+    },
+    {
+      "id": "host",
+      "title": "Reclamation plant",
+      "description": "Treats incoming used water and provides the footprint below the rooftop factory at Changi.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-feed",
+        "newater-roof"
+      ]
+    },
+    {
+      "id": "rooftop",
+      "title": "Rooftop NEWater factory",
+      "description": "Adds further purification on the roof of the reclamation plant. The two uses share land and a short transfer connection.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "newater-roof",
+        "newater-handovers"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "inlet",
+      "title": "At the inlet",
+      "body": "Why treat water twice? A tunnel brings used water to a reclamation plant. This cutaway starts at the next handover, where treated water enters NEWater production.",
+      "camera": [
+        15,
+        36,
+        63
+      ],
+      "target": [
+        0,
+        3,
+        0
+      ],
+      "component_ids": [
+        "inlet",
+        "first-membrane",
+        "ro",
+        "concentrate",
+        "uv"
+      ],
+      "claim_ids": [
+        "newater-why",
+        "newater-feed",
+        "newater-drawing"
+      ]
+    },
+    {
+      "id": "particle",
+      "title": "Follow a particle",
+      "body": "Water that looks clear can still carry dissolved salt. Follow one of three tracers through the first membrane.",
+      "camera": [
+        -7,
+        14,
+        27
+      ],
+      "target": [
+        -15,
+        4,
+        0
+      ],
+      "component_ids": [
+        "inlet",
+        "first-membrane"
+      ],
+      "claim_ids": [
+        "newater-first-membrane",
+        "newater-drawing"
+      ]
+    },
+    {
+      "id": "split",
+      "title": "Split the stream",
+      "body": "Open the spiral-wound section. Pressure sends water across the membrane. Two liquid streams leave the vessel.",
+      "camera": [
+        11,
+        14,
+        28
+      ],
+      "target": [
+        3,
+        4,
+        0
+      ],
+      "component_ids": [
+        "ro",
+        "concentrate"
+      ],
+      "claim_ids": [
+        "newater-ro",
+        "newater-tradeoffs",
+        "newater-drawing"
+      ]
+    },
+    {
+      "id": "light",
+      "title": "What light does",
+      "body": "Ultraviolet light provides another barrier after reverse osmosis. Follow a marker through the lamp chamber, then inspect the evidence behind the water-quality decision.",
+      "camera": [
+        30,
+        14,
+        25
+      ],
+      "target": [
+        21,
+        4,
+        0
+      ],
+      "component_ids": [
+        "uv"
+      ],
+      "claim_ids": [
+        "newater-uv",
+        "newater-pilot",
+        "newater-review",
+        "newater-opening",
+        "newater-assurance"
+      ]
+    },
+    {
+      "id": "destinations",
+      "title": "Two destinations",
+      "body": "Where could this water go? Choose a dedicated industrial supply or follow a dry-period top-up all the way to a home.",
+      "camera": [
+        10,
+        45,
+        62
+      ],
+      "target": [
+        0,
+        2,
+        0
+      ],
+      "component_ids": [
+        "industry",
+        "reservoir",
+        "waterworks"
+      ],
+      "claim_ids": [
+        "newater-industry",
+        "newater-reservoir",
+        "newater-drawing"
+      ]
+    },
+    {
+      "id": "stack",
+      "title": "Factory on a roof",
+      "body": "Changi placed a NEWater factory above the plant that treats its feed. Follow two handovers of the Sembcorp project, then compare the design of the later third factory.",
+      "camera": [
+        29,
+        26,
+        45
+      ],
+      "target": [
+        0,
+        6,
+        0
+      ],
+      "component_ids": [
+        "first-membrane",
+        "ro",
+        "uv",
+        "host",
+        "rooftop"
+      ],
+      "claim_ids": [
+        "newater-roof",
+        "newater-handovers",
+        "newater-assembly",
+        "newater-mbr",
+        "newater-renewal",
+        "newater-planned"
+      ]
+    },
+    {
+      "id": "explain",
+      "title": "Explain it back",
+      "body": "Use the cutaway to explain one separation, one delivery route and one decision about land. Open each question to compare your reasoning with the sources.",
+      "camera": [
+        15,
+        36,
+        63
+      ],
+      "target": [
+        0,
+        3,
+        0
+      ],
+      "component_ids": [
+        "inlet",
+        "first-membrane",
+        "ro",
+        "concentrate",
+        "uv"
+      ],
+      "claim_ids": [
+        "newater-ro",
+        "newater-industry",
+        "newater-reservoir",
+        "newater-roof"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "title": "2008 · Plan the interface",
+      "body": "PUB awarded the project in 2008. The reclamation plant was designed to take NEWater facilities on its roof. The lower section exposes the host footprint.",
+      "model_stage": 0,
+      "accuracy_class": "documented",
+      "claim_ids": [
+        "newater-roof",
+        "newater-feed"
+      ]
+    },
+    {
+      "title": "Roof fit-out",
+      "body": "Reconstructed sequence. An open frame and enlarged membrane sample show where purification equipment fits. Engineers must check the installation before handover. The arrangement and installation order are illustrative.",
+      "model_stage": 1,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "newater-assembly",
+        "newater-drawing"
+      ]
+    },
+    {
+      "title": "2009 · First water",
+      "body": "The first Sembcorp increment began operating in 2009 with capacity of 15 million imperial gallons a day. One populated roof bay represents this first handover.",
+      "model_stage": 2,
+      "accuracy_class": "documented",
+      "claim_ids": [
+        "newater-handovers",
+        "newater-assembly"
+      ]
+    },
+    {
+      "title": "2010 · Full opening",
+      "body": "The completed Sembcorp NEWater plant opened in May 2010 with total capacity of 50 million imperial gallons a day. That total includes the first phase. The neighbouring roof bays express expansion qualitatively.",
+      "model_stage": 3,
+      "accuracy_class": "documented",
+      "claim_ids": [
+        "newater-handovers",
+        "newater-roof"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import catalogueProjects from '../../content/research/projects.json' with { type: 'json' };
 import { test, expect } from '@playwright/test';
 
 // A synthetic tile keeps interaction tests independent of OneMap availability.
@@ -103,7 +104,7 @@ test('DTSS corridors and landmarks live on the map and phase toggles work', asyn
   await expect(map).toHaveAttribute('data-dtss-overlay', 'true');
   await page.getByRole('button', { name: 'Back to Singapore' }).click();
   await expect(page.locator('.surface-lead h1')).toBeVisible();
-  await expect(page.locator('.surface-projects > button')).toHaveCount(9);
+  await expect(page.locator('.surface-projects > button')).toHaveCount(catalogueProjects.length);
   await expect(map).toHaveAttribute('data-dtss-overlay', 'false');
   await expect(page.getByRole('button', { name: 'About Changi WRP', exact: true })).toHaveCount(0);
 });

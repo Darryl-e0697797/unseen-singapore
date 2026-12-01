@@ -4,7 +4,7 @@ const browser = await chromium.launch({ channel: 'chrome' });
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
 mkdirSync('docs/qa/mrt', { recursive: true });
 await page.goto('http://127.0.0.1:3001/explore');
-await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
 await page.locator('.catalog-list>button').filter({ hasText: 'MRT' }).click();
 await page.locator('.world-canvas canvas').waitFor();
 await page.getByRole('button', { name: 'View MRT network on map' }).click();

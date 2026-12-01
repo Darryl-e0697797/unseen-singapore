@@ -1244,3 +1244,80 @@
 .surface-projects .demo-level-badge {flex-shrink:0;margin-left:auto;align-self:flex-start;margin-top:2px;padding:4px 6px;border:1px solid #8dA18b;border-radius:2px;color:#3e5d4c;font-size:8px;line-height:1;letter-spacing:.2px;background:#f1f4e9;}
 .surface-projects > button > span:last-child {margin-left:0;}
 @media(max-width:760px){.demo-counts{margin:7px 10px;font-size:9px;gap:12px;}.demo-counts b{font-size:14px;}.surface-projects .demo-level-badge{font-size:8px;padding:4px;margin-top:0;align-self:center;}}
+
+.newater-district { pointer-events:none; padding:4px 8px; background:#f6f4e9; border:1px solid #29534e; border-radius:2px; color:#204b45; font:600 12px/1.25 Arial,sans-serif; }
+.coast-map-landmark, .coast-phase-direction {
+  display:block; white-space:nowrap; font:650 12px/1.25 Arial,sans-serif;
+  border:1px solid #527a70; padding:5px 8px; border-radius:2px;
+  color:#1b4b44; background:#f6f2df; pointer-events:none;
+}
+.coast-map-landmark { z-index:2; background:#22554f; color:#fff9e7; }
+.coast-map-landmark::after { content:''; position:absolute; left:50%; bottom:-5px; width:8px;height:8px;transform:translateX(-50%) rotate(45deg); background:#22554f; }
+.show-coast-context .geo-marker {display:none;}
+.coast-map-context p { margin:4px 0; line-height:1.4; }
+@media(max-width:760px) {
+  :is(.show-coast-context,.show-mbs-context) .surface-sidebar, :is(.show-coast-context,.show-mbs-context) .map-bookmarks {display:none;}
+  :is(.show-coast-context,.show-mbs-context) .map-view-controls {top:43px;left:12px;right:auto;flex-direction:row;align-items:center;gap:5px;}
+  :is(.show-coast-context,.show-mbs-context) .building-toggle {display:none;}
+  :is(.show-coast-context,.show-mbs-context) .maplibregl-ctrl-top-right {top:42px;right:0;}
+  :is(.show-coast-context,.show-mbs-context) .maplibregl-ctrl-bottom-left {top:89px;left:5px;right:auto;bottom:auto;}
+  :is(.show-coast-context,.show-mbs-context) .map-place-card .enter-engineering {min-height:44px;font-size:13px !important;}
+  :is(.show-coast-context,.show-mbs-context) .map-place-card {bottom:54px;max-height:225px;overflow:auto;padding:12px 15px;}
+  :is(.show-coast-context,.show-mbs-context) .map-place-card h2 {font-size:23px; margin:7px 0;}
+  :is(.show-coast-context,.show-mbs-context) .map-place-card > small,:is(.show-coast-context,.show-mbs-context) .map-place-card .place-metric {display:none;}
+  :is(.show-coast-context,.show-mbs-context) .coast-map-context {font-size:12px;}
+}
+
+/* The selected regional map can open before the coastal exhibit chunk loads. */
+@media (max-width: 1023px) {
+  .gateway-return:has(+ :is(.coast-exhibit,.mbs-exhibit)),
+  .gateway-return:has(+ .on-surface :is(.show-coast-context,.show-mbs-context):not([hidden])) {
+    inset: auto 0 0;
+    box-sizing: border-box;
+    min-height: 44px;
+    display: grid;
+    place-items: center;
+    transform: none;
+    border-radius: 0;
+    padding: 5px 10px;
+  }
+  .gateway-return + :is(.coast-exhibit,.mbs-exhibit) .world-timeline,
+  .gateway-return + .on-surface:has(:is(.show-coast-context,.show-mbs-context):not([hidden])) .world-timeline {
+    bottom: 44px;
+  }
+  .gateway-return + .on-surface :is(.show-coast-context,.show-mbs-context) {
+    bottom: 109px;
+  }
+  .gateway-return + :is(.coast-exhibit,.mbs-exhibit) .world-story {
+    bottom: 148px;
+  }
+}
+@media (max-width: 760px) {
+  .gateway-return + :is(.coast-exhibit,.mbs-exhibit) .world-timeline,
+  .gateway-return + .on-surface:has(:is(.show-coast-context,.show-mbs-context):not([hidden])) .world-timeline {
+    height: 65px;
+  }
+  .gateway-return + :is(.coast-exhibit,.mbs-exhibit) .world-story {
+    bottom: 109px;
+  }
+}
+
+.mbs-map-entry {display:grid;gap:6px;margin:12px 0;color:#254c44;}
+.mbs-map-entry .enter-engineering {width:100%;}
+.mbs-map-entry p {margin:2px 0;font-size:14px;line-height:1.45;}
+.mbs-map-entry > a,.mbs-map-entry > button {display:flex;align-items:center;min-height:44px;width:fit-content;font-size:14px;color:#205551;}
+.mbs-map-entry > button {border:0;background:transparent;cursor:pointer;padding:0;}
+@media (max-width:760px){
+  .show-mbs-context .map-place-card {max-height:min(47dvh,340px);}
+  .show-mbs-context .map-place-card > p,.show-mbs-context .map-place-card > details {display:none;}
+  .show-mbs-context .mbs-map-entry {margin:5px 0 0;gap:1px;}
+}
+
+.show-mbs-context .geo-marker[data-project="mbs"]::after {
+  box-sizing:border-box;left:50%;bottom:2px;width:10px;height:10px;
+  transform:translateX(-50%) rotate(45deg);pointer-events:none;
+}
+.show-mbs-context .geo-marker[data-project="mbs"] {
+  padding-bottom:5px !important;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),calc(50% + 6px) calc(100% - 6px),50% 100%,calc(50% - 6px) calc(100% - 6px),0 calc(100% - 6px));
+}

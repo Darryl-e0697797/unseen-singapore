@@ -38,7 +38,7 @@ test('phone film plays inline with captions; clipboard and return work', async (
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('https://unseen-singapore.darrylkai.chatgpt.site');
   await page.getByText('Try the full experience on this device', { exact: true }).click();
   await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
-  await expect(page.getByRole('button', { name: /Explore 9 projects/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Explore \d+ projects/ })).toBeVisible();
   await page.getByRole('link', { name: 'Back to preview' }).click();
   await expect(page.locator('video')).toBeVisible();
   await expect(page.locator('canvas')).toHaveCount(0);

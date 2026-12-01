@@ -1,0 +1,434 @@
+{
+  "revision": "newater-r1",
+  "project_id": "newater",
+  "claims": [
+    {
+      "claim_id": "newater-why",
+      "project_id": "newater",
+      "statement": "Reusing treated used water gives Singapore a supply for industry and a way to supplement reservoir water when rain is scarce.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "Overview and Uses of NEWater"
+        },
+        {
+          "source_id": "newater-supply-2026",
+          "locator": "Water resilience, paragraph 7"
+        },
+        {
+          "source_id": "newater-decision-2002",
+          "locator": "Paragraphs 6 and 9"
+        }
+      ],
+      "phase": "National water planning",
+      "limitations": "Weather resilience is a benefit. The story assigns no share of current demand to reuse."
+    },
+    {
+      "claim_id": "newater-pilot",
+      "project_id": "newater",
+      "statement": "The early feasibility work dates to the 1970s. Cost and reliability held it back. PUB revisited membrane technology in 1998 and a demonstration plant at Bedok followed in 2000.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "History, 1970s study through the 2000 demonstration"
+        },
+        {
+          "source_id": "newater-study",
+          "locator": "Developing the NEWater tap, Bedok demonstration"
+        }
+      ],
+      "phase": "Feasibility and demonstration",
+      "limitations": "The accounts give different levels of detail. The 1998 date and early constraints are from PUB’s history."
+    },
+    {
+      "claim_id": "newater-review",
+      "project_id": "newater",
+      "statement": "The decision on indirect potable use followed two years of water-quality assessment and expert review. In September 2002 the government accepted the recommendation.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-decision-2002",
+          "locator": "Paragraphs 1–3"
+        },
+        {
+          "source_id": "newater-study",
+          "locator": "Two-year study and independent expert panel"
+        },
+        {
+          "source_id": "newater-annual-2026",
+          "locator": "Printed p. 12, Ensuring Water Quality Standards"
+        }
+      ],
+      "phase": "Study and public decision, 2000–02",
+      "limitations": "The demonstration is historical evidence. Modern quality assurance continues throughout the system."
+    },
+    {
+      "claim_id": "newater-opening",
+      "project_id": "newater",
+      "statement": "The August 2002 National Day introduction preceded the official Bedok and Kranji openings on 21 February 2003. By the opening, some industrial users already received NEWater. Reservoir introduction began that day.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "History, National Day Parade and the following year"
+        },
+        {
+          "source_id": "newater-opening-2003",
+          "locator": "Paragraphs 12 and 16 and closing declarations"
+        }
+      ],
+      "phase": "Public introduction and first factories",
+      "limitations": "Use distinct verbs for tasting, supply, opening and reservoir introduction."
+    },
+    {
+      "claim_id": "newater-feed",
+      "project_id": "newater",
+      "statement": "A water reclamation plant first treats used water. At Changi, that treated stream feeds further purification in NEWater factories on the roof.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-changi-wrp",
+          "locator": "Opening paragraphs on DTSS, reclamation and rooftop factories"
+        },
+        {
+          "source_id": "newater-changi-process",
+          "locator": "Plant on Plant"
+        },
+        {
+          "source_id": "pub-newater",
+          "locator": "How NEWater is produced"
+        }
+      ],
+      "phase": "Water cycle and site interface",
+      "limitations": "The eastern regional marker supplies context. The national teaching train has its own schematic scale."
+    },
+    {
+      "claim_id": "newater-first-membrane",
+      "project_id": "newater",
+      "statement": "In the conventional train, microfiltration or ultrafiltration holds back suspended particles as treated water passes. Dissolved salts can continue to reverse osmosis.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "Stage 1 and Stage 2"
+        },
+        {
+          "source_id": "newater-ro-streams",
+          "locator": "Section 7.1, Figure 1 on separation technologies and Reverse Osmosis and Other Membrane Processes"
+        },
+        {
+          "source_id": "newater-changi-process",
+          "locator": "Sembcorp NEWater Plant, technology list"
+        }
+      ],
+      "phase": "Operating mechanism",
+      "limitations": "The particle and salt are examples. Enlarged symbols carry no pore size or removal percentage."
+    },
+    {
+      "claim_id": "newater-ro",
+      "project_id": "newater",
+      "statement": "Pressure drives water through the reverse-osmosis membrane. Much of the dissolved salt stays in a smaller stream called concentrate. The water that crosses is called permeate.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-ro-streams",
+          "locator": "Section 7.1, Reverse Osmosis and Other Membrane Processes, two output streams"
+        },
+        {
+          "source_id": "pub-newater",
+          "locator": "Stage 2"
+        },
+        {
+          "source_id": "pub-newater-innovation",
+          "locator": "Paragraph 9 on the RO recovery trial"
+        }
+      ],
+      "phase": "Operating mechanism",
+      "limitations": "Arrow widths are qualitative. Concentrate contains water as well as rejected substances. A site-specific outlet and recovery rate are outside the evidence shown."
+    },
+    {
+      "claim_id": "newater-uv",
+      "project_id": "newater",
+      "statement": "After reverse osmosis, ultraviolet light provides an additional disinfection barrier by inactivating remaining microorganisms.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "Stage 3, Ultraviolet Disinfection"
+        },
+        {
+          "source_id": "newater-changi-process",
+          "locator": "Changi technology list, UV disinfection"
+        }
+      ],
+      "phase": "Operating mechanism",
+      "limitations": "A change of label illustrates inactivation. The dissolved-salt split belongs to the preceding membrane."
+    },
+    {
+      "claim_id": "newater-industry",
+      "project_id": "newater",
+      "statement": "Industrial and cooling uses account for the main use of NEWater. A dedicated network supplies users such as wafer fabrication plants.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "Uses of NEWater, Non-potable Use"
+        },
+        {
+          "source_id": "newater-opening-2003",
+          "locator": "Paragraphs 11–12"
+        },
+        {
+          "source_id": "newater-study",
+          "locator": "Discussion of industrial customers"
+        }
+      ],
+      "phase": "Delivery to non-domestic users",
+      "limitations": "Show one chipmaking customer as an example. Final polishing or use inside an individual factory is outside the view."
+    },
+    {
+      "claim_id": "newater-reservoir",
+      "project_id": "newater",
+      "statement": "In dry periods NEWater can supplement reservoirs. It blends with raw water, which receives further treatment at a waterworks before supply to households.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "Uses of NEWater, Indirect Potable Use"
+        },
+        {
+          "source_id": "newater-decision-2002",
+          "locator": "Paragraphs 3 and 5"
+        },
+        {
+          "source_id": "newater-opening-2003",
+          "locator": "Paragraph 16"
+        }
+      ],
+      "phase": "Indirect potable use",
+      "limitations": "A route choice displays a teaching example. It sets neither a blend proportion nor a rainfall threshold."
+    },
+    {
+      "claim_id": "newater-roof",
+      "project_id": "newater",
+      "statement": "At Changi the reclamation plant was planned to carry NEWater process facilities on its roof. Putting the two uses together saves land and shortens the connection for treated water.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-changi-award",
+          "locator": "Saving on land and other costs, Plant on plant"
+        },
+        {
+          "source_id": "newater-changi-opening",
+          "locator": "Paragraph describing the rooftop and treated-water feed"
+        },
+        {
+          "source_id": "newater-changi-wrp",
+          "locator": "Opening paragraphs on stacked facilities"
+        }
+      ],
+      "phase": "Engineering design and land planning",
+      "limitations": "Use a labelled two-level massing model. The height, structural loads, floors and pipe route are illustrative."
+    },
+    {
+      "claim_id": "newater-handovers",
+      "project_id": "newater",
+      "statement": "The Sembcorp Changi project was awarded in 2008. Its first phase began operating in 2009 with 15 million imperial gallons per day of capacity. The completed plant officially opened in May 2010 with capacity of 50 million imperial gallons per day.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-changi-opening",
+          "locator": "3 May 2010 opening, total capacity and two-phase delivery"
+        },
+        {
+          "source_id": "newater-changi-award",
+          "locator": "18 January 2008, award and two planned capacities"
+        }
+      ],
+      "phase": "One Changi project, 2008–10",
+      "limitations": "The 50 includes the first 15. The figures are design capacity of this one plant, separate from subsequently proposed CNF3 capacity."
+    },
+    {
+      "claim_id": "newater-mbr",
+      "project_id": "newater",
+      "statement": "Some reclamation plants integrate membrane filtration into biological treatment using a membrane bioreactor. Suitable filtrate can feed reverse osmosis, replacing a separate MF/UF step.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "Stage 1, MBR alternative"
+        },
+        {
+          "source_id": "pub-newater-innovation",
+          "locator": "Membrane Bioreactor discussion"
+        },
+        {
+          "source_id": "newater-annual-2026",
+          "locator": "Printed p. 13, proposed CNF3 feed"
+        }
+      ],
+      "phase": "Technology variant",
+      "limitations": "The example in the new CNF3 design is labelled as such. The demonstrator and every other site cannot be assigned this train."
+    },
+    {
+      "claim_id": "newater-renewal",
+      "project_id": "newater",
+      "statement": "Bedok’s factory and visitor centre closed in July 2024. PUB’s FY2025/26 report lists four operating factories across Changi, Kranji and Ulu Pandan.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-bedok",
+          "locator": "Paragraphs 1–2"
+        },
+        {
+          "source_id": "pub-newater-innovation",
+          "locator": "Paragraphs 1–3, closure commemoration"
+        },
+        {
+          "source_id": "newater-annual-2026",
+          "locator": "Printed p. 13, estate snapshot"
+        },
+        {
+          "source_id": "newater-changi-wrp",
+          "locator": "Two rooftop factories in the June 2024 account"
+        }
+      ],
+      "phase": "Dated estate snapshot",
+      "limitations": "Display the reporting period. Two of the four were at Changi. The 2010 headline describing a fifth plant is historical."
+    },
+    {
+      "claim_id": "newater-planned",
+      "project_id": "newater",
+      "statement": "Construction of Changi NEWater Factory 3 had begun by March 2026. PUB schedules completion in 2028 with up to 50 million gallons per day of additional production capacity upon completion.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-supply-2026",
+          "locator": "Paragraph 7, construction commencement and expected completion"
+        },
+        {
+          "source_id": "newater-annual-2026",
+          "locator": "Printed p. 13, contract award in late 2025, schedule and planned capacity"
+        }
+      ],
+      "phase": "Under construction, 2026 snapshot",
+      "limitations": "Date and capacity are planned. Show on a dated programme card. Preserve the distinction from the operating Sembcorp plant."
+    },
+    {
+      "claim_id": "newater-tradeoffs",
+      "project_id": "newater",
+      "statement": "Membrane treatment requires energy and maintenance. Better recovery can raise how much product a given feed yields. PUB has investigated energy use and RO recovery in project-specific trials.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "pub-newater-innovation",
+          "locator": "Paragraphs 8–9, separate trials"
+        },
+        {
+          "source_id": "newater-ro-streams",
+          "locator": "Reverse Osmosis and Other Membrane Processes, Operation, Maintenance, and User Education"
+        }
+      ],
+      "phase": "Operation and research",
+      "limitations": "Use a qualitative comparison. Trial percentages, site maintenance intervals, improvement guarantees and actual national yield are excluded."
+    },
+    {
+      "claim_id": "newater-assurance",
+      "project_id": "newater",
+      "statement": "Expert review helped establish the original case for use. PUB also reports ongoing laboratory monitoring that includes the NEWater system.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "newater-decision-2002",
+          "locator": "Paragraphs 2–3, expert evaluation"
+        },
+        {
+          "source_id": "newater-annual-2026",
+          "locator": "Printed p. 12, Ensuring Water Quality Standards"
+        }
+      ],
+      "phase": "Historical and ongoing verification",
+      "limitations": "The drawing uses an evidence card. It supplies no live readings, operating thresholds or certificate of compliance."
+    },
+    {
+      "claim_id": "newater-assembly",
+      "project_id": "newater",
+      "statement": "The proposed Changi vignette builds up an already-planned host structure, a first working increment and the completed rooftop works.",
+      "accuracy_class": "reconstructed",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "newater-changi-award",
+          "locator": "Plant on plant and phased plan"
+        },
+        {
+          "source_id": "newater-changi-opening",
+          "locator": "Two-phase delivery"
+        }
+      ],
+      "phase": "Reconstructed delivery sequence",
+      "limitations": "Contract award and handover dates are documented. The visual reveal order is a teaching reconstruction. Temporary works, lifting, sequencing individual racks and worksite logistics are unverified."
+    },
+    {
+      "claim_id": "newater-drawing",
+      "project_id": "newater",
+      "statement": "Enlarged membrane samples, coloured paths, industrial and reservoir symbols and a separate rooftop section make the engineering decisions visible.",
+      "accuracy_class": "schematic",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "pub-newater",
+          "locator": "How NEWater works and Uses"
+        },
+        {
+          "source_id": "newater-changi-process",
+          "locator": "Plant on Plant"
+        },
+        {
+          "source_id": "newater-ro-streams",
+          "locator": "Two reverse-osmosis streams"
+        }
+      ],
+      "phase": "Proposed exhibit",
+      "limitations": "All dimensions, symbols, equipment counts, split widths and the spacing of destinations are original schematic choices."
+    },
+    {
+      "claim_id": "newater-outlook",
+      "project_id": "newater",
+      "statement": "The proposed 2050 view asks how a city might get more product from a fixed feed as industry grows.",
+      "accuracy_class": "envisioned",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "newater-annual-2026",
+          "locator": "Printed p. 13, demand and design choices"
+        },
+        {
+          "source_id": "pub-newater-innovation",
+          "locator": "Paragraph 9, trials"
+        }
+      ],
+      "phase": "2050 teaching question",
+      "limitations": "The evidence supports studying water recovery and demand. The visitor’s scenario has no asserted national target, building or operating capacity."
+    }
+  ]
+}

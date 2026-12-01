@@ -1,4 +1,14 @@
-# Five-demo release programme
+# UNSEEN Singapore roadmap
+
+## Current direction, 1 December 2026
+
+All ten local exhibits have product acceptance, including Marina Bay Sands. The four follow-on stories are Jurong Rock Caverns, NEWater, transmission cable tunnels and Coastal resilience & Long Island. The three existing films and Marina Bay Sands article accompany the earlier programme. [Four-story survey](research/NEXT-FOUR.md) · [Editorial kit](../social/engineering-stories/README.md)
+
+On 1 December the user accepted coastal revision `coast-r1` at `2db4c86`. The remaining release work includes desktop atlas load time, the first-story JavaScript budget and real-device checks. [Accepted build and measurements](briefs/coast-GATE-B.md) · [Release plan](FIVE-DEMO-RELEASE.md) · [Acceptance record](../content/workflow/approval-evidence.md)
+
+The user then selected Marina Bay Sands for a tenth interactive story. Its five-stop research brief starts at the skyline, follows a supported bridge and a watertight pool connection, and ends with a classroom challenge. The user approved `mbs-r1` at `c011f09`. The user accepted the interactive exhibit at `9e3eb0ad` on 1 December 2026. Visitors can follow the five stops in the 3D atlas or the illustrated reading chapter. [Accepted build](briefs/mbs-GATE-B.md) · [Storyboard](briefs/mbs-r1-storyboard.svg) · [Research and visual brief](briefs/mbs-BUILD-BRIEF.md)
+
+## September five-demo release programme
 
 DTSS, Tuas, MRT and Marina Barrage are accepted. On 2026-09-15 the user selected Pulau Tekong reclamation as the fifth detailed demo. **reclamation-r1 is built and awaits Gate B visual acceptance**. See [review](briefs/reclamation-GATE-B.md).
 
@@ -52,7 +62,7 @@ No milestone above is implied complete by the current island map or representati
 
 ### Recommendation evidence (scope comparison only, accessed 2026-09-14)
 
-[HDB: Singapore’s first polder](https://www.hdb.gov.sg/hdb-pulse/news/2025/singapores-first-polder-at-pulau-tekong-adds-800-hectares-of-land) documents the dike, drains, stormwater pond and pumps: a clear water-management mechanism for a future interactive story. [JTC: Jurong Rock Caverns](https://www.jtc.gov.sg/find-space/jurong-rock-caverns) documents underground liquid-hydrocarbon storage, offering a distinct underground-space story. These sources support programme recommendations only; each selected project still requires its full research dossier and Gate A approval.
+[HDB: Singapore’s first polder](https://www.hdb.gov.sg/hdb-pulse/news/2025/singapores-first-polder-at-pulau-tekong-adds-800-hectares-of-land) documents the dike, drains, stormwater pond and pumps: a clear water-management mechanism for a future interactive story. [JTC: Jurong Rock Caverns](https://www.jtc.gov.sg/jurongisland/jrc) documents underground liquid-hydrocarbon storage, offering a distinct underground-space story. These sources support programme recommendations only; each selected project still requires its full research dossier and Gate A approval.
 
 
 ### Marina Barrage accepted

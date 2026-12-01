@@ -1,0 +1,323 @@
+{
+  "modelBytes": 354648,
+  "packedModelBytes": 58814,
+  "modelSha256": "c9a7618bb036d07391fe3c9bd11d9e326d0427a7e42c1f5b4a74239c76d8f413",
+  "buildId": "vnqXDuQc6KScWZ5XDCTfW",
+  "machine": "Apple M4 Pro / arm64",
+  "browser": "158.0.8127.88",
+  "conditions": "One cold desktop Chromium CDP sample on localhost. Cache disabled, 1.6 Mbps down, 750 Kbps up, 150 ms latency. Dedicated-worker throttling not independently verified. JS bytes recompressed with gzip. Pre-entry script bytes include the map.",
+  "viewport": "1440 × 1000",
+  "usefulTextMs": 4521,
+  "controlsReadyMs": 4523,
+  "modelReadyMs": 4746,
+  "modelRequestsBeforeEntry": 0,
+  "preEntryJsGzipBytes": 625965,
+  "requestedJsGzipBytes": 1063505,
+  "highPeaks": {
+    "calls": 27,
+    "triangles": 12132
+  },
+  "lowPeaks": {
+    "calls": 13,
+    "triangles": 5240
+  },
+  "variants": [
+    {
+      "quality": "full",
+      "view": "continuous street and retained tunnel",
+      "calls": 27,
+      "triangles": 11524
+    },
+    {
+      "quality": "full",
+      "view": "open trench",
+      "calls": 15,
+      "triangles": 6656
+    },
+    {
+      "quality": "full",
+      "view": "undisturbed ground",
+      "calls": 4,
+      "triangles": 578
+    },
+    {
+      "quality": "full",
+      "view": "excavation face",
+      "calls": 11,
+      "triangles": 7120
+    },
+    {
+      "quality": "full",
+      "view": "loose lining segment",
+      "calls": 19,
+      "triangles": 9844
+    },
+    {
+      "quality": "full",
+      "view": "seated lining segment",
+      "calls": 19,
+      "triangles": 9844
+    },
+    {
+      "quality": "full",
+      "view": "fitted bay",
+      "calls": 14,
+      "triangles": 7998
+    },
+    {
+      "quality": "full",
+      "view": "conductor",
+      "calls": 13,
+      "triangles": 9420
+    },
+    {
+      "quality": "full",
+      "view": "insulation",
+      "calls": 13,
+      "triangles": 9420
+    },
+    {
+      "quality": "full",
+      "view": "jacket",
+      "calls": 13,
+      "triangles": 9420
+    },
+    {
+      "quality": "full",
+      "view": "original cable",
+      "calls": 27,
+      "triangles": 11524
+    },
+    {
+      "quality": "full",
+      "view": "replacement cable",
+      "calls": 27,
+      "triangles": 12132
+    },
+    {
+      "quality": "full",
+      "view": "civil completion",
+      "calls": 7,
+      "triangles": 5712
+    },
+    {
+      "quality": "full",
+      "view": "circuit commissioning",
+      "calls": 14,
+      "triangles": 7998
+    },
+    {
+      "quality": "full",
+      "view": "national planning",
+      "calls": 7,
+      "triangles": 5712
+    },
+    {
+      "quality": "low",
+      "view": "continuous street and retained tunnel",
+      "calls": 13,
+      "triangles": 4936
+    },
+    {
+      "quality": "low",
+      "view": "open trench",
+      "calls": 7,
+      "triangles": 2592
+    },
+    {
+      "quality": "low",
+      "view": "undisturbed ground",
+      "calls": 3,
+      "triangles": 318
+    },
+    {
+      "quality": "low",
+      "view": "excavation face",
+      "calls": 6,
+      "triangles": 3376
+    },
+    {
+      "quality": "low",
+      "view": "loose lining segment",
+      "calls": 11,
+      "triangles": 4744
+    },
+    {
+      "quality": "low",
+      "view": "seated lining segment",
+      "calls": 11,
+      "triangles": 4744
+    },
+    {
+      "quality": "low",
+      "view": "fitted bay",
+      "calls": 8,
+      "triangles": 3938
+    },
+    {
+      "quality": "low",
+      "view": "conductor",
+      "calls": 9,
+      "triangles": 4748
+    },
+    {
+      "quality": "low",
+      "view": "insulation",
+      "calls": 9,
+      "triangles": 4748
+    },
+    {
+      "quality": "low",
+      "view": "jacket",
+      "calls": 9,
+      "triangles": 4748
+    },
+    {
+      "quality": "low",
+      "view": "original cable",
+      "calls": 13,
+      "triangles": 4936
+    },
+    {
+      "quality": "low",
+      "view": "replacement cable",
+      "calls": 13,
+      "triangles": 5240
+    },
+    {
+      "quality": "low",
+      "view": "civil completion",
+      "calls": 5,
+      "triangles": 2888
+    },
+    {
+      "quality": "low",
+      "view": "circuit commissioning",
+      "calls": 8,
+      "triangles": 3938
+    },
+    {
+      "quality": "low",
+      "view": "national planning",
+      "calls": 5,
+      "triangles": 2888
+    }
+  ],
+  "orbit": [
+    {
+      "quality": "full",
+      "samples": 39,
+      "medianBrowserIntervalMs": 16.69999999999891,
+      "p95BrowserIntervalMs": 16.700000000000728,
+      "webglDrawFrames": 20,
+      "webglDrawCalls": 540,
+      "medianSubmissionIntervalMs": 33.30000000000109,
+      "p95SubmissionIntervalMs": 33.399999999999636
+    },
+    {
+      "quality": "low",
+      "samples": 39,
+      "medianBrowserIntervalMs": 16.69999999999891,
+      "p95BrowserIntervalMs": 16.799999999999272,
+      "webglDrawFrames": 25,
+      "webglDrawCalls": 325,
+      "medianSubmissionIntervalMs": 33.29999999999927,
+      "p95SubmissionIntervalMs": 33.400000000001455
+    }
+  ],
+  "errors": [],
+  "unmeasured": [
+    "Physical phone",
+    "Ordinary integrated-GPU laptop",
+    "Active GPU memory",
+    "Minimum critical JS subset of the desktop atlas"
+  ],
+  "desktopReadingGatewayMs": 196,
+  "firstContentfulPaintMs": 456,
+  "modelDownloads": [
+    {
+      "path": "/models/world-power.glb.pack.gz",
+      "bytes": 58814,
+      "sha256": "855734ae4d9b1e83ab779ff1278cfc1f2b34da1815e5c3873abe790c0a1d2977"
+    }
+  ],
+  "graphicsRenderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+  "measurementNotes": {
+    "desktopReadingGatewayMs": "First visible server-rendered introduction, timed from navigation.",
+    "usefulTextMs": "First visible hydrated atlas overview heading, timed from navigation.",
+    "controlsReadyMs": "Atlas reports interactive controls, timed from navigation.",
+    "modelReadyMs": "Entry click until the GLB is attached to the teaching scene.",
+    "requestedJsGzipBytes": "All observed page JS responses, counted once per URL and recompressed with gzip, including the reading gateway, map and exhibit. Worker sources are outside this page-response measure.",
+    "variants": "Post-render Three.js gl.info.render counts for the drawn frame, including labels and plinth. Geometry totals in a GLB are a separate measure.",
+    "orbit": "650 ms active drag sample per quality. Browser intervals are requestAnimationFrame ticks. Submission intervals are the browser frames in which actual WebGL2 drawing calls were issued to the exhibit canvas. GPU presentation time is unmeasured."
+  },
+  "mobileReadingGateway": {
+    "viewport": "390 × 844, emulated touch",
+    "usefulTextMs": 193,
+    "scripts": 8,
+    "requestedJsGzipBytes": 136360,
+    "fetchedModels": 0
+  },
+  "ordinaryMotionOrbit": {
+    "buildId": "vnqXDuQc6KScWZ5XDCTfW",
+    "viewport": "1440 × 1000",
+    "browser": "158.0.8127.88",
+    "reducedMotion": false,
+    "setup": "Warm production exhibit, same full street-and-tunnel view in both qualities. Camera settles before a two-second CDP left-button mouse drag targeted at 120 moves/second. No network throttle during this local steady-state run.",
+    "method": "Trusted pointermove callback arrival times on the actual exhibit canvas, browser requestAnimationFrame timestamps, and WebGL drawing calls grouped by document-timeline frame. Counts are bounded by the first and last delivered movement. GPU presentation is unmeasured.",
+    "observations": [
+      {
+        "quality": "full",
+        "requestedMoves": 240,
+        "deliveredPointermoves": 197,
+        "coalescedPointerSamples": 200,
+        "observedDragMs": 2000,
+        "deliveredPointerIntervals": {
+          "intervals": 196,
+          "medianMs": 8.6,
+          "p95Ms": 16.9
+        },
+        "browserFrameIntervals": {
+          "intervals": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.8
+        },
+        "webglDrawFrames": 120,
+        "webglDrawCalls": 3240,
+        "webglSubmissionIntervals": {
+          "intervals": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.8
+        },
+        "initialCamera": "30.01,29.02,53.00",
+        "finalCamera": "-53.15,30.24,-28.89"
+      },
+      {
+        "quality": "low",
+        "requestedMoves": 240,
+        "deliveredPointermoves": 197,
+        "coalescedPointerSamples": 201,
+        "observedDragMs": 1992,
+        "deliveredPointerIntervals": {
+          "intervals": 196,
+          "medianMs": 8.3,
+          "p95Ms": 17
+        },
+        "browserFrameIntervals": {
+          "intervals": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.7
+        },
+        "webglDrawFrames": 120,
+        "webglDrawCalls": 1560,
+        "webglSubmissionIntervals": {
+          "intervals": 119,
+          "medianMs": 16.7,
+          "p95Ms": 16.7
+        },
+        "initialCamera": "29.99,29.00,52.99",
+        "finalCamera": "-53.13,30.24,-28.85"
+      }
+    ]
+  }
+}
