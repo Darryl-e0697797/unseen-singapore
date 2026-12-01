@@ -1,7 +1,9 @@
 'use client';
-import { Suspense, useEffect, useMemo, useRef } from 'react';
+import { ownDtssMaterials } from './dtss-materials';
+import { useModel } from './use-model';
+import { lazy, Suspense, useEffect, useMemo, useRef } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Html, OrbitControls, useGLTF, Line } from '@react-three/drei';
+import { Html, OrbitControls, Line } from '@react-three/drei';
 import {
   Color,
   DoubleSide,
@@ -11,7 +13,18 @@ import {
   Vector3,
   Mesh,
   PCFShadowMap,
+  PCFSoftShadowMap,
 } from 'three';
+import type { MbsControls } from './mbs-controls';
+import { mbsCamera } from './mbs-camera';
+import CoastScene from './coast-scene';
+import { coastStop, type CoastControls } from './coast-controls';
+import PowerScene from './power-scene';
+import { powerStop, type PowerControls } from './power-controls';
+import NewaterScene from './newater-scene';
+import { newaterExhibit, newaterStop, type NewaterControls } from './newater-controls';
+import CavernsScene from './caverns-scene';
+import { cavernsExhibit, cavernStop, type CavernsControls } from './caverns-controls';
 import ReclamationScene from './reclamation-scene';
 import { reclamationExhibit, type ReclamationControls } from './reclamation-controls';
 import BarrageScene from './barrage-scene';
@@ -202,12 +215,14 @@ function Model({
   project,
   stage,
   mode,
+  reduceMotion,
 }: {
   project: Project;
   stage: number;
   mode: WorldState['mode'];
+  reduceMotion: boolean;
 }) {
-  const { scene } = useGLTF(project.model_file);
+  const { scene } = useModel(project.model_file);
   const { gl } = useThree();
   useEffect(() => {
     gl.domElement.setAttribute('data-model-loaded', project.project_id);
@@ -215,16 +230,19 @@ function Model({
       gl.domElement.removeAttribute('data-model-loaded');
     };
   }, [gl, project]);
-  const clone = useMemo(() => {
+  const model = useMemo(() => {
     const s = scene.clone(true);
+    const materials = project.project_id === 'dtss' ? ownDtssMaterials(s) : [];
     s.traverse((o) => {
       if (o instanceof Mesh) {
         o.castShadow = true;
         o.receiveShadow = true;
       }
     });
-    return s;
-  }, [scene]);
+    return { scene: s, materials };
+  }, [scene, project.project_id]);
+  useEffect(() => () => model.materials.forEach((m) => m.dispose()), [model]);
+  const clone = model.scene;
   useFrame((_, dt) => {
     let moving = false;
     clone.traverse((o) => {
@@ -235,7 +253,7 @@ function Model({
         const base = o.userData.baseY ?? (o.userData.baseY = o.position.y);
         const next = base + target;
         if (Math.abs(o.position.y - next) > 0.01) {
-          o.position.y += (next - o.position.y) * Math.min(dt * 6, 1);
+          o.position.y += (next - o.position.y) * (reduceMotion ? 1 : Math.min(dt * 6, 1));
           moving = true;
         }
       }
@@ -269,12 +287,19 @@ function DtssDetails({
 }) {
   const dots = useRef<InstancedMesh>(null);
   const dummy = useMemo(() => new Object3D(), []);
-  const { gl } = useThree();
+  const { gl, invalidate } = useThree();
+  useEffect(() => {
+    const resume = () => {
+      if (!document.hidden) invalidate();
+    };
+    document.addEventListener('visibilitychange', resume);
+    return () => document.removeEventListener('visibilitychange', resume);
+  }, [invalidate]);
   useEffect(() => {
     gl.domElement.setAttribute('data-dtss-focus', String(focus));
   }, [gl, focus]);
   useFrame(({ clock, invalidate }) => {
-    if (!visible || !dots.current) return;
+    if (!visible || !dots.current || document.hidden) return;
     for (let i = 0; i < 18; i++) {
       dummy.position.set(
         -23 + ((i * 2.5 + (animated ? clock.elapsedTime * 2 : 0)) % 45),
@@ -323,6 +348,8 @@ function DtssDetails({
     </group>
   );
 }
+const MbsScene = lazy(() => import('./mbs-scene'));
+
 function Navigation({
   project,
   flight,
@@ -331,10 +358,17 @@ function Navigation({
   reduceMotion,
   onFlightEnd,
   dtssFocus,
+  dtssReveal,
+  onDtssRevealEnd,
   tuas,
   mrt,
   barrage,
   reclamation,
+  cavernFocus,
+  waterFocus,
+  powerFocus,
+  coastFocus,
+  mbsPose,
 }: {
   project: Project | null;
   flight: boolean;
@@ -343,18 +377,36 @@ function Navigation({
   reduceMotion: boolean;
   onFlightEnd: () => void;
   dtssFocus: number;
+  dtssReveal: boolean;
+  onDtssRevealEnd: () => void;
   tuas: TuasControls;
   mrt: MrtControls;
   barrage: BarrageControls;
   reclamation: ReclamationControls;
+  cavernFocus: number;
+  waterFocus: number;
+  powerFocus: number;
+  coastFocus: number;
+  mbsPose?: ReturnType<typeof mbsCamera>;
 }) {
   const controls = useRef<OrbitType>(null);
-  const { camera, invalidate, size } = useThree();
+  const { camera, invalidate, size, gl } = useThree();
   const target = useRef(new Vector3());
   const goal = useRef(new Vector3());
   const moving = useRef(true);
+  const revealTime = useRef<number | null>(null);
+  const revealFrom = useRef(new Vector3());
+  const revealTargetFrom = useRef(new Vector3());
+  const wasReveal = useRef(false);
+  const cancelledByOrbit = useRef(false);
   const keys = useRef(new Set<string>());
   useEffect(() => {
+    if (cancelledByOrbit.current) {
+      cancelledByOrbit.current = false;
+      moving.current = false;
+      invalidate();
+      return;
+    }
     target.current.set(0, project ? 5 : 0, project ? 0 : -1);
     goal.current.set(project ? 64 : 35, project ? 47 : 37, project ? 75 : 45);
     if (project?.project_id === 'dtss' && !inspect) {
@@ -397,10 +449,40 @@ function Navigation({
         .multiplyScalar(Math.max(1, 1.25 / (size.width / size.height)))
         .add(target.current);
     }
-    if (project && inspect) {
+    const teachingStop =
+      project?.project_id === 'mbs' ? mbsPose :
+      project?.project_id === 'coast' ? project.detailed_exhibit?.stops[coastFocus] :
+      project?.project_id === 'power' ? project.detailed_exhibit?.stops[powerFocus] :
+      project?.project_id === 'newater' ? newaterExhibit.stops[waterFocus] :
+      project?.project_id === 'caverns' ? cavernsExhibit.stops[cavernFocus] : undefined;
+    if (teachingStop) {
+      target.current.fromArray(teachingStop.target);
+      goal.current.fromArray(teachingStop.camera).sub(target.current)
+        .multiplyScalar(Math.max(1, 1.36 / (size.width / size.height)) * (inspect ? 0.74 : 1))
+        .add(target.current);
+    }
+    if (project && !teachingStop && inspect) {
       const enclosed = ['dtss', 'mrt', 'caverns', 'power'].includes(project.project_id);
       goal.current.set(enclosed ? 23 : 30, enclosed ? 5 : 14, enclosed ? -2 : 29);
       target.current.set(0, 4, 0);
+    }
+    if (project?.project_id === 'dtss') {
+      if (dtssReveal && !reduceMotion) {
+        camera.position.set(8, 80, 48);
+        controls.current?.target.set(0, 24, -8);
+        revealFrom.current.copy(camera.position);
+        revealTargetFrom.current.set(0, 24, -8);
+        revealTime.current = 0;
+      } else {
+        revealTime.current = null;
+        if (wasReveal.current || reduceMotion) {
+          camera.position.copy(goal.current);
+          controls.current?.target.copy(target.current);
+          controls.current?.update();
+        }
+        if (dtssReveal && reduceMotion) onDtssRevealEnd();
+      }
+      wasReveal.current = dtssReveal;
     }
     moving.current = true;
     invalidate();
@@ -409,13 +491,22 @@ function Navigation({
     reset,
     inspect,
     dtssFocus,
+    dtssReveal,
+    onDtssRevealEnd,
     tuas.focus,
     mrt.focus,
     barrage.focus,
     reclamation.focus,
+    cavernFocus,
+    waterFocus,
+    powerFocus,
+    coastFocus,
+    mbsPose,
     invalidate,
     size.width,
     size.height,
+    camera,
+    reduceMotion,
   ]);
   useEffect(() => {
     if (!flight) return;
@@ -449,10 +540,29 @@ function Navigation({
       pressed.clear();
     };
   }, [flight, invalidate, onFlightEnd]);
+  // Apply camera movement after OrbitControls and before any drawing labels project their anchors.
   useFrame((_, dt) => {
     const c = controls.current;
     if (!c) return;
-    if (moving.current) {
+    if (project?.project_id === 'dtss')
+      gl.domElement.setAttribute(
+        'data-dtss-reveal',
+        revealTime.current === null ? 'complete' : 'playing',
+      );
+    if (revealTime.current !== null) {
+      revealTime.current += Math.min(dt, 0.1);
+      const t = Math.min(revealTime.current / 2.4, 1),
+        ease = t * t * (3 - 2 * t);
+      camera.position.lerpVectors(revealFrom.current, goal.current, ease);
+      c.target.lerpVectors(revealTargetFrom.current, target.current, ease);
+      c.update();
+      if (t === 1) {
+        revealTime.current = null;
+        moving.current = false;
+        onDtssRevealEnd();
+      }
+      invalidate();
+    } else if (moving.current) {
       const a = reduceMotion ? 1 : 1 - Math.exp(-dt * 3.3);
       camera.position.lerp(goal.current, a);
       c.target.lerp(target.current, a);
@@ -479,7 +589,7 @@ function Navigation({
       c.update();
       invalidate();
     }
-  });
+  }, -0.5);
   return (
     <OrbitControls
       ref={controls}
@@ -491,6 +601,12 @@ function Navigation({
       maxPolarAngle={project ? Math.PI * 0.94 : Math.PI * 0.48}
       onStart={() => {
         moving.current = false;
+        revealTime.current = null;
+        if (dtssReveal) {
+          cancelledByOrbit.current = true;
+          wasReveal.current = false;
+          onDtssRevealEnd();
+        }
       }}
     />
   );
@@ -518,13 +634,28 @@ export default function Scene({
   onMrtInspect,
   onBarrageInspect,
   onReclamationInspect,
+  onCavernsInspect,
+  onNewaterInspect,
+  onPowerInspect,
+  onCoastInspect,
+  onMbsInspect,
+  onMbsRetry,
+  mbs,
+  coast,
+  power,
+  newater,
   tuas,
   mrt,
   barrage,
   reclamation,
+  caverns,
   state,
   dtssFocus,
+  dtssReveal,
+  onDtssRevealEnd,
   onDtssFocus,
+  dtssLow,
+  dtssFlow,
   reveal,
   flight,
   reset,
@@ -537,13 +668,28 @@ export default function Scene({
   onMrtInspect: (id: number) => void;
   onBarrageInspect: (id: number) => void;
   onReclamationInspect: (id: number) => void;
+  onCavernsInspect: (id: number) => void;
+  onNewaterInspect: (id: number) => void;
+  onPowerInspect: (id: number) => void;
+  onCoastInspect: (id: number) => void;
+  coast: CoastControls;
+  mbs: MbsControls;
+  onMbsInspect: (id: number) => void;
+  onMbsRetry: () => void;
+  power: PowerControls;
+  newater: NewaterControls;
   state: WorldState;
   tuas: TuasControls;
   mrt: MrtControls;
   barrage: BarrageControls;
   reclamation: ReclamationControls;
+  caverns: CavernsControls;
   dtssFocus: number;
+  dtssReveal: boolean;
+  onDtssRevealEnd: () => void;
   onDtssFocus: (n: number) => void;
+  dtssLow: boolean;
+  dtssFlow: boolean;
   reveal: boolean;
   flight: boolean;
   reset: number;
@@ -564,30 +710,28 @@ export default function Scene({
       return false;
     }
   }, []);
-  if (!webglAvailable) return <SceneFallback />;
+  if (!webglAvailable) return <SceneFallback onRetry={p?.project_id === 'mbs' ? onMbsRetry : undefined} />;
+  const lowQuality = Boolean(
+    (p?.project_id === 'dtss' && dtssLow) ||
+    (p?.project_id === 'tuas' && tuas.low) ||
+    (p?.project_id === 'mrt' && mrt.low) ||
+    (p?.project_id === 'barrage' && barrage.low) ||
+    (p?.project_id === 'reclamation' && reclamation.low) ||
+    (p?.project_id === 'caverns' && caverns.low) ||
+    (p?.project_id === 'newater' && newater.low) ||
+    (p?.project_id === 'power' && power.low) ||
+    (p?.project_id === 'mbs' && mbs.low) ||
+    (p?.project_id === 'coast' && coast.low)
+  );
   return (
     <Canvas
       frameloop="demand"
-      dpr={
-        (p?.project_id === 'tuas' && tuas.low) ||
-        (p?.project_id === 'mrt' && mrt.low) ||
-        (p?.project_id === 'barrage' && barrage.low) ||
-        (p?.project_id === 'reclamation' && reclamation.low)
-          ? 1
-          : [1, 1.5]
-      }
-      shadows={
-        (p?.project_id === 'tuas' && tuas.low) ||
-        (p?.project_id === 'mrt' && mrt.low) ||
-        (p?.project_id === 'barrage' && barrage.low) ||
-        (p?.project_id === 'reclamation' && reclamation.low)
-          ? false
-          : { type: PCFShadowMap }
-      }
+      dpr={lowQuality ? 1 : [1, 1.5]}
+      shadows={lowQuality ? false : { type: p?.project_id === 'dtss' ? PCFSoftShadowMap : PCFShadowMap }}
       camera={{ position: [40, 45, 58], fov: 43, near: 0.1, far: 650 }}
       gl={{ antialias: true }}
       onCreated={({ gl }) => {
-        gl.shadowMap.type = PCFShadowMap;
+        gl.shadowMap.type = p?.project_id === 'dtss' ? PCFSoftShadowMap : PCFShadowMap;
       }}
     >
       <color attach="background" args={['#102b33']} />
@@ -599,11 +743,13 @@ export default function Scene({
           p?.project_id === 'dtss' ? 650 : p ? 300 : 165,
         ]}
       />
-      <ambientLight intensity={0.45} />
-      <hemisphereLight args={['#d8e9e8', '#344844', 1.1]} />
+      <ambientLight intensity={p?.project_id === 'dtss' ? 0.6 : 0.45} />
+      <hemisphereLight
+        args={p?.project_id === 'dtss' ? ['#e6ebe4', '#647d80', 1.4] : ['#d8e9e8', '#344844', 1.1]}
+      />
       <directionalLight
-        position={[20, 60, 25]}
-        intensity={2.1}
+        position={p?.project_id === 'dtss' ? [-28, 55, 38] : [20, 60, 25]}
+        intensity={p?.project_id === 'dtss' ? 1.8 : 2.1}
         castShadow
         shadow-mapSize={[2048, 2048]}
         shadow-camera-left={-65}
@@ -612,12 +758,18 @@ export default function Scene({
         shadow-camera-bottom={-65}
         shadow-camera-far={180}
         shadow-bias={-0.001}
+        shadow-normalBias={p?.project_id === 'dtss' ? 0.06 : 0}
       />
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, p ? -3.55 : -0.55, 0]} receiveShadow>
         <planeGeometry args={[600, 600]} />
-        <meshStandardMaterial color="#163b45" roughness={0.64} metalness={0.25} />
+        <meshStandardMaterial
+          color={p?.project_id === 'dtss' ? '#183039' : '#163b45'}
+          roughness={p?.project_id === 'dtss' ? 0.95 : 0.64}
+          metalness={p?.project_id === 'dtss' ? 0 : 0.25}
+        />
       </mesh>
       <gridHelper
+        visible={p?.project_id !== 'dtss' && p?.project_id !== 'caverns' && p?.project_id !== 'newater' && p?.project_id !== 'power' && p?.project_id !== 'coast' && p?.project_id !== 'mbs'}
         args={[p ? 210 : 120, p ? 42 : 40, '#28454d', '#193c46']}
         position={[0, p ? -3.5 : -0.5, 0]}
       />
@@ -629,7 +781,18 @@ export default function Scene({
             </Html>
           }
         >
-          {p.project_id === 'reclamation' ? (
+          {p.project_id === 'mbs' ? (
+            <MbsScene value={mbs} onInspect={onMbsInspect} year={state.year} reduceMotion={reduceMotion} />
+          ) : p.project_id === 'coast' ? (
+            <CoastScene value={coast} onInspect={onCoastInspect} mode={state.mode} stage={state.stage} year={state.year} reduceMotion={reduceMotion} />
+          ) : p.project_id === 'power' ? (
+            <PowerScene value={power} onInspect={onPowerInspect} mode={state.mode}
+              stage={state.stage} year={state.year} reduceMotion={reduceMotion} />
+          ) : p.project_id === 'newater' ? (
+            <NewaterScene value={newater} onInspect={onNewaterInspect} mode={state.mode} stage={state.stage} year={state.year} reduceMotion={reduceMotion}/>
+          ) : p.project_id === 'caverns' ? (
+            <CavernsScene value={caverns} onInspect={onCavernsInspect} year={state.year} mode={state.mode} stage={state.stage} />
+          ) : p.project_id === 'reclamation' ? (
             <ReclamationScene
               value={reclamation}
               onInspect={onReclamationInspect}
@@ -662,7 +825,12 @@ export default function Scene({
               mode={state.mode}
             />
           ) : (
-            <Model project={p} stage={modelStage(p, state.stage)} mode={state.mode} />
+            <Model
+              reduceMotion={reduceMotion}
+              project={p}
+              stage={modelStage(p, state.stage)}
+              mode={state.mode}
+            />
           )}
         </Suspense>
       ) : (
@@ -675,10 +843,11 @@ export default function Scene({
         <DtssDetails
           focus={dtssFocus}
           onFocus={onDtssFocus}
-          animated={!reduceMotion && state.mode === 'finished'}
+          animated={dtssFlow && !reduceMotion && state.mode === 'finished'}
           visible={state.mode !== 'construction' || state.stage === 4}
         />
       )}
+      <DtssQualityTelemetry low={dtssLow} active={p?.project_id === 'dtss'} />
       <RenderTelemetry state={state} />
       <Navigation
         project={p}
@@ -686,7 +855,14 @@ export default function Scene({
         mrt={mrt}
         barrage={barrage}
         reclamation={reclamation}
+        cavernFocus={cavernStop(caverns,state.mode)}
+        mbsPose={p?.project_id === 'mbs' ? mbsCamera(mbs, state.year) : undefined}
+        coastFocus={coastStop(coast,state.mode,state.year)}
+        powerFocus={state.year === 2050 ? 3 : state.year === 2026 ? powerStop(power, state.mode) : 0}
+        waterFocus={state.year===2026 ? newaterStop(newater,state.mode) : state.year===2050 ? 2 : 0}
         dtssFocus={dtssFocus}
+        dtssReveal={dtssReveal}
+        onDtssRevealEnd={onDtssRevealEnd}
         flight={flight}
         reset={reset}
         inspect={inspect}
@@ -695,4 +871,14 @@ export default function Scene({
       />
     </Canvas>
   );
+}
+
+function DtssQualityTelemetry({ low, active }: { low: boolean; active: boolean }) {
+  const { gl, invalidate } = useThree();
+  useEffect(() => {
+    if (active) gl.domElement.setAttribute('data-dtss-quality', low ? 'low' : 'full');
+    else gl.domElement.removeAttribute('data-dtss-quality');
+    invalidate();
+  }, [gl, low, active, invalidate]);
+  return null;
 }

@@ -1,0 +1,281 @@
+{
+  "research_revision": "mbs-r1",
+  "accuracy_class": "schematic",
+  "claim_ids": [
+    "mbs-place",
+    "mbs-architecture",
+    "mbs-plates",
+    "mbs-bearing",
+    "mbs-pool",
+    "mbs-test",
+    "mbs-construction",
+    "mbs-levelling",
+    "mbs-drawing",
+    "mbs-future"
+  ],
+  "components": [
+    {
+      "id": "tower",
+      "title": "Hotel tower",
+      "description": "Carries its part of the roof. Openings between the towers preserve views from downtown toward the sea.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-architecture",
+        "mbs-plates"
+      ]
+    },
+    {
+      "id": "bridge",
+      "title": "Steel bridge between towers",
+      "description": "Spans an open gap so people can cross between the tower-top portions of the SkyPark.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-plates"
+      ]
+    },
+    {
+      "id": "cantilever",
+      "title": "North observation cantilever",
+      "description": "Carries the viewing deck out beyond the last supporting tower.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-plates",
+        "mbs-use"
+      ]
+    },
+    {
+      "id": "bearing",
+      "title": "Bridge bearing",
+      "description": "Carries the bridge’s weight down to the tower and lets the two move relative to each other.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-bearing"
+      ]
+    },
+    {
+      "id": "shell",
+      "title": "Stainless-steel pool shell",
+      "description": "Forms a stiff, water-containing section of the pool.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-pool"
+      ]
+    },
+    {
+      "id": "seal",
+      "title": "Underwater movement joint",
+      "description": "Joins neighbouring pool sections. Its flexible seal keeps water inside as the ends move.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-pool",
+        "mbs-test"
+      ]
+    },
+    {
+      "id": "lift",
+      "title": "Prefabricated steel section",
+      "description": "Allows a large part of the roof to be assembled on the ground before it is lifted.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-construction"
+      ]
+    },
+    {
+      "id": "mockup",
+      "title": "Full-size local joint mock-up",
+      "description": "Lets the team test a sample joint while its two sides move.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-test"
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Adjustable pool support",
+      "description": "Lets the team re-level the overflow edge as the building settles over time.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-levelling"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "skyline",
+      "title": "Read the skyline",
+      "body": "From across the bay, trace the three tower-top portions and the two bridges between them. Tower 3 and the projecting observation deck are on your left.",
+      "camera": [
+        -5,
+        25,
+        66
+      ],
+      "target": [
+        -2,
+        15.5,
+        0
+      ],
+      "component_ids": [
+        "tower",
+        "bridge",
+        "cantilever"
+      ],
+      "claim_ids": [
+        "mbs-place",
+        "mbs-architecture",
+        "mbs-plates",
+        "mbs-pool",
+        "mbs-use"
+      ]
+    },
+    {
+      "id": "bearing",
+      "title": "Let a support move",
+      "body": "At the Tower 2 end of the bridge from Tower 1, follow the weight down to the tower. Shift its seat sideways and compare the two marks.",
+      "camera": [
+        7,
+        9.8,
+        25
+      ],
+      "target": [
+        -1.2,
+        5,
+        0
+      ],
+      "component_ids": [
+        "bridge",
+        "bearing"
+      ],
+      "claim_ids": [
+        "mbs-plates",
+        "mbs-bearing",
+        "mbs-drawing"
+      ]
+    },
+    {
+      "id": "pool",
+      "title": "Keep water inside",
+      "body": "Look below the surface. When the shell ends change position the underwater connection changes shape and holds water across the join.",
+      "camera": [
+        5,
+        8.8,
+        25
+      ],
+      "target": [
+        0.8,
+        4,
+        0
+      ],
+      "component_ids": [
+        "shell",
+        "seal"
+      ],
+      "claim_ids": [
+        "mbs-bearing",
+        "mbs-pool",
+        "mbs-drawing"
+      ]
+    },
+    {
+      "id": "construction",
+      "title": "Build and test",
+      "body": "Follow a prefabricated steel section from assembly to the roof, then visit the separate local pool-joint test.",
+      "camera": [
+        -4,
+        24,
+        67
+      ],
+      "target": [
+        -1,
+        16,
+        0
+      ],
+      "component_ids": [
+        "lift",
+        "mockup"
+      ],
+      "claim_ids": [
+        "mbs-construction",
+        "mbs-test",
+        "mbs-pool",
+        "mbs-drawing"
+      ]
+    },
+    {
+      "id": "edge",
+      "title": "Back at the pool",
+      "body": "Trace the overflow lip down to adjustable supports. Explain which detail carries the bridge and which keeps water in the pool.",
+      "camera": [
+        6,
+        9.3,
+        20
+      ],
+      "target": [
+        1,
+        5,
+        0
+      ],
+      "component_ids": [
+        "bearing",
+        "shell",
+        "seal",
+        "support"
+      ],
+      "claim_ids": [
+        "mbs-levelling",
+        "mbs-use",
+        "mbs-bearing",
+        "mbs-pool",
+        "mbs-future"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "title": "Across the bay",
+      "body": "Identify the three towers and trace the roof.",
+      "model_stage": 0,
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-architecture",
+        "mbs-plates"
+      ]
+    },
+    {
+      "title": "At the bridge end",
+      "body": "A sliding bearing remains seated as the tower moves.",
+      "model_stage": 1,
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-bearing"
+      ]
+    },
+    {
+      "title": "Beneath the water",
+      "body": "A submerged flexible connection accommodates the shell ends.",
+      "model_stage": 2,
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-pool"
+      ]
+    },
+    {
+      "title": "Steel lift and joint test",
+      "body": "Compare a steel erection sequence with a separate full-size movement test.",
+      "model_stage": 3,
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-construction",
+        "mbs-test"
+      ]
+    },
+    {
+      "title": "Overflow edge",
+      "body": "Adjustable supports allow levelling over the life of the edge.",
+      "model_stage": 4,
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "mbs-levelling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "revision": "mbs-r1",
+  "date": "2026-12-01",
+  "research_commit": "c011f097172b9896688a15bd853da4e5388e1f6f",
+  "production_build_id": "Jn-Z-n8uMv-4gd-WEfNM7",
+  "static_build_id": "BEvjyXvS0tAzfe2tZDXO-",
+  "research_file_sha256": {
+    "docs/briefs/mbs-RESEARCH.md": "3d5121eef67f2cd410303f1ecc3776dfc84effbeb6f73a8fade9e0dc376bcc4f",
+    "docs/briefs/mbs-BUILD-BRIEF.md": "1cadcdec591bdd4da714ea658d81cfc50bc1bc5bfa11045c9c8445a5db437e3f",
+    "docs/briefs/mbs-r1-storyboard.svg": "e6ad4bd0c8b1cfca42303ae1dc4f60ab965679760997dc29f7dc07284c8df2d6",
+    "content/workflow/mbs-claims.json": "0a227655452e90804cd1ce9c160447ad497cb4a79bedfb65d0da14e2568ecc03",
+    "content/workflow/mbs-sources.json": "9300c09c1e6c5fab2e6ea4aa357d859a3691b090142989a967c33cb009dc1876"
+  },
+  "model_sha256": "2f07d7cf0b0ec36bb46bc666620dc601e84ee474f2f0122bb59c79144f02b24e",
+  "packed_model_sha256": "90095025df5b8c4b09a14c3f4830805a39a7d29e028df592bb68dc4527889214",
+  "model_bytes": 494952,
+  "packed_bytes": 113525,
+  "legacy_models_and_manifest_rows_matched": 9,
+  "identical_clean_blender_exports": 2,
+  "checks": {
+    "unit": {
+      "passed": 65,
+      "failed": 0
+    },
+    "production_browser": {
+      "passed": 84,
+      "duration": "3.4m"
+    },
+    "static_browser": {
+      "passed": 15,
+      "duration": "34.8s"
+    },
+    "lint": "passed",
+    "typecheck": "passed",
+    "production_build": "passed",
+    "static_export": "passed",
+    "workflow": "mbs awaiting-acceptance"
+  },
+  "accepted_exhibits": 9,
+  "candidate_stage": "awaiting-acceptance",
+  "coverage": [
+    "1440 × 1000 production functional suite",
+    "1440 × 900 and 1366 × 768 independent visitor review",
+    "390 × 844 and 320 × 720 phone emulation",
+    "touch, keyboard and reduced motion",
+    "failed model transfer with retry, WebGL unavailable, map tiles offline",
+    "cold loading, actual render geometry and normal-motion orbit",
+    "independent evidence and visitor-experience reviews"
+  ]
+}

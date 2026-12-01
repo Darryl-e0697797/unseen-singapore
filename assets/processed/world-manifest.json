@@ -47,33 +47,41 @@
     {
       "project_id": "newater",
       "file": "world-newater.glb",
-      "bytes": 73836,
-      "triangles": 1124,
-      "sha256": "755749d02609d299379aa9bc5588b8f09578497f27e649f880350cbaa73d4d6c",
-      "stages": 5
+      "bytes": 432440,
+      "triangles": 11704,
+      "sha256": "0c4edb7adac689584fa4ea98a509e65f188166c7784d204f442d79e324d4d896",
+      "stages": 4
     },
     {
       "project_id": "coast",
       "file": "world-coast.glb",
-      "bytes": 20904,
-      "triangles": 192,
-      "sha256": "bfa5bd909afcadf98fa986d41356acd058ddba2bdd1b09dca9fc0a5216003d18",
-      "stages": 5
+      "bytes": 215640,
+      "triangles": 9260,
+      "sha256": "1296a888cccc2b996e861d6462cdaa90de4d5d95b0a1b19e2e704abf8b8b54c5",
+      "stages": 4
     },
     {
       "project_id": "caverns",
       "file": "world-caverns.glb",
-      "bytes": 150800,
-      "triangles": 3284,
-      "sha256": "a5ee29e08f7cfc384152153a207a00e73d1d9b855ffcf1ff65eeb844c7a76f4f",
-      "stages": 5
+      "bytes": 419548,
+      "triangles": 6296,
+      "sha256": "c7efbba66ab5e01436e23907518f956f1389ecd1e2715566d118821b44969601",
+      "stages": 6
     },
     {
       "project_id": "power",
       "file": "world-power.glb",
-      "bytes": 239872,
-      "triangles": 4912,
-      "sha256": "893e8c87c1d34461dea07307e059a30b9c65cfe9a3c1df02f2f9aabc3f418096",
+      "bytes": 354648,
+      "triangles": 17536,
+      "sha256": "c9a7618bb036d07391fe3c9bd11d9e326d0427a7e42c1f5b4a74239c76d8f413",
+      "stages": 4
+    },
+    {
+      "project_id": "mbs",
+      "file": "world-mbs.glb",
+      "bytes": 494952,
+      "triangles": 14880,
+      "sha256": "2f07d7cf0b0ec36bb46bc666620dc601e84ee474f2f0122bb59c79144f02b24e",
       "stages": 5
     }
   ]

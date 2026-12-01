@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { initialWorld, runCommands, askWorld, validateWorld, projects } from '../packages/world';
-test('all nine dossiers have fully sourced snapshots and future qualifications', () => {
-  assert.equal(projects.length, 9);
+import { initialWorld, runCommands, askWorld, validateWorld, projects, projectIds } from '../packages/world';
+test('all registered dossiers have fully sourced snapshots and future qualifications', () => {
+  assert.equal(projects.length, projectIds.length);
+  assert.equal(askWorld('How was Marina Bay Sands built?').project, 'mbs');
   assert.deepEqual(validateWorld(), []);
 });
 test('invalid scene batches are rejected atomically', () => {

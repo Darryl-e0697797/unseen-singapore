@@ -20,6 +20,7 @@
     "schemas:export": "tsx scripts/export-schemas.ts",
     "geography:generate": "python3 pipeline/gis/buildings.py",
     "workflow:check": "tsx scripts/check-workflow.ts",
+    "gate:a": "tsx scripts/agent-gate.ts",
     "build:static": "node scripts/build-static.mjs"
   },
   "engines": {

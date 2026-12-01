@@ -1,0 +1,38 @@
+{
+  "revision": "power-r1",
+  "digest": "3865fc300a4b31a2365a0ba91ee27155cbf85c35351250eae7931cfa4b086bf8",
+  "role": "authorisation",
+  "agent": "/root/gate_authoriser",
+  "decision": "authorise",
+  "summary": "I accept the completed power-r1 research and visual brief and authorise detailed modelling of the transmission cable tunnels exhibit within its reviewed scope.",
+  "findings": [
+    {
+      "area": "Authority and baseline",
+      "finding": "I read the user’s NEWater acceptance and explicit delegation of R1 research review. NEWater is accepted at 7ae4633, power is the sole active project and the original power model still matches the registered baseline. I independently recomputed the five-file research digest and the hashes of the two approvals from different agents.",
+      "evidence": "content/workflow/approval-evidence.md, 30 November 2026 NEWater Gate B and delegated R1 research review. content/workflow/progress.json, newater and power entries. content/workflow/upgrades.json. This report’s package digest and two reviewer receipts.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Civil works, electrical assets and future planning",
+      "finding": "I checked the 2019 civil completion and subsequent reporting of seven commissioned circuits in SP’s FY2019/20 report against the timeline, and checked the separate 2026 national inventory and feasibility study against EMA. The dossier records the conflicting 2018 recollection and identifies the different scopes of the published lengths. Both preceding reviewers found those distinctions in the drawing and the brief.",
+      "evidence": "SP Sustainability Review FY2019/20, printed page 8. EMA Five-Year Energy Infrastructure Plan, 26 October 2026, paragraphs 7–8. power-completion, power-commissioning, power-measure and power-outlook. Evidence review, Civil scope and handover. Experience review, Time and quantity.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Buildable educational scope",
+      "finding": "I inspected the rendered storyboard and matched all eight drawing numbers to the brief. Four states tell the story of a temporary cutterhead and permanent lining, a separate enlarged specimen explains conductor, insulation and jacket, and the street comparison shows what persists through cable renewal. The drawings stay at a thematic, educational scale. Each of the 18 ledger claims resolves to a publication.",
+      "evidence": "docs/briefs/power-r1-storyboard.svg, drawing key 01–08. docs/briefs/power-BUILD-BRIEF.md, The five stops and Map, era and return. content/workflow/power-claims.json and the cited records in power-sources.json and content/research/sources.json.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Evidence due at the build and release gates",
+      "finding": "I retain the experience reviewer’s outstanding checks for the actual moving segment, visible labels, keyboard and reduced-motion use, narrow-phone return navigation and measured production performance. The evidence reviewer’s reuse qualification also stands. Operator images and diagrams lack redistribution clearance, and public linking remains subject to release review. This decision covers the frozen research revision and its original teaching geometry. A separate user decision is required at Gate B.",
+      "evidence": "docs/briefs/power-BUILD-BRIEF.md, Build and Gate B evidence. docs/briefs/power-RESEARCH.md, What was checked and how it may be used. Evidence review, Reuse, civic benefit and release evidence. Experience review, Working-build verification.",
+      "disposition": "limitation"
+    }
+  ],
+  "review_hashes": {
+    "evidence": "902756bcc06dadf5367169c83e5d8d60f924d71fbbc6f717e9e7a87d5764277b",
+    "experience": "f6239c078b0017460a29b32e34f069e786362cf345f39976c83e77d53afaa7d0"
+  }
+}

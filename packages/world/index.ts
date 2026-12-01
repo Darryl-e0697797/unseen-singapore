@@ -1,5 +1,13 @@
 import { z } from 'zod';
 import { detailedExhibitSchema } from './detail';
+import mbsExhibit from '../../content/workflow/mbs-exhibit.json';
+import mbsPublications from '../../content/workflow/mbs-sources.json';
+import coastExhibit from '../../content/workflow/coast-exhibit.json';
+import powerExhibit from '../../content/workflow/power-exhibit.json';
+import powerPublications from '../../content/workflow/power-sources.json';
+import newaterPublications from '../../content/workflow/newater-sources.json';
+import newaterExhibit from '../../content/workflow/newater-exhibit.json';
+import cavernsExhibit from '../../content/workflow/caverns-exhibit.json';
 import reclamationExhibit from '../../content/workflow/reclamation-exhibit.json';
 import barrageExhibit from '../../content/workflow/barrage-exhibit.json';
 import mrtExhibit from '../../content/workflow/mrt-exhibit.json';
@@ -20,6 +28,7 @@ export const notebooks = z
       'coast',
       'caverns',
       'power',
+      'mbs',
     ]),
     z.array(z.object({ title: z.string(), body: z.string() })).length(5),
   )
@@ -43,6 +52,7 @@ export const projectIds = [
   'coast',
   'caverns',
   'power',
+  'mbs',
 ] as const;
 const refs = z.array(z.string()).min(1);
 export const projectSchema = z.object({
@@ -106,7 +116,9 @@ export const projectSchema = z.object({
 });
 export const projects = z.array(projectSchema).parse(
   projectData.map((p) =>
-    p.project_id === 'tuas'
+    p.project_id === 'mbs'
+      ? { ...p, detailed_exhibit: mbsExhibit, claim_ids: mbsExhibit.claim_ids }
+      : p.project_id === 'tuas'
       ? {
           ...p,
           detailed_exhibit: tuasExhibit,
@@ -135,10 +147,24 @@ export const projects = z.array(projectSchema).parse(
                 claim_ids: ['reclamation-present'],
                 current_status: 'Main works completed · testing and commissioning in 2025',
               }
-            : p,
+            : p.project_id === 'coast'
+              ? { ...p, detailed_exhibit: coastExhibit, claim_ids: coastExhibit.claim_ids }
+            : p.project_id === 'power'
+              ? { ...p, detailed_exhibit: powerExhibit, claim_ids: powerExhibit.claim_ids }
+            : p.project_id === 'newater'
+              ? { ...p, detailed_exhibit: newaterExhibit, claim_ids: ['newater-why', 'newater-drawing'] }
+            : p.project_id === 'caverns'
+              ? { ...p, detailed_exhibit: cavernsExhibit, claim_ids: ['caverns-purpose', 'caverns-land'] }
+              : p,
   ),
 );
 export const researchSources = z.array(sourceSchema).parse(sourceData);
+export const catalogueSources = [
+  ...researchSources,
+  ...z.array(sourceSchema).parse(newaterPublications),
+  ...z.array(sourceSchema).parse(powerPublications),
+  ...z.array(sourceSchema).parse(mbsPublications),
+];
 export const eras = z
   .array(
     z.object({
@@ -234,8 +260,9 @@ export function askWorld(question: string) {
     coast: /coast|long island|sea level|resilien/,
     caverns: /cavern|rock|storage/,
     power: /power|electri|cable/,
+    mbs: /\bmbs\b|marina bay sands|skypark|infinity pool/,
   };
-  const id = projectIds.find((id) => keys[id].test(q));
+  const id = keys.mbs.test(q) ? 'mbs' : projectIds.find((id) => keys[id].test(q));
   const yr = years.find((y) => q.includes(String(y))) ?? (q.includes('1950') ? 1958 : undefined);
   const commands: z.infer<typeof commandSchema>[] = [];
   if (id) commands.push({ type: 'focus', project: id });
@@ -244,7 +271,9 @@ export function askWorld(question: string) {
   return {
     commands,
     project: id,
-    message: id
+    message: id === 'mbs'
+      ? 'Opening Marina Bay Sands. Follow the SkyPark bridge, pool and construction story.'
+      : id
       ? `Opening ${projects.find((p) => p.project_id === id)!.title}${/how|built|construct|build/.test(q) ? ' at the first construction stage' : ''}. Explore the sourced chapters below.`
       : yr
         ? `Showing the ${yr === 1958 ? '1950s' : yr} evidence snapshot for every project.`
@@ -252,7 +281,7 @@ export function askWorld(question: string) {
   };
 }
 export function validateWorld() {
-  const ids = new Set(researchSources.map((s) => s.source_id));
+  const ids = new Set(catalogueSources.map((s) => s.source_id));
   const errors: string[] = [];
   for (const p of projects) {
     if (new Set(p.snapshots.map((s) => s.year)).size !== 5)

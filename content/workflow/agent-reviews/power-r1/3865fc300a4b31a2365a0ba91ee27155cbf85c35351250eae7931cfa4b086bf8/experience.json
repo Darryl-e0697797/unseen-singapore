@@ -1,0 +1,40 @@
+{
+  "revision": "power-r1",
+  "digest": "3865fc300a4b31a2365a0ba91ee27155cbf85c35351250eae7931cfa4b086bf8",
+  "role": "experience",
+  "agent": "/root/experience_reviewer",
+  "decision": "approve",
+  "summary": "I approve the power-r1 visitor experience brief for this five-file revision. Its drawings, audience questions and acceptance tests define an achievable interactive exhibit.",
+  "findings": [
+    {
+      "area": "Street and construction story",
+      "finding": "The five stops give visitors observable choices. The fixed street makes disruption comparable. In the four-state civil sequence the removable cutterhead, the individual lining piece and the completed permanent ring have distinct roles. The fitted cable is present only after the machine leaves. The Gate B instruction to check the segment seating and both cable states addresses the step the static drawing cannot demonstrate.",
+      "evidence": "docs/briefs/power-BUILD-BRIEF.md, The five stops, rows 1–5 and Build and Gate B evidence. docs/briefs/power-r1-storyboard.svg, Compare the street and Build a ring.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Drawing key and cable scale",
+      "finding": "I inspected the rendered board and matched the eight callouts to the numbered list and the brief. The enlarged specimen has the jacket outside, insulation around the core and conductor at the centre. The note about omitted layers matters because the engineering reference also shows a metallic sheath. The instructional diagram gives each role a selectable purpose without asserting the exact cable installed in Singapore.",
+      "evidence": "docs/briefs/power-r1-storyboard.svg, Read a cable and What am I looking at? docs/briefs/power-BUILD-BRIEF.md, drawing key 01–08. National Grid, Strategic Options Report Update, Appendix C para 1.3.3 and Figure C.4, https://www.nationalgrid.com/document/154026/download",
+      "disposition": "verified"
+    },
+    {
+      "area": "Time and quantity",
+      "finding": "The board labels 40 km as the operator’s 2019 project and about 50 km as the October 2026 national tunnel inventory. The brief distinguishes electrical commissioning by FY2019/20, the separate cable-length units, and the feasibility study. Earlier eras remove programme equipment. The 2050 exercise asks about replacing an asset in a retained civil space without drawing a future network.",
+      "evidence": "docs/briefs/power-RESEARCH.md, What happened, and which figure belongs to which project? content/workflow/power-claims.json, power-completion, power-commissioning, power-measure and power-outlook. EMA, 26 October 2026, paras 7–8, https://www.ema.gov.sg/news-events/news/media-releases/2026/five-year-infrastructure-plan-to-meet-unpredecented-future-demand",
+      "disposition": "verified"
+    },
+    {
+      "area": "Return navigation and accessibility",
+      "finding": "The scope calls for an island-scale thematic selection and a functional electricity supply chain. Distinct returns take the visitor back to that context or to the Singapore overview. Reselection starts at the street. Keyboard and touch selection, announcements, moving leader anchors, visibility filtering, reduced-motion end states, 320 and 390 px layouts, transfer failure and retry all have explicit build checks.",
+      "evidence": "docs/briefs/power-BUILD-BRIEF.md, What am I looking at?, Map, era and return, and Build and Gate B evidence.",
+      "disposition": "verified"
+    },
+    {
+      "area": "Working-build verification",
+      "finding": "A static review drawing cannot establish phone label fit, keyboard focus, the moving segment’s final alignment or frame performance. The brief requests actual desktop and narrow-phone captures and measurements of model load, JavaScript, draws, triangles and orbit behaviour in both quality modes. Those are outstanding implementation checks for Gate B.",
+      "evidence": "docs/briefs/power-BUILD-BRIEF.md, Build and Gate B evidence. The starter asset report records 239,872 bytes, 4,912 triangles and eight meshes. The proposed model has a 512 KiB ceiling and at most 35 groups.",
+      "disposition": "limitation"
+    }
+  ]
+}

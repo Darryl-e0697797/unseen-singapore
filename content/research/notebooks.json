@@ -67,24 +67,24 @@
   ],
   "newater": [
     {
-      "title": "Separate collection from purification",
-      "body": "DTSS collects and conveys used water; reclamation treats it; NEWater applies further purification. Presenting these as connected systems explains why resilience depends on multiple facilities and interfaces. The exhibit is a process schematic rather than a piping and instrumentation diagram."
+      "title": "Define the handover",
+      "body": "DTSS carries used water to a reclamation plant. Check which treatment has already happened before choosing the first NEWater membrane."
     },
     {
-      "title": "Three treatment barriers",
-      "body": "PUB describes microfiltration or ultrafiltration, reverse osmosis and ultraviolet disinfection. The explanatory sequence lets a visitor separate membrane pre-treatment, dissolved-substance removal and final disinfection. It does not calculate removal performance, membrane flux, UV dose or the quality of a sample."
+      "title": "Follow both outputs",
+      "body": "Account for the water in both reverse-osmosis streams. Product water crosses the membrane. Concentrate carries rejected substances along with some water."
     },
     {
-      "title": "The innovation is also a qualification process",
-      "body": "PUB\u2019s history describes an earlier investigation, a later reconsideration as technology matured, demonstration around 2000 and the first factories in 2003. Moving from a plausible process to public infrastructure includes evidence-building and operational confidence; an idea alone does not establish a dependable supply."
+      "title": "Match the route to the use",
+      "body": "Trace a chipmaking supply to its customer. For a dry-period reservoir top-up, include blending and waterworks treatment before the household."
     },
     {
-      "title": "A planning lens for the plant",
-      "body": "Ask about the quality and variability of incoming water, membrane protection, maintenance access, energy, replacement cycles, monitoring and interfaces with users. These are general process-engineering questions. This repository has no plant-specific performance guarantee or commissioned operating envelope."
+      "title": "Share a footprint",
+      "body": "Changi stacked the later purification works over the plant supplying its feed. The two building uses and the transfer between them belong in the same design discussion."
     },
     {
-      "title": "Do not universalise a trial",
-      "body": "Later accounts discuss technologies such as membrane bioreactors and flow reversal in particular development contexts. A published trial or improvement is not evidence that every NEWater facility already uses the same configuration. The model shows the public high-level treatment sequence only."
+      "title": "Compare feed designs",
+      "body": "In the third Changi design, upstream membrane bioreactors supply filtrate to reverse osmosis. Check which site and date a process diagram represents."
     }
   ],
   "barrage": [
@@ -142,7 +142,7 @@
     },
     {
       "title": "Preparatory work is not the final project",
-      "body": "URA\u2019s September 2026 update schedules preparatory reclamation from end-2026 and explicitly distinguishes its area from the final Long Island profile. The 3D islands are therefore envisioned generic geometry. They must not be read as a traced official island outline or an as-built condition."
+      "body": "URA\u2019s 17 November 2026 announcement records land investigations underway since September. It schedules preparatory works at sea west of Bedok Jetty from January 2027, beginning with the removal of seabed obstructions. The eventual shoreline depends on the main studies. The model illustrates an envisioned layout."
     },
     {
       "title": "Programme around existing activities",
@@ -156,45 +156,67 @@
   "caverns": [
     {
       "title": "Move a use, release a surface",
-      "body": "JTC describes underground hydrocarbon storage as a way to conserve valuable surface land. The story is about three-dimensional land use: a storage requirement can be accommodated below ground while other economic activity uses the surface."
+      "body": "Underground storage left industrial land available at the surface. Compare the same plot with tanks and with another possible industrial use, then ask how much additional building cost the land saving justified."
     },
     {
       "title": "Access constrains excavation",
-      "body": "An underground chamber depends on access and construction logistics before it can become usable storage space. The model separates access, excavation, support and fit-out. It does not reproduce actual shaft coordinates, cavern topology, ground support or the containment design."
+      "body": "The team needed access for workers, equipment and excavated material. The temporary vignette shows that job separately from the representative chamber. Engineers checked the exposed ground as work progressed."
     },
     {
       "title": "Planning can be as consequential as digging",
-      "body": "JTC describes a fifteen-year journey comprising six years of planning and nine of construction. This is useful evidence against treating a major underground asset as only a tunnelling programme. Feasibility, site understanding, interfaces and the end use are part of making the project possible."
+      "body": "JTC dates conceptual planning to 2001. Groundbreaking followed in 2007 and main underground works in 2009. Two caverns were operational in 2014. The final three were completed in 2017."
     },
     {
       "title": "Review the whole storage system",
-      "body": "A technically useful review asks how geology, excavation stability, access, containment, operations and surface interfaces are assessed together. The exhibit does not disclose operating procedures or assert a particular containment mechanism beyond the sources actually represented."
+      "body": "Ground stability, containment and materials reuse each need different evidence. Compare field observations of the rock, the project engineer\u2019s account of surrounding groundwater and Samwoh\u2019s tests of excavated material."
     },
     {
       "title": "Read the headline measurements carefully",
-      "body": "The sourced 150-metre depth, 1.47-million-cubic-metre storage volume and surface-land saving describe different dimensions of value. The schematic is deliberately compact and exaggerated for visibility; a measurement taken from it is not evidence of a real chamber cross-section."
+      "body": "JTC describes the facility as about 130 metres beneath the seabed. Up to 1.47 million cubic metres measures total storage capacity. About 60 hectares measures land saved. The teaching section uses an illustrative vertical scale."
     }
   ],
   "power": [
     {
-      "title": "The lifecycle reason for a tunnel",
-      "body": "SP\u2019s account links dedicated cable tunnels with long-term reliability and easier cable installation or replacement while reducing repeated disruption at the surface. The civil tunnel and the cables it accommodates have related but different renewal cycles."
+      "title": "What changes at street level?",
+      "body": "Look at the same street twice. An open trench interrupts the surface. An existing tunnel can give the replacement work a different place to happen."
     },
     {
-      "title": "Civil access before network fit-out",
-      "body": "The representative sequence separates shaft access, tunnel excavation and lining, cable supports, then cable installation. This shows the dependency between civil space and the electricity equipment using it. The drawing contains no real electrical network topology."
+      "title": "Learn from the ground",
+      "body": "Ground investigation helps engineers plan the excavation. The project team used observations while tunnelling to help interpret changing conditions."
     },
     {
-      "title": "Make maintenance a spatial problem",
-      "body": "Cable support, inspection access and replacement logistics need physical room. The cross-section invites a visitor to inspect that relationship. Rack spacing, cable count and clearance in this model are invented illustrative geometry, not disclosed design standards."
+      "title": "Build a permanent ring",
+      "body": "The cutterhead excavates and then moves on. A curved segment takes its place in the lining. Several segments make a protective ring that stays in the ground."
     },
     {
-      "title": "Construction and service are separate milestones",
-      "body": "An earlier SP article describes construction from 2012 and a forward-looking completion programme. The later sustainability report confirms completion in 2019. The timeline uses the later evidence for completion rather than recycling an old forecast as a fact."
+      "title": "Follow the electrical handover",
+      "body": "A completed civil passage can receive cable supports and cables. The separate commissioning milestone records when electrical circuits were brought into service."
     },
     {
-      "title": "Boundaries of public explanation",
-      "body": "The project can explain why underground utility space is useful without publishing exact routes, access locations, live circuit arrangements or protection settings. The 2050 lens discusses the value of maintainable infrastructure; it does not predict the future network configuration."
+      "title": "Read the unit before the number",
+      "body": "The 2019 figure belongs to a named civil programme. EMA’s 2026 figure covers national tunnel length. More than one length of cable can share a civil space."
+    }
+  ],
+  "mbs": [
+    {
+      "title": "Read the skyline from the bay",
+      "body": "Trace the two bridge spans across open air, then the north tip that projects past Tower 3. The bays between the towers preserve sightlines."
+    },
+    {
+      "title": "Follow a load",
+      "body": "Watch the upper and lower bearing marks. Even when the marks separate, vertical weight still passes through the supported contact."
+    },
+    {
+      "title": "Follow the wet boundary",
+      "body": "Trace one shell floor to the next. A flexible connection stays joined to both underwater ends while their relative position changes."
+    },
+    {
+      "title": "Ask what each test proves",
+      "body": "Ground assembly and roof lifting solved an erection problem. A full-size local movement test investigated the pool joint. Safdie and the fabricator describe their own evidence."
+    },
+    {
+      "title": "Return to the edge",
+      "body": "The horizontal lip makes the infinity edge visible. Adjustable supports allow re-levelling over time. Choose a feature to inspect in the envisioned future exercise."
     }
   ]
 }

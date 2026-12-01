@@ -1,8 +1,9 @@
 'use client';
-import { useEffect, useMemo, useRef } from 'react';
-import { Html, Line, useGLTF } from '@react-three/drei';
-import { useThree, useFrame } from '@react-three/fiber';
-import type { Line2, LineSegments2 } from 'three-stdlib';
+import { useModel } from './use-model';
+import { useEffect, useMemo } from 'react';
+import { Html, Line } from '@react-three/drei';
+import { useThree } from '@react-three/fiber';
+import SectionLabels from './section-labels';
 import { Mesh, MeshStandardMaterial, Vector3, Euler } from 'three';
 import {
   barrageLabels,
@@ -11,82 +12,6 @@ import {
   barrageSection,
   type BarrageControls,
 } from './barrage-controls';
-function BarrageLabels({
-  labels,
-  selected,
-  onInspect,
-}: {
-  labels: ReturnType<typeof barrageLabels>;
-  selected: number;
-  onInspect: (id: number) => void;
-}) {
-  const buttons = useRef(new Map<number, HTMLButtonElement>()),
-    lines = useRef(new Map<number, Line2 | LineSegments2>());
-  const { camera, size } = useThree();
-  useFrame(() => {
-    const points = labels
-      .map((p) => {
-        const v = new Vector3(...p.position).project(camera);
-        return { p, v, x: ((v.x + 1) * size.width) / 2, y: ((1 - v.y) * size.height) / 2 };
-      })
-      .sort((a, b) => a.x - b.x);
-    const placed: { x: number; y: number }[] = [];
-    points.forEach(({ p, v, x, y }, i) => {
-      const button = buttons.current.get(p.id);
-      if (!button) return;
-      let cx = Math.max(24, Math.min(size.width - 24, x)),
-        cy = Math.max(28, Math.min(size.height - 28, y - 22));
-      if (size.width < 600) {
-        cx = ((i + 0.5) * size.width) / points.length;
-        cy = size.height - 26;
-      } else {
-        let tries = 0;
-        while (
-          placed.some((q) => Math.abs(q.x - cx) < 38 && Math.abs(q.y - cy) < 38) &&
-          tries++ < 8
-        )
-          cy = Math.max(25, cy - 40);
-      }
-      placed.push({ x: cx, y: cy });
-      button.style.transform = `translate(${cx - x}px,${cy - y}px)`;
-      v.x = (cx / size.width) * 2 - 1;
-      v.y = 1 - (cy / size.height) * 2;
-      v.unproject(camera);
-      lines.current.get(p.id)?.geometry.setPositions([...p.position, ...v.toArray()]);
-    });
-  });
-  return (
-    <>
-      {labels.map((p) => (
-        <group key={p.id}>
-          <Line
-            ref={(el) => {
-              if (el) lines.current.set(p.id, el);
-              else lines.current.delete(p.id);
-            }}
-            points={[p.position, [p.position[0], p.position[1] + 2, p.position[2]]]}
-            color="#e5d09c"
-            lineWidth={1}
-          />
-          <Html position={p.position} center zIndexRange={[8, 0]}>
-            <button
-              ref={(el) => {
-                if (el) buttons.current.set(p.id, el);
-                else buttons.current.delete(p.id);
-              }}
-              className="mrt-hotspot barrage-hotspot"
-              aria-label={`Inspect Barrage structure ${p.id}: ${p.title}`}
-              aria-pressed={selected === p.id}
-              onClick={() => onInspect(p.id)}
-            >
-              {String(p.id).padStart(2, '0')}
-            </button>
-          </Html>
-        </group>
-      ))}
-    </>
-  );
-}
 export default function BarrageScene({
   value,
   onInspect,
@@ -100,7 +25,7 @@ export default function BarrageScene({
   mode: string;
   stage: number;
 }) {
-  const { scene } = useGLTF('/models/world-barrage.glb');
+  const { scene } = useModel('/models/world-barrage.glb');
   const { gl, invalidate } = useThree();
   const model = useMemo(() => {
     const s = scene.clone(true);
@@ -169,7 +94,8 @@ export default function BarrageScene({
   return (
     <group>
       <primitive object={model} />
-      <BarrageLabels
+      <SectionLabels
+        exhibit="Barrage"
         labels={barrageLabels(value, mode, stage, year)}
         selected={value.component}
         onInspect={onInspect}

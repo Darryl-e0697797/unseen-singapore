@@ -1,13 +1,16 @@
 'use client';
-import { hasDetailedDemo, detailedDemoCount, demoLabel } from './demo-readiness';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { demoLabel, type CatalogueProps } from './demo-readiness';
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import { type Map as LibreMap, type StyleSpecification, type RasterTileSource } from 'maplibre-gl';
 import { projects, type Project, type ProjectId, type Year } from '@unseen/world';
 import { mapLocations, mapViews, surfaceSource } from '@unseen/world/geography';
+import island from '../../../../content/geography/singapore.json';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './surface-map.css';
+import { sitePath } from '../site-path';
 import { surfaceBearing, surfaceFraming, surfacePitch } from './surface-camera';
+import CoastMapLayer from './coast-map-layer';
 import ReclamationMapLayer from './reclamation-map-layer';
 import BarrageMapLayer from './barrage-map-layer';
 import MrtMapLayer from './mrt-map-layer';
@@ -40,33 +43,45 @@ const systemGroups = [
   { id: 'all', label: 'All systems' },
   { id: 'detailed', label: 'Detailed' },
   { id: 'simplified', label: 'Simplified' },
+  { id: 'review', label: 'In review' },
   { id: 'water', label: 'Water' },
   { id: 'land', label: 'Land & coast' },
   { id: 'underground', label: 'Underground' },
 ] as const;
-const groups: Record<string, ProjectId[]> = {
+const cityBounds: [[number, number], [number, number]] = [[103.5, 1.13], [104.2, 1.5]];
+const islandBounds: [[number, number], [number, number]] = [[102.5, 0.6], [105.1, 2.1]];
+const thematicGroups: Record<string, readonly ProjectId[]> = {
   all: projects.map((p) => p.project_id),
-  detailed: projects.filter(hasDetailedDemo).map((p) => p.project_id),
-  simplified: projects.filter((p) => !hasDetailedDemo(p)).map((p) => p.project_id),
   water: ['dtss', 'newater', 'barrage'],
   land: ['tuas', 'reclamation', 'coast'],
   underground: ['dtss', 'mrt', 'caverns', 'power'],
 };
+const subscribeControls = () => () => {};
 export default function SurfaceMap({
+  detailedIds,
+  reviewIds,
   initialProject,
   year,
   hidden,
   onEnter,
   onCatalog,
   reduceMotion,
-}: {
+}: CatalogueProps & {
   year: Year;
-  initialProject?: 'tuas' | 'mrt' | 'barrage' | 'reclamation' | null;
+  initialProject?: 'tuas' | 'mrt' | 'barrage' | 'reclamation' | 'caverns' | 'newater' | 'power' | 'coast' | 'mbs' | null;
   hidden: boolean;
   onEnter: (p: Project) => void;
   onCatalog: () => void;
   reduceMotion: boolean;
 }) {
+  const groups = useMemo<Record<string, readonly ProjectId[]>>(() => ({
+    ...thematicGroups,
+    detailed: detailedIds,
+    review: reviewIds,
+    simplified: projects.filter((p) => !detailedIds.includes(p.project_id) && !reviewIds.includes(p.project_id)).map((p) => p.project_id),
+  }), [detailedIds, reviewIds]);
+  const controlsReady = useSyncExternalStore(subscribeControls, () => true, () => false);
+  const pendingFocus = useRef<ProjectId | null>(null);
   const container = useRef<HTMLDivElement>(null),
     map = useRef<LibreMap | null>(null),
     markers = useRef<maplibregl.Marker[]>([]),
@@ -91,16 +106,18 @@ export default function SurfaceMap({
     [view, setView] = useState('Marina Bay'),
     [loadError, setLoadError] = useState(false),
     [retry, setRetry] = useState(0),
-    [readyVersion, setReadyVersion] = useState(0);
+    [readyMap, setReadyMap] = useState<LibreMap | null>(null);
   const selectedProject = projects.find((p) => p.project_id === selected) ?? null;
   useEffect(() => {
     onEnterRef.current = onEnter;
     motion.current = reduceMotion;
   }, [onEnter, reduceMotion]);
   const visit = useCallback((id: ProjectId) => {
+    pendingFocus.current = id;
     setSelected(id);
     // Preserve the approved network fit extents in selected-project context.
-    map.current?.setMinZoom(9.5);
+    map.current?.setMaxBounds(id === 'power' ? islandBounds : cityBounds);
+    map.current?.setMinZoom(id === 'power' ? 8.2 : 9.5);
     if (id === 'dtss') {
       setPhase1(true);
       setPhase2(true);
@@ -127,6 +144,51 @@ export default function SurfaceMap({
           duration: motion.current ? 0 : 1600,
         },
       );
+      return;
+    }
+    if (id === 'mbs') {
+      const narrow = innerWidth <= 760;
+      if (narrow && map.current) {
+        const mapHeight = map.current.getContainer().clientHeight;
+        const cardHeight = Math.min(window.innerHeight * 0.47, 340);
+        const available = Math.max(80, mapHeight - cardHeight - 54);
+        map.current.easeTo({
+          center: mapLocations.mbs.coordinate, zoom: 14.1, pitch: 0, bearing: 0,
+          padding: { top: 0, left: 0, right: 0, bottom: 0 },
+          offset: [0, 0.57 * available + (innerWidth <= 350 ? 46 : 0) - mapHeight / 2],
+          duration: motion.current ? 0 : 650,
+        });
+        return;
+      }
+      map.current?.fitBounds([[103.8506,1.2802],[103.8642,1.2892]], {
+        padding: {left:335,right:330,top:105,bottom:75},
+        maxZoom:15.8, pitch:0, bearing:0, duration:motion.current?0:850,
+      });
+      return;
+    }
+    if (id === 'coast') {
+      const narrow = innerWidth <= 760;
+      map.current?.fitBounds([[103.918,1.293],[103.966,1.317]], {
+        padding: narrow ? {left:30,right:30,top:75,bottom:208} : {left:310,right:345,top:110,bottom:65},
+        maxZoom:14, pitch:0, bearing:0, duration:motion.current?0:850,
+      });
+      return;
+    }
+    if (id === 'power') {
+      const narrow = innerWidth <= 760;
+      map.current?.fitBounds([[103.60, 1.22], [104.04, 1.47]], {
+        padding: narrow ? { top: 64, bottom: 165, left: 20, right: 20 } : { top: 80, bottom: 100, left: 310, right: 300 },
+        maxZoom: 10.5, pitch: 0, bearing: 0,
+        duration: motion.current ? 0 : 750,
+      });
+      return;
+    }
+    if (id === 'newater') {
+      const narrow=innerWidth<=760;
+      map.current?.fitBounds([[103.922,1.309],[103.999,1.348]], {
+        padding:narrow ? {left:45,right:45,top:110,bottom:280} : {left:340,right:395,top:110,bottom:100},
+        maxZoom:13.5,pitch:0,bearing:0,duration:motion.current?0:1200,
+      });
       return;
     }
     if (id === 'mrt') {
@@ -216,16 +278,19 @@ export default function SurfaceMap({
     });
   }, []);
   useEffect(() => {
-    if (!initialProject || readyVersion === 0 || hidden) return;
+    if (readyMap && pendingFocus.current) visit(pendingFocus.current);
+  }, [readyMap, visit]);
+  useEffect(() => {
+    if (!initialProject || !readyMap || hidden) return;
     const frame = requestAnimationFrame(() => visit(initialProject));
     return () => cancelAnimationFrame(frame);
-  }, [initialProject, readyVersion, hidden, visit]);
+  }, [initialProject, readyMap, hidden, visit]);
   useEffect(() => {
     if (!container.current) return;
     let active = true;
     const controller = new AbortController();
     const start = mapViews.marina;
-    maplibregl.setWorkerUrl('/vendor/maplibre/maplibre-gl-worker.mjs');
+    maplibregl.setWorkerUrl(sitePath('/vendor/maplibre/maplibre-gl-worker.mjs'));
     maplibregl.setWorkerCount(2);
     let m: LibreMap;
     try {
@@ -254,10 +319,7 @@ export default function SurfaceMap({
             container.current?.clientHeight ?? innerHeight,
           ),
         }),
-        maxBounds: [
-          [103.5, 1.13],
-          [104.2, 1.5],
-        ],
+        maxBounds: cityBounds,
         attributionControl: false,
         renderWorldCopies: false,
         canvasContextAttributes: { antialias: true },
@@ -294,9 +356,10 @@ export default function SurfaceMap({
     m.on('resize', () => {
       const el = m.getContainer();
       m.setMinZoom(
-        m.getMinZoom() < 11 ? 9.5 : surfaceFraming(el.clientWidth, el.clientHeight).minZoom,
+        pendingFocus.current === 'power' ? 8.2 : m.getMinZoom() < 11 ? 9.5 : surfaceFraming(el.clientWidth, el.clientHeight).minZoom,
       );
-      m.setPitch(surfacePitch(m.getZoom(), m.getPitch(), el.clientWidth, el.clientHeight));
+      const nextPitch = surfacePitch(m.getZoom(), m.getPitch(), el.clientWidth, el.clientHeight);
+      if (Math.abs(nextPitch - m.getPitch()) > 0.01) m.setPitch(nextPitch);
     });
     m.on('moveend', () => {
       const c = m.getCenter();
@@ -324,14 +387,14 @@ export default function SurfaceMap({
     }, 18000);
     m.on('load', () => {
       m.getCanvas().dataset.surface = 'onemap';
-      setReadyVersion((v) => v + 1);
+      setReadyMap(m);
       for (const [i, p] of projects.entries()) {
         const el = document.createElement('button');
         el.className = 'geo-marker';
         el.dataset.project = p.project_id;
         el.style.setProperty('--project-color', p.color);
         el.setAttribute('aria-label', `Locate ${p.title}`);
-        el.title = `${p.title} · ${demoLabel(p)}`;
+        el.title = `${p.title} · ${demoLabel(p, detailedIds, reviewIds)}`;
         const number = document.createElement('span');
         number.className = 'geo-marker-number';
         number.textContent = String(i + 1).padStart(2, '0');
@@ -353,7 +416,7 @@ export default function SurfaceMap({
             .addTo(m),
         );
       }
-      fetch('/geography/cbd-buildings.geojson', { signal: controller.signal })
+      fetch(sitePath('/geography/cbd-buildings.json'), { signal: controller.signal })
         .then((r) => {
           if (!r.ok) throw new Error('Building layer unavailable');
           return r.json();
@@ -364,7 +427,7 @@ export default function SurfaceMap({
             type: 'geojson',
             data,
             attribution:
-              '<a href="/geography/cbd-buildings.geojson" target="_blank">CBD derived data · ODbL</a>',
+              `<a href="${sitePath('/geography/cbd-buildings.geojson')}" target="_blank">CBD derived data · ODbL</a>`,
           });
           m.addLayer({
             id: 'cbd-massing',
@@ -433,8 +496,9 @@ export default function SurfaceMap({
       markers.current = [];
       m.remove();
       map.current = null;
+      setReadyMap(null);
     };
-  }, [visit, retry]);
+  }, [visit, retry, detailedIds, reviewIds]);
   useEffect(() => {
     markers.current.forEach((marker) => {
       const el = marker.getElement();
@@ -447,20 +511,27 @@ export default function SurfaceMap({
         p.snapshots.find((s) => s.year === year)!.status === 'pre-project',
       );
     });
-  }, [filter, selected, year, readyVersion]);
+  }, [filter, selected, year, readyMap, groups]);
   useEffect(() => {
     const m = map.current;
     if (m?.getLayer('cbd-massing'))
       m.setLayoutProperty(
         'cbd-massing',
         'visibility',
-        buildings && pitched && year === 2026 ? 'visible' : 'none',
+        !hidden && buildings && pitched && year === 2026 ? 'visible' : 'none',
       );
-  }, [buildings, buildingsReady, pitched, year]);
+  }, [hidden, buildings, buildingsReady, pitched, year]);
+  useEffect(() => {
+    const m = map.current;
+    if (hidden) m?.stop();
+    if (m?.getLayer('onemap-plan')) m.setLayoutProperty('onemap-plan', 'visibility', hidden ? 'none' : 'visible');
+  }, [hidden, readyMap]);
   useEffect(() => {
     if (!hidden) map.current?.resize();
   }, [hidden]);
   function returnToOverview() {
+    pendingFocus.current = null;
+    map.current?.setMaxBounds(cityBounds);
     const start = mapViews.marina;
     setSelected(null);
     setFilter('all');
@@ -480,6 +551,7 @@ export default function SurfaceMap({
     });
   }
   function bookmark(key: keyof typeof mapViews) {
+    pendingFocus.current = null;
     const v = mapViews[key];
     setView(v.label);
     setSelected(null);
@@ -520,7 +592,7 @@ export default function SurfaceMap({
             container.current?.clientWidth ?? innerWidth,
             container.current?.clientHeight ?? innerHeight,
           ).minZoom
-        : 9.5,
+        : pendingFocus.current === 'power' ? 8.2 : 9.5,
     );
     setLayer(value);
     setTileStatus('loading');
@@ -529,6 +601,58 @@ export default function SurfaceMap({
       `https://www.onemap.gov.sg/maps/tiles/${value}/{z}/{x}/{y}.png`,
     ]);
   }
+  useEffect(() => {
+    if (!readyMap || selected !== 'power' || hidden) return;
+    const id = 'power-island-context';
+    readyMap.addSource(id, {
+      type: 'geojson',
+      data: { type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: island.lon_lat_rings } },
+      attribution: 'Mainland outline · Natural Earth',
+    });
+    readyMap.addLayer({
+      id, type: 'fill', source: id,
+      paint: { 'fill-color': '#789f8c', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 9, 0.72, 11, 0.32, 13, 0.05] },
+    });
+    readyMap.addLayer({
+      id: id + '-outline', type: 'line', source: id,
+      paint: { 'line-color': '#c3c59e', 'line-width': 1.8, 'line-opacity': 0.9 },
+    });
+    const canvas = readyMap.getCanvas();
+    const recordOutline = () => {
+      if (readyMap.getLayer(id)) {
+        canvas.dataset.powerIslandFeatures = String(readyMap.queryRenderedFeatures({ layers: [id] }).length);
+      }
+    };
+    readyMap.on('idle', recordOutline);
+    readyMap.on('moveend', recordOutline);
+    return () => {
+      readyMap.off('idle', recordOutline);
+      readyMap.off('moveend', recordOutline);
+      delete canvas.dataset.powerIslandFeatures;
+      if (!readyMap.getStyle()) return;
+      if (readyMap.getLayer(id + '-outline')) readyMap.removeLayer(id + '-outline');
+      if (readyMap.getLayer(id)) readyMap.removeLayer(id);
+      if (readyMap.getSource(id)) readyMap.removeSource(id);
+    };
+  }, [selected, readyMap, hidden]);
+  useEffect(() => {
+    if (!readyMap || selected!=='newater') return;
+    const places: [string,[number,number]][] = [
+      ['Bedok',[103.93,1.325]], ['Changi',mapLocations.dtss.coordinate],
+    ];
+    const pins=places.map(([name,point]) => {
+      const element=document.createElement('span');
+      element.className='newater-district';
+      element.textContent=name;
+      return new maplibregl.Marker({element}).setLngLat(point).addTo(readyMap);
+    });
+    return () => { for (const pin of pins) pin.remove(); };
+  },[selected,readyMap]);
+  const entryButton = selectedProject && (
+    <button className="enter-engineering" onClick={() => onEnterRef.current(selectedProject)}>
+      {detailedIds.includes(selectedProject.project_id) ? 'Enter the engineering story' : selectedProject.detailed_exhibit ? 'Open the exhibit in review' : 'Explore simplified demo'} <span>↗</span>
+    </button>
+  );
   const matches = projects.filter(
     (p) =>
       groups[filter].includes(p.project_id) &&
@@ -538,24 +662,27 @@ export default function SurfaceMap({
   );
   return (
     <section
-      className={`geographic-surface ${selected === 'dtss' ? 'show-dtss-network' : selected === 'mrt' ? 'show-mrt-network' : selected === 'barrage' ? 'show-barrage-network' : selected === 'reclamation' ? 'show-reclamation-network' : ''}`}
+      className={`geographic-surface ${selected === 'dtss' ? 'show-dtss-network' : selected === 'mrt' ? 'show-mrt-network' : selected === 'barrage' ? 'show-barrage-network' : selected === 'reclamation' ? 'show-reclamation-network' : selected === 'mbs' ? 'show-mbs-context' : selected === 'coast' ? 'show-coast-context' : ''}`}
       hidden={hidden}
+      inert={!controlsReady}
+      data-controls-ready={controlsReady}
       aria-label="Singapore surface atlas"
     >
       <div className="geographic-map" ref={container} />
-      {selected === 'mrt' && readyVersion > 0 && map.current && (
-        <MrtMapLayer map={map.current} year={year} onBack={returnToOverview} />
+      {selected === 'coast' && !hidden && readyMap && <CoastMapLayer map={readyMap} year={year} />}
+      {selected === 'mrt' && readyMap && (
+        <MrtMapLayer map={readyMap} year={year} onBack={returnToOverview} />
       )}
-      {selected === 'reclamation' && readyVersion > 0 && map.current && (
-        <ReclamationMapLayer map={map.current} />
+      {selected === 'reclamation' && readyMap && (
+        <ReclamationMapLayer map={readyMap} />
       )}
-      {selected === 'barrage' && readyVersion > 0 && map.current && (
-        <BarrageMapLayer map={map.current} />
+      {selected === 'barrage' && readyMap && (
+        <BarrageMapLayer map={readyMap} />
       )}
-      {selected === 'tuas' && readyVersion > 0 && map.current && <TuasMapLayer map={map.current} />}
-      {selected === 'dtss' && readyVersion > 0 && map.current && (
+      {selected === 'tuas' && readyMap && <TuasMapLayer map={readyMap} />}
+      {selected === 'dtss' && readyMap && (
         <DtssMapLayer
-          map={map.current}
+          map={readyMap}
           phase1={phase1}
           phase2={phase2}
           landmarks={landmarks}
@@ -628,9 +755,9 @@ export default function SurfaceMap({
           />
           <span className="search-count">{matches.length}</span>
         </label>
-        <div className="demo-counts" aria-label="Demo levels"><span><b>{detailedDemoCount}</b> Detailed</span><span><b>{projects.length - detailedDemoCount}</b> Simplified</span></div>
+        <div className="demo-counts" aria-label="Demo levels"><span><b>{detailedIds.length}</b> Detailed</span><span><b>{groups.simplified.length}</b> Simplified</span>{reviewIds.length > 0 && <span><b>{reviewIds.length}</b> In review</span>}</div>
         <div className="surface-filters" aria-label="Filter engineering systems">
-          {systemGroups.map((g) => (
+          {systemGroups.filter((g) => g.id !== 'review' || reviewIds.length > 0).map((g) => (
             <button key={g.id} aria-pressed={filter === g.id} onClick={() => setFilter(g.id)}>
               {g.label}
             </button>
@@ -659,13 +786,17 @@ export default function SurfaceMap({
                   </strong>
                                     <small>{year === 2026 ? p.theme : snapshot.status.replaceAll('-', ' ')}</small>
                 </span>
-                <span className="demo-level-badge">{demoLabel(p)}</span>
+                <span className="demo-level-badge">{demoLabel(p, detailedIds, reviewIds)}</span>
                 <span>↗</span>
               </button>
             );
           })}
           {!matches.length && (
-            <p className="surface-no-results">No matching project. Try water, Tuas or MRT.</p>
+            <p className="surface-no-results">
+              {filter === 'simplified' && groups.simplified.length === 0
+                ? (reviewIds.length ? 'All introductory exhibits have been completed.' : 'Every exhibit in this catalogue is Detailed.')
+                : 'No matching project. Try water, Tuas or MRT.'}
+            </p>
           )}
         </div>
         <button className="atlas-link" onClick={onCatalog}>
@@ -718,6 +849,48 @@ export default function SurfaceMap({
             </button>
           </div>
           <h2>{selectedProject.title}</h2>
+          {selected === 'mbs' && (
+            <div className="mbs-map-entry">
+              {entryButton}
+              <a href={sitePath('/explore/mbs/')}>Read the illustrated story</a>
+              <p>{year < 2026 ? 'Present-day map marker. The original hotel had yet to open.' : 'The marker identifies Tower 2 of the original hotel on Bayfront Avenue.'}</p>
+              <a href="https://www.openstreetmap.org/way/172307472" target="_blank" rel="noreferrer">Tower 2 · © OpenStreetMap contributors</a>
+              <button type="button" onClick={returnToOverview}>← Back to Singapore</button>
+            </div>
+          )}
+          {selected === 'coast' && entryButton}
+          {selected === 'coast' && (
+            <div className="dtss-network-key coast-map-context">
+              <span>East Coast Park · Bedok Jetty</span>
+              <p>{year < 2026 ? 'Present-day park geography accompanies the historical caption.' :
+                'Marine preparation is scheduled west of Bedok Jetty from January 2027. The eastern phase follows the 2029 Southeast Asian Games.'}</p>
+              <small>Direction labels indicate phasing. The eventual shoreline is under study.</small>
+              <a href="https://www.ura.gov.sg/news/media/pr26-79/" target="_blank" rel="noreferrer">URA and HDB · works schedule</a>
+              <a href="https://www.openstreetmap.org/way/44352764" target="_blank" rel="noreferrer">Jetty point · © OpenStreetMap contributors</a>
+              <button type="button" onClick={returnToOverview}>← Back to Singapore</button>
+            </div>
+          )}
+          {selected === 'power' && (
+            <div className="dtss-network-key power-map-context">
+              <b>Singapore’s transmission network</b>
+              <p>Power stations feed the transmission grid. Distribution then delivers electricity to homes and businesses.</p>
+              <span>Thematic island view · generalised mainland outline</span>
+              <button onClick={returnToOverview}>← Back to Singapore</button>
+            </div>
+          )}
+          {selected === 'newater' && (
+            <div className="dtss-network-key">
+              <span>Eastern water loop · district context</span>
+              <p>Bedok hosted the 2000 demonstration. In Changi, NEWater factories share the reclamation plant’s footprint. The map labels identify districts.</p>
+              <button onClick={returnToOverview}>← Back to Singapore</button>
+            </div>
+          )}
+          {selected === 'caverns' && (
+            <div className="dtss-network-key">
+              <span>Jurong Island · regional context</span>
+              <button onClick={returnToOverview}>← Back to Singapore</button>
+            </div>
+          )}
           {selected === 'reclamation' && (
             <div className="dtss-network-key">
               <b>LAND BELOW THE SEA</b>
@@ -792,7 +965,7 @@ export default function SurfaceMap({
               </a>
             </div>
           )}
-          <p><strong>{demoLabel(selectedProject)}</strong></p>
+          <p><strong>{demoLabel(selectedProject, detailedIds, reviewIds)}</strong></p>
           <p className="place-status">
             {year === 2026
               ? selectedProject.current_status
@@ -807,9 +980,7 @@ export default function SurfaceMap({
             <b>{selectedProject.metric.value}</b>
             <span>{selectedProject.metric.label}</span>
           </div>
-          <button className="enter-engineering" onClick={() => onEnterRef.current(selectedProject)}>
-            {hasDetailedDemo(selectedProject) ? 'Enter the engineering story' : 'Explore simplified demo'} <span>↗</span>
-          </button>
+          {selected !== 'coast' && selected !== 'mbs' && entryButton}
           <small>{mapLocations[selectedProject.project_id].note}</small>
         </article>
       )}
@@ -866,7 +1037,7 @@ export default function SurfaceMap({
           <a href="https://www.onemap.gov.sg/docs/maps/index.html" target="_blank" rel="noreferrer">
             OneMap documentation ↗
           </a>
-          <a href="/geography/cbd-buildings.geojson" download>
+          <a href={sitePath('/geography/cbd-buildings.geojson')} download>
             Download CBD derived data · ODbL ↗
           </a>
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">

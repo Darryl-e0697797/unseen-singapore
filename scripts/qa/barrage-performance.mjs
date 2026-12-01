@@ -27,7 +27,7 @@ const before = await page.evaluate(
       .length,
 );
 const enter = performance.now();
-await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
 await page.locator('.catalog-list>button').filter({ hasText: 'Marina Barrage' }).click();
 const canvas = page.locator('.world-canvas canvas');
 await page.waitForFunction(

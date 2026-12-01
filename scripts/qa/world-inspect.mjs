@@ -27,7 +27,7 @@ await page.screenshot({ path: 'docs/qa/world/tuas-exploded.png' });
 await page.getByRole('button', { name: '2050 SCENARIOS' }).click();
 await page.screenshot({ path: 'docs/qa/world/future.png' });
 await page.getByRole('button', { name: 'Back to Singapore' }).click();
-await page.getByRole('button', { name: 'Explore 9 projects' }).click();
+await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
 await page.screenshot({ path: 'docs/qa/world/catalogue.png' });
 const mobile = await browser.newPage({
   viewport: { width: 390, height: 844 },

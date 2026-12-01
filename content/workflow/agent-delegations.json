@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "scopes": [
+    {
+      "project": "power",
+      "revision": "power-r1",
+      "authors": ["/root", "/root/research_author"],
+      "evidence_file": "content/workflow/approval-evidence.md",
+      "delegation": {
+        "question": "Do you accept `newater-r1` at commit `7ae4633` and authorise me to begin the transmission cable tunnels research brief?",
+        "quote": "this should be a go setup for automated approval and authorization from different agents, make sure that there are different agents reviewing this, so that the brief can be reviewed properly."
+      },
+      "start": {
+        "question": "Do you accept `newater-r1` at commit `7ae4633` and authorise me to begin the transmission cable tunnels research brief?",
+        "quote": "So authorize and approve, continue this workflow for having the R1 research brief as the R1",
+        "predecessor_commit": "7ae4633c1a361dbc5add1aa3db64a42c0d55eb80"
+      },
+      "prior_receipt": {
+        "package_sha256": "3865fc300a4b31a2365a0ba91ee27155cbf85c35351250eae7931cfa4b086bf8",
+        "decision_sha256": "03509214e017c6c3f2c74dbfde7234472eb3769a89dc55f9c2b7c9924ea319d7",
+        "scope_sha256": "3603a8ea5850fa81315868128b621269d406c4de89071c6d52c54c28adbf72f6"
+      }
+    }
+  ]
+}

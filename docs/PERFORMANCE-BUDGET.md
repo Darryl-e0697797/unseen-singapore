@@ -51,3 +51,13 @@ Barrage retains the 512 KiB /35 authored mesh-group limit: approximately 484 KB,
 ## Pulau Tekong detailed candidate — 2026-09-15
 
 Asset 231,188 bytes, 2,892 authored triangles, 33 mesh groups: within the unchanged 512 KiB/35 group ceiling. Local M4 Pro/Chrome production sample: story entry 785 ms, high overview 61 calls/4,520 rendered triangles, low 35/2,768; approximately 16.7 ms playback browser frame cadence. No model request before entry. See docs/qa/reclamation/performance.json for environment and limitations. Combined JS/worker sample 1,053,258 gzip bytes still exceeds 650 KiB; no waiver, ordinary-device/cold-network/GPU tests remain open. This candidate is not public-release cleared.
+
+## Coastal resilience and Long Island · 1 December 2026
+
+The coast-r1 candidate uses a 215,640-byte Blender GLB with 34 groups and 9,260 authored triangles. The browser requests its 57,628-byte packed model on entry. On the M4 Pro, 36 state and quality samples peaked at 28 calls and 9,750 triangles in full graphics, and 22 calls and 5,670 triangles in low graphics. The cold fast-4G sample took 4.676 s from entry to loaded 3D. The first desktop introduction appeared in 0.198 s and the phone reading gateway in 0.191 s. The interactive desktop atlas took 4.542 s and first-story JavaScript totalled 1,078,366 bytes gzip against the 650 KiB ceiling. Desktop atlas readiness and first-story transfer remain release issues. Physical phones, minimum-spec laptops and GPU memory still need measurement. [Build, budget comparison and methods](briefs/coast-GATE-B.md#measured-performance) · [Machine-readable report](qa/coast/performance.json)
+
+## Marina Bay Sands · 1 December 2026
+
+In the MBS release candidate, the first illustrated phone view appeared 0.410 s after selection and a working stop change followed at 1.650 s. The complete illustrated chapter used 166,274 B of gzip JavaScript and made zero model requests. The model used 494,952 B raw, 113,525 B over the packed transfer, 35 mesh groups, 14,880 triangles and zero texture images.
+
+On the cold desktop connection the initial reading introduction appeared in 0.197 s, the atlas heading at 5.025 s and its interactive controls at 5.028 s. Selecting the story to a loaded model took 5.224 s against a five-second target. The earlier sample took 5.175 s. The full journey used 1,110,219 B of JavaScript gzip against 650 KiB. In 36 rendered settings, full/low peaks were 31/19 draw calls and 18,260/9,444 triangles. During continuous orbit the renderer submitted 59.9/60.0 frames per second on an Apple M4 Pro. Real-device coverage and active GPU memory remain open in the release review. [Candidate measurements and limitations](briefs/mbs-GATE-B.md) · [Raw final run](qa/mbs/performance.json)

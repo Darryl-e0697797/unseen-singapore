@@ -2,6 +2,7 @@
 import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
 import { OrbitControls, useGLTF } from '@react-three/drei';
+import { sitePath } from './site-path';
 import {
   BoxGeometry,
   InstancedMesh,
@@ -175,7 +176,7 @@ function Tunnel({
   onSelect: Props['onSelect'];
   onReady: Props['onReady'];
 }) {
-  const { scene } = useGLTF(low ? '/models/dtss-section-low.glb' : '/models/dtss-section.glb');
+  const { scene } = useGLTF(sitePath(low ? '/models/dtss-section-low.glb' : '/models/dtss-section.glb'));
   const clone = useMemo(() => {
     const s = scene.clone(true);
     s.traverse((o) => {

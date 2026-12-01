@@ -1,0 +1,259 @@
+{
+  "research_revision": "power-r1",
+  "accuracy_class": "schematic",
+  "claim_ids": [
+    "power-street",
+    "power-drawing"
+  ],
+  "components": [
+    {
+      "id": "street",
+      "title": "Street surface",
+      "description": "People travel along this surface. Follow the same piece of road to see where an example renewal reaches street level.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-street",
+        "power-drawing"
+      ]
+    },
+    {
+      "id": "cutterhead",
+      "title": "Cutterhead",
+      "description": "The rotating face of the temporary tunnelling machine cuts the ground ahead of the shield.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-bore"
+      ]
+    },
+    {
+      "id": "segment",
+      "title": "Lining segment",
+      "description": "This curved piece fits into the open space between its neighbours. Together the pieces form the permanent tunnel wall.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-ring",
+        "power-sequence"
+      ]
+    },
+    {
+      "id": "ring",
+      "title": "Completed lining ring",
+      "description": "The fitted segments form a circular wall around the underground space. This lining stays in place for future cable work.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-ring",
+        "power-renewal"
+      ]
+    },
+    {
+      "id": "bracket",
+      "title": "Cable support bracket",
+      "description": "This metal support holds the cable above the floor and transfers its weight to the tunnel structure.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-support"
+      ]
+    },
+    {
+      "id": "conductor",
+      "title": "Conductor",
+      "description": "This metal centre carries electric current along the cable. The strands are enlarged so you can pick out the core.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-cable"
+      ]
+    },
+    {
+      "id": "insulation",
+      "title": "Electrical insulation",
+      "description": "The layer around the conductor separates it electrically from the outer parts of the cable.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-cable"
+      ]
+    },
+    {
+      "id": "jacket",
+      "title": "Outer jacket",
+      "description": "This outside covering physically protects the cable. The cut edge reveals the electrical insulation and the conductor beneath it.",
+      "accuracy_class": "schematic",
+      "claim_ids": [
+        "power-cable"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "street",
+      "title": "Compare the street",
+      "body": "Both versions show one local cable renewal. Compare an open trench with work inside a permanent tunnel and see what changes for the person using the street.",
+      "camera": [
+        30,
+        29,
+        53
+      ],
+      "target": [
+        0,
+        9,
+        0
+      ],
+      "component_ids": [
+        "street",
+        "ring",
+        "bracket"
+      ],
+      "claim_ids": [
+        "power-street",
+        "power-grid",
+        "power-drawing"
+      ]
+    },
+    {
+      "id": "build",
+      "title": "Build a ring",
+      "body": "Advance from undisturbed ground to a fitted bay. At the assembly stage, watch one checked piece fit into the gap behind the shield. The cutterhead leaves once excavation is over.",
+      "camera": [
+        27,
+        19,
+        38
+      ],
+      "target": [
+        0,
+        7,
+        0
+      ],
+      "component_ids": [
+        "cutterhead",
+        "segment",
+        "ring",
+        "bracket"
+      ],
+      "claim_ids": [
+        "power-ground",
+        "power-bore",
+        "power-ring",
+        "power-support",
+        "power-sequence"
+      ]
+    },
+    {
+      "id": "specimen",
+      "title": "Read a cable",
+      "body": "Move to a larger scale. Three exposed layers show where current travels, where electrical insulation sits and where the cable gets its protective covering.",
+      "camera": [
+        24,
+        17,
+        44
+      ],
+      "target": [
+        0,
+        6,
+        0
+      ],
+      "component_ids": [
+        "conductor",
+        "insulation",
+        "jacket"
+      ],
+      "claim_ids": [
+        "power-cable",
+        "power-drawing"
+      ]
+    },
+    {
+      "id": "renewal",
+      "title": "Renew the cable",
+      "body": "Compare the installed cable with a replacement on the same support. The civil lining stays in place. SP gives the tunnels a 120-year design life.",
+      "camera": [
+        24,
+        17,
+        36
+      ],
+      "target": [
+        0,
+        6,
+        0
+      ],
+      "component_ids": [
+        "ring",
+        "bracket"
+      ],
+      "claim_ids": [
+        "power-street",
+        "power-renewal",
+        "power-support"
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "Read the dates",
+      "body": "Completing a civil tunnel, placing a circuit into service and studying future construction are different milestones. Choose a date to identify what each publication measured.",
+      "camera": [
+        24,
+        17,
+        36
+      ],
+      "target": [
+        0,
+        6,
+        0
+      ],
+      "component_ids": [
+        "ring",
+        "bracket"
+      ],
+      "claim_ids": [
+        "power-programme",
+        "power-completion",
+        "power-commissioning",
+        "power-measure",
+        "power-outlook"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "title": "Undisturbed ground",
+      "body": "Engineers compare ground investigations and monitoring observations with the proposed works. The ground block represents the space before excavation.",
+      "model_stage": 0,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "power-ground",
+        "power-sequence"
+      ]
+    },
+    {
+      "title": "Excavate",
+      "body": "A shield machine cuts at the face. The cutaway reveals the cutterhead and the shell that provides temporary protection behind it.",
+      "model_stage": 1,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "power-bore",
+        "power-ground",
+        "power-sequence"
+      ]
+    },
+    {
+      "title": "Assemble a ring",
+      "body": "Crews fit curved segments together behind the machine. Seat the highlighted piece in its matching gap, then find the earlier, completed ring beside it.",
+      "model_stage": 2,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "power-ring",
+        "power-bore",
+        "power-sequence"
+      ]
+    },
+    {
+      "title": "Fit out the tunnel",
+      "body": "The machine has left this bay. Cable rests on brackets inside the permanent ring. A completed civil passage and a commissioned electrical circuit are separate milestones.",
+      "model_stage": 3,
+      "accuracy_class": "reconstructed",
+      "claim_ids": [
+        "power-support",
+        "power-commissioning",
+        "power-sequence"
+      ]
+    }
+  ]
+}

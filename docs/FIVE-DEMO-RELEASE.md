@@ -1,5 +1,7 @@
 # Five detailed demos — release and showcase plan
 
+1 December 2026 update. The user accepted Marina Bay Sands as the tenth Detailed exhibit after accepting all four follow-on stories and the DTSS visual upgrade. The local catalogue now lists ten Detailed exhibits and zero Simplified. Whole-app release review still tracks desktop loading, JavaScript size and physical-device coverage. The five-demo plan below records the September release scope. [Accepted MBS exhibit and limits](briefs/mbs-GATE-B.md) · [Current roadmap](ROADMAP.md)
+
 User direction recorded 2026-09-15. Work order: approve reclamation-r1 → build/review Tekong → user acceptance → catalogue readiness treatment → whole-app release review → showcase capture and approved publication. This is planning, not a claim that five builds or the release are complete.
 
 ## Honest catalogue status

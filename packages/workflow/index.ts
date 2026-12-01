@@ -1,16 +1,58 @@
 import { z } from 'zod';
 import programmeData from '../../content/workflow/programme.json';
+import delegationData from '../../content/workflow/agent-delegations.json';
+import { delegationRegistrySchema } from './delegations';
 import { accuracy, sourceSchema } from '../shared/schema';
-import { projectIds, type Project } from '../world';
-const programme = z
+import type { Project } from '../world';
+import { agentAuthorityFields, delegatedRecordErrors } from './agent-gate';
+
+// These nine exhibits had starter GLBs before the first-build programme began.
+const starterOrder = [
+  'dtss',
+  'tuas',
+  'mrt',
+  'barrage',
+  'reclamation',
+  'caverns',
+  'newater',
+  'power',
+  'coast',
+] as const;
+const starterProject = z.enum(starterOrder);
+const starterIds = new Set<string>(starterOrder);
+const projectId = z.string().regex(/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/);
+export const programmeSchema = z
   .strictObject({
     remaining_limit: z.literal(4),
-    selected_remaining: z.array(z.enum(projectIds)).max(4),
-    recommended_remaining: z.array(z.enum(projectIds)),
-    deferred: z.array(z.enum(projectIds)),
+    selected_remaining: z.array(starterProject).max(4),
+    recommended_remaining: z.array(starterProject),
+    deferred: z.array(starterProject),
     recommendations_approved: z.boolean(),
+    additional_projects: z
+      .array(projectId)
+      .refine(
+        (ids) => new Set(ids).size === ids.length && ids.every((id) => !starterIds.has(id)),
+        'Additional projects must be unique and separate from the original nine',
+      )
+      .optional(),
+    follow_on: z
+      .strictObject({
+        projects: z.array(starterProject).min(1),
+        request: z.strictObject({
+          date: z.iso.date(),
+          quote: z.string().min(1),
+          evidence_file: z.string().min(1),
+        }),
+      })
+      .optional(),
   })
-  .parse(programmeData);
+  .refine((p) => {
+    const selected = p.follow_on?.projects ?? [];
+    return (
+      new Set(selected).size === selected.length &&
+      selected.every((id) => p.deferred.includes(id) && !p.selected_remaining.includes(id))
+    );
+  }, 'Follow-on projects must be unique and drawn from the deferred list');
 const text = z.string().min(1);
 const approval = z.strictObject({
   date: z.iso.date(),
@@ -22,32 +64,40 @@ export const progressSchema = z.strictObject({
   version: z.literal(1),
   projects: z
     .array(
-      z.strictObject({
-        project_id: z.enum(projectIds),
-        stage: z.enum([
-          'queued',
-          'researching',
-          'awaiting-research-approval',
-          'building',
-          'awaiting-acceptance',
-          'accepted',
-        ]),
-        research_revision: text.nullable(),
-        research_approval: approval.nullable(),
-        acceptance: approval.nullable(),
-        accepted_build_commit: z
-          .string()
-          .regex(/^[a-f0-9]{7,40}$/)
-          .nullable(),
-        start_authorisation: approval.nullable(),
-        baseline_model_sha256: z.string().regex(/^[a-f0-9]{64}$/),
-      }),
+      z
+        .strictObject({
+          project_id: projectId,
+          stage: z.enum([
+            'queued',
+            'researching',
+            'awaiting-research-approval',
+            'building',
+            'awaiting-acceptance',
+            'accepted',
+          ]),
+          research_revision: text.nullable(),
+          research_approval: z.union([approval, approval.extend(agentAuthorityFields)]).nullable(),
+          acceptance: approval.nullable(),
+          accepted_build_commit: z
+            .string()
+            .regex(/^[a-f0-9]{7,40}$/)
+            .nullable(),
+          start_authorisation: approval.nullable(),
+          baseline_model_sha256: z
+            .string()
+            .regex(/^[a-f0-9]{64}$/)
+            .nullable(),
+        })
+        .refine((p) => starterIds.has(p.project_id) === (p.baseline_model_sha256 !== null), {
+          path: ['baseline_model_sha256'],
+          message: 'Only starter exhibits have a baseline model hash',
+        }),
     )
-    .length(9),
+    .min(starterOrder.length),
 });
 export const claimSchema = z.strictObject({
   claim_id: text,
-  project_id: z.enum(projectIds),
+  project_id: projectId,
   statement: text,
   accuracy_class: accuracy,
   verification: z.enum(['corroborated', 'single-source', 'qualified', 'illustrative']),
@@ -57,7 +107,7 @@ export const claimSchema = z.strictObject({
 });
 export const ledgerSchema = z.strictObject({
   revision: text,
-  project_id: z.enum(projectIds),
+  project_id: projectId,
   claims: z.array(claimSchema).min(1),
 });
 export type Progress = z.infer<typeof progressSchema>;
@@ -67,35 +117,38 @@ export function validateWorkflow(
   ledgerInputs: unknown[],
   sourceInputs: unknown[],
   catalog: readonly Project[],
+  programmeInput: unknown = programmeData,
+  delegationInput: unknown = delegationData,
 ) {
   const errors: string[] = [];
+  const selection = programmeSchema.safeParse(programmeInput);
+  if (!selection.success) return ['Invalid programme: ' + selection.error.message];
+  const programme = selection.data;
+  const delegated = delegationRegistrySchema.safeParse(delegationInput);
+  if (!delegated.success) return ['Invalid delegation register: ' + delegated.error.message];
   const parsed = progressSchema.safeParse(input);
   if (!parsed.success) return ['Invalid progress register: ' + parsed.error.message];
   const progress = parsed.data;
-  const order = [
-    'dtss',
-    'tuas',
-    'mrt',
-    'barrage',
-    'reclamation',
-    'caverns',
-    'newater',
-    'power',
-    'coast',
-  ];
-  if (progress.projects.some((p, i) => p.project_id !== order[i]))
+  const additions = programme.additional_projects ?? [];
+  const order = [...starterOrder, ...additions];
+  if (
+    progress.projects.length !== order.length ||
+    progress.projects.some((p, i) => p.project_id !== order[i])
+  )
     errors.push('Project order differs from approved programme');
   const ledgers: Ledger[] = [];
   for (const input of ledgerInputs) {
     const l = ledgerSchema.safeParse(input);
     if (!l.success) errors.push('Invalid claim ledger: ' + l.error.message);
+    else if (!order.includes(l.data.project_id))
+      errors.push(`Unregistered claim ledger: ${l.data.project_id}`);
     else ledgers.push(l.data);
   }
   const sources = z.array(sourceSchema).safeParse(sourceInputs);
   if (!sources.success) return [...errors, 'Invalid source provenance: ' + sources.error.message];
   const sourceIds = new Set(sources.data.map((s) => s.source_id));
   if (sourceIds.size !== sources.data.length) errors.push('Duplicate source IDs');
-  if (new Set(progress.projects.map((p) => p.project_id)).size !== 9)
+  if (new Set(progress.projects.map((p) => p.project_id)).size !== order.length)
     errors.push('Duplicate/missing projects');
   if (progress.projects.filter((p) => !['queued', 'accepted'].includes(p.stage)).length > 1)
     errors.push('More than one active marvel');
@@ -114,11 +167,18 @@ export function validateWorkflow(
   if (programme.selected_remaining.length > programme.remaining_limit)
     errors.push('Reduced programme exceeds remaining build limit');
   for (const [i, p] of progress.projects.entries()) {
+    errors.push(...delegatedRecordErrors(p, delegated.data, progress.projects[i - 1]));
     if (
       !['queued', 'accepted'].includes(p.stage) &&
-      !['dtss', 'tuas', ...programme.selected_remaining].includes(p.project_id)
+      ![
+        'dtss',
+        'tuas',
+        ...programme.selected_remaining,
+        ...(programme.follow_on?.projects ?? []),
+        ...additions,
+      ].includes(p.project_id)
     )
-      errors.push(`${p.project_id}: outside selected reduced programme`);
+      errors.push(`${p.project_id}: outside selected programme`);
     if (p.stage !== 'queued' && i > 0) {
       if (progress.projects[i - 1].stage !== 'accepted')
         errors.push(`${p.project_id}: predecessor not accepted`);
@@ -156,6 +216,12 @@ export function validateWorkflow(
         errors.push(`${p.project_id}: accepted revision is not approved`);
     }
     const project = catalog.find((c) => c.project_id === p.project_id);
+    if (
+      p.baseline_model_sha256 === null &&
+      project &&
+      ['queued', 'researching', 'awaiting-research-approval'].includes(p.stage)
+    )
+      errors.push(`${p.project_id}: new exhibit in public catalogue before Gate A`);
     const detail = project?.detailed_exhibit;
     if (detail && !['building', 'awaiting-acceptance', 'accepted'].includes(p.stage))
       errors.push(`${p.project_id}: detailed content is incompatible with workflow stage`);

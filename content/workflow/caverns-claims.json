@@ -1,0 +1,359 @@
+{
+  "revision": "caverns-r1",
+  "project_id": "caverns",
+  "claims": [
+    {
+      "claim_id": "caverns-purpose",
+      "project_id": "caverns",
+      "statement": "JTC developed a purpose-built commercial store for liquid hydrocarbons beneath Jurong Island.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "jtc-caverns",
+          "locator": "Jurong Rock Caverns overview"
+        },
+        {
+          "source_id": "jtc-engineering",
+          "locator": "Jurong Rock Caverns, purpose-built facility paragraph"
+        }
+      ],
+      "phase": "Present",
+      "limitations": "The atlas explains a storage use. Product names are examples, and the exhibit carries no live stock or availability data."
+    },
+    {
+      "claim_id": "caverns-land",
+      "project_id": "caverns",
+      "statement": "Moving the storage underground freed about 60 hectares of surface land for other industrial activity.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "caverns-ura-space",
+          "locator": "Unlocking our underground space / Jurong Rock Caverns"
+        },
+        {
+          "source_id": "caverns-open-2014",
+          "locator": "Opening speech, comparison with reclaiming land"
+        }
+      ],
+      "phase": "Design decision and present value",
+      "limitations": "A project-wide land saving. The teaching surface and any comparison strip represent no particular parcel."
+    },
+    {
+      "claim_id": "caverns-capacity",
+      "project_id": "caverns",
+      "statement": "The five-cavern development has a total stated storage capacity of up to 1.47 million cubic metres.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "jtc-caverns",
+          "locator": "Overview, reported storage volume"
+        },
+        {
+          "source_id": "caverns-maintenance",
+          "locator": "2014 release, first-phase scope"
+        },
+        {
+          "source_id": "caverns-ura-space",
+          "locator": "Jurong Rock Caverns"
+        }
+      ],
+      "phase": "Completed facility",
+      "limitations": "Capacity is different from current inventory, total rock excavated, or the volume of one displayed chamber."
+    },
+    {
+      "claim_id": "caverns-tradeoff",
+      "project_id": "caverns",
+      "statement": "At the opening the government described underground storage as more costly to build per unit than the surface-land-reclamation alternative it had considered. Preserving surface space was a reason to proceed.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "caverns-open-2014",
+          "locator": "Paragraphs beginning “JRC was born” and “But we pursued it”"
+        }
+      ],
+      "phase": "Contemporary 2014 account",
+      "limitations": "Historical comparison for this project. No current cost estimate, financial return or universal cost ratio."
+    },
+    {
+      "claim_id": "caverns-planning",
+      "project_id": "caverns",
+      "statement": "JTC dates conceptual planning to 2001. A project presentation shows that business and site studies preceded main construction.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "jtc-engineering",
+          "locator": "Jurong Rock Caverns milestone list"
+        },
+        {
+          "source_id": "jtc-cavern-paper",
+          "locator": "Slide 6, Jurong Rock Caverns Journey"
+        }
+      ],
+      "phase": "Planning",
+      "limitations": "The six planning and nine construction years are rounded owner descriptions. Stages can overlap."
+    },
+    {
+      "claim_id": "caverns-earlyworks",
+      "project_id": "caverns",
+      "statement": "Groundbreaking took place in February 2007. The project engineer distinguishes initial access construction from the start of main cavern works in 2009.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "caverns-groundbreaking",
+          "locator": "Ground-breaking speech title and date"
+        },
+        {
+          "source_id": "jtc-cavern-paper",
+          "locator": "Slide 6, Timeline: 2007 and 2009"
+        }
+      ],
+      "phase": "Construction chronology",
+      "limitations": "Calendar milestones apply to the development. A short model sequence does not reconstruct a contract or worksite."
+    },
+    {
+      "claim_id": "caverns-bedding",
+      "project_id": "caverns",
+      "statement": "Field observations from the cavern project report layered mudstone with siltstone and sandstone; some other rock types also occur.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "caverns-geology",
+          "locator": "Abstract and introduction, printed pp. 25–26"
+        },
+        {
+          "source_id": "caverns-geotech",
+          "locator": "Project description, paragraphs on the rock mass and geology"
+        }
+      ],
+      "phase": "Site investigation and construction",
+      "limitations": "The three teaching swatches are illustrative. Colour, bedding direction and thickness in the diagram are design choices."
+    },
+    {
+      "claim_id": "caverns-ground-review",
+      "project_id": "caverns",
+      "statement": "Geotechnical engineers assessed the rock and compared opening shapes and ground support. Site observations led to changes in support where ground conditions differed.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "caverns-geotech",
+          "locator": "Final two paragraphs, geotechnical design and on-site review"
+        }
+      ],
+      "phase": "Design and construction confirmation",
+      "limitations": "Show the decision loop and one support symbol. Installed patterns, design dimensions and adequacy judgements are beyond this exhibit."
+    },
+    {
+      "claim_id": "caverns-excavation",
+      "project_id": "caverns",
+      "statement": "The chambers were excavated in rock. Access works enabled the later main excavation and the removed material had to be managed.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "jtc-cavern-paper",
+          "locator": "Slides 6 and 10, project milestones and excavation"
+        },
+        {
+          "source_id": "caverns-material-trial",
+          "locator": "Project background on excavated rock and trial"
+        }
+      ],
+      "phase": "Construction",
+      "limitations": "Access is a generic construction vignette. The model illustrates separate steps, with no site-specific route or operating instructions."
+    },
+    {
+      "claim_id": "caverns-containment",
+      "project_id": "caverns",
+      "statement": "In the project engineer’s public explanation, surrounding groundwater pressure helps keep the stored liquid in the rock cavern. The roof lies below the groundwater table.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "jtc-cavern-paper",
+          "locator": "Slide 11, How Does the Underground Oil Storage Work?"
+        }
+      ],
+      "phase": "Operating principle",
+      "limitations": "A local rock-and-water section explains the principle qualitatively. The section and arrows are not a pressure model or an engineering design."
+    },
+    {
+      "claim_id": "caverns-seepage",
+      "project_id": "caverns",
+      "statement": "The project engineer distinguishes the stored product from water that seeps into the cavern and is collected and pumped away.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "jtc-cavern-paper",
+          "locator": "Slide 11, groundwater and seepage bullets"
+        }
+      ],
+      "phase": "Operating principle",
+      "limitations": "Only a labelled collection symbol and direction are proposed. Water quantities, equipment arrangement, disposal destinations and setpoints are outside the verified visual scope."
+    },
+    {
+      "claim_id": "caverns-support-vs-store",
+      "project_id": "caverns",
+      "statement": "The project describes unlined storage. The geotechnical team separately describes supporting excavated ground. These serve different engineering purposes.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "jtc-cavern-paper",
+          "locator": "Slide 11, first two bullets"
+        },
+        {
+          "source_id": "caverns-geotech",
+          "locator": "Ground support evaluation and construction confirmation"
+        }
+      ],
+      "phase": "Construction versus operation",
+      "limitations": "A support patch should not become a continuous tank shell. The generalised patch has no claim on a particular installed location."
+    },
+    {
+      "claim_id": "caverns-handover",
+      "project_id": "caverns",
+      "statement": "The first two caverns were operational in 2014. The formal opening was on 2 September 2014, and JTC dates completion of the final three to 2017.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "jtc-engineering",
+          "locator": "Milestone list for first two and final three"
+        },
+        {
+          "source_id": "caverns-open-2014",
+          "locator": "Title, date and opening declaration"
+        },
+        {
+          "source_id": "jtc-caverns",
+          "locator": "Facility completion paragraph"
+        }
+      ],
+      "phase": "Phased handover",
+      "limitations": "Opening, completion and current operating availability are distinct. No tank-by-tank commissioning history is proposed."
+    },
+    {
+      "claim_id": "caverns-maintenance",
+      "project_id": "caverns",
+      "statement": "A January 2014 award covered operations and maintenance for the first phase, extending responsibility beyond initial construction.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "caverns-maintenance",
+          "locator": "22 January 2014, contract scope, opening two paragraphs"
+        }
+      ],
+      "phase": "Historical handover",
+      "limitations": "The date and role are historical. No inference about current inventories, staffing or maintenance intervals."
+    },
+    {
+      "claim_id": "caverns-reuse",
+      "project_id": "caverns",
+      "statement": "Some excavated sedimentary rock went into structural-grade concrete for the Samwoh Smart Hub, which officially opened in December 2022.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "caverns-smart-hub",
+          "locator": "Opening address, 6 Dec 2022, paragraph on structural-grade concrete"
+        },
+        {
+          "source_id": "caverns-jtc-reuse",
+          "locator": "Upcycling materials partnership table, Samwoh / Recovering high value resource"
+        }
+      ],
+      "phase": "Material afterlife",
+      "limitations": "Depict separate places and different dates. The sample is illustrative, and no percentage of all excavated material is claimed."
+    },
+    {
+      "claim_id": "caverns-tested-material",
+      "project_id": "caverns",
+      "statement": "Samwoh assessed excavated rock in the laboratory and in a field trial for a road surfacing mix.",
+      "accuracy_class": "documented",
+      "verification": "single-source",
+      "evidence": [
+        {
+          "source_id": "caverns-material-trial",
+          "locator": "Research objectives, laboratory assessment and field trial results"
+        }
+      ],
+      "phase": "Materials research",
+      "limitations": "The asphalt trial and structural concrete used in the Smart Hub were different applications. Testing one does not certify every excavated rock for construction."
+    },
+    {
+      "claim_id": "caverns-depth",
+      "project_id": "caverns",
+      "statement": "JTC’s engineering account gives about 130 metres below the seabed. The project presentation also illustrates a depth referenced to the surface.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "jtc-engineering",
+          "locator": "Jurong Rock Caverns, paragraph on depth under seabed"
+        },
+        {
+          "source_id": "jtc-cavern-paper",
+          "locator": "Slide 12, comparison of underground depths"
+        }
+      ],
+      "phase": "Depth and orientation",
+      "limitations": "If the 150 m surface figure is used, name the ground datum and keep it separate from the seabed. No inferred water depth, scale measurement or mapped footprint."
+    },
+    {
+      "claim_id": "caverns-future",
+      "project_id": "caverns",
+      "statement": "A second development phase was being explored in 2007. The later owner account describes the completed five-cavern facility.",
+      "accuracy_class": "documented",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "caverns-groundbreaking",
+          "locator": "First underground cavern section, second phase under exploration"
+        },
+        {
+          "source_id": "jtc-engineering",
+          "locator": "Final three completed in 2017"
+        },
+        {
+          "source_id": "jtc-caverns",
+          "locator": "Current project overview"
+        }
+      ],
+      "phase": "Historical proposal and present evidence",
+      "limitations": "Do not depict a further cavern as funded, built or committed from this historical proposal."
+    },
+    {
+      "claim_id": "caverns-teaching",
+      "project_id": "caverns",
+      "statement": "One original representative chamber, a generic surface alternative and an enlarged material sample illustrate the choice of where to store material and what happens to excavated rock.",
+      "accuracy_class": "schematic",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "caverns-ura-space",
+          "locator": "Jurong Rock Caverns, land use rationale"
+        },
+        {
+          "source_id": "caverns-geology",
+          "locator": "Abstract, rock observations"
+        },
+        {
+          "source_id": "caverns-smart-hub",
+          "locator": "Paragraph on structural concrete"
+        }
+      ],
+      "phase": "Proposed exhibit",
+      "limitations": "Separate plates have different scales and are connected by labels. They do not reconstruct a site layout."
+    }
+  ]
+}

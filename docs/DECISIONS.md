@@ -110,3 +110,77 @@ User selected Pulau Tekong as next and requested five detailed-demo indicators w
 ## 2026-09-15 — Tekong teaching section and native geographic context
 
 Keep the polder as an explicitly compressed continuous section, with temporary works and alternative/future states isolated from current geometry. Use two distinct station functions without inventing installed pump counts. Source-backed mechanisms use qualitative controls, not simulations. Native map overlays show a manually generalised dike segment and pond context; no station pin or surveyed boundary is inferred from publicity artwork. Hide unrelated discovery UI on selected mobile map views while retaining prominent return and entry. Tekong waits for visual acceptance; five-demo/WIP work follows that acceptance.
+
+
+## 2026-09-24 — DTSS visual upgrade preparation
+
+User requested “Start next milestone”. Prepared docs/briefs/dtss-visual-r1/BUILD-BRIEF.md and proposal.json after source/material/rendering/budget audit and a PUB source refresh. Proposes bounded materials, lighting, camera and low-quality-path improvements; existing geometry, engineering scope and budgets remain. Gate A for the named revision is pending; no model, renderer or deployment changed. Accepted progress history stays intact. The first-build validator needs explicit upgrade-history support before reopening DTSS for implementation; do not bypass it or fabricate approval.
+
+## 2026-09-24 — Bound visual polish to the accepted model
+
+Use DTSS-specific, owned runtime material clones on the unchanged grouped Blender GLB. Avoid shipping the 368-object media replay to the app. Keep one skippable camera reveal, preserve reduced motion, and make decorative flow opt-in. Low mode disables shadows and caps DPR; it does not hide engineering components. Maintain separate upgrade acceptance history; do not overwrite the grandfathered DTSS acceptance. Current first-text/JS budget failures are documented, not waived.
+
+## 2026-11-30 · Extend the programme and lead with films
+
+Record the four newly selected exhibits as a dated follow-on to the accepted five. Keep the two existing approval steps and the one-at-a-time order. The independent DTSS visual review is still active. The public catalogue continues to describe the depth visitors can actually explore. [Programme](../content/workflow/programme.json) · [Review state](MARVEL-WORKFLOW.md)
+
+Use a real engineering decision as the unit of each short film. Show the engineer choosing the question, an identifiable contribution from Astra, and a geometry feature or interaction a learner can check. Use real atlas footage, original Blender imagery and separately identified explanatory sections. Provide readable open captions and the editable timing, pictures and audio. Marina Bay Sands is an editorial architecture story alongside the nine catalogue entries. [Editorial kit](../social/engineering-stories/README.md)
+
+## 2026-11-30 · Accept the reviewed DTSS revision and frame caverns-r1
+
+Bind the user’s DTSS visual acceptance to the existing candidate commit and its review evidence. Retain first-build acceptance history separately. The revised films use fresh narration and the existing working models, with original explanatory diagrams and readable open captions. The four follow-on exhibits keep their current catalogue depth.
+
+For Jurong Rock Caverns, propose one representative rock chamber, a separate surface land-use comparison, a phased handover count and a material-reuse sample. Use qualitative groundwater arrows and a distinct support view to teach two different functions. The regional map identifies Jurong Island. The source accounts support the industrial use, milestone dates and material story at that scale. Detailed modelling requires the user’s decision on caverns-r1. [Proposed scope](briefs/caverns-BUILD-BRIEF.md)
+
+## 2026-11-30 · Review one cavern section and two project handovers
+
+The user’s “Approve” answered the specific caverns-r1 Gate A question. Keep this candidate under the Simplified catalogue badge until Gate B acceptance. Offer the actual review exhibit from the Jurong Island card and keep both the regional return and the Singapore overview accessible. NEWater research requires the next programme decision. [Approval record](../content/workflow/approval-evidence.md) · [Build review](briefs/caverns-GATE-B.md)
+
+The interactive section uses one chamber, reversible intact ground, and separate support and groundwater views. The two/five handover count is a dated project-wide strip. The rock chip, aggregate and concrete are enlarged specimens on their own plate. This keeps capacity, dates and checked reuse attached to the published evidence without inventing a site layout. The surface comparison holds the camera fixed. [Approved scope](briefs/caverns-BUILD-BRIEF.md) · [Research](briefs/caverns-RESEARCH.md)
+
+## 30 November 2026 · Accept Caverns and review NEWater at its two scales
+
+The user accepted the exact Caverns candidate and authorised research on NEWater. Promote Caverns throughout the local catalogue. Give the NEWater visitor a conventional treatment train and two delivery paths, plus a separate dated section of the Sembcorp rooftop in Changi. Treat the MBR design for the third factory and its 2028 completion target as a distinct project. The next decision covers the proposed facts, drawing key and visuals in newater-r1. [Approval evidence](../content/workflow/approval-evidence.md) · [NEWater review](briefs/newater-BUILD-BRIEF.md)
+
+## 30 November 2026 · NEWater treatment, delivery and construction
+
+The reply “Approve” authorised the newater-r1 Blender build. Use one specimen scale for the membranes, a separate schematic for the two destinations and a shared building section for the Changi handovers. The 2010 Sembcorp facility and the later integrated-feed design have separate dated controls. Keep the Simplified badge until the working exhibit receives explicit acceptance. [Reviewed scope](briefs/newater-BUILD-BRIEF.md) · [Working candidate](briefs/newater-GATE-B.md) · [Exact Gate A reply](../content/workflow/approval-evidence.md)
+
+## 30 November 2026 · Accept NEWater and delegate review of the next research brief
+
+The user accepted NEWater at `7ae4633c1a361dbc5add1aa3db64a42c0d55eb80` with the documented performance limits and authorised the transmission cable tunnels research brief. For power-r1 the evidence reviewer, experience reviewer and final authoriser act on a fixed set of published files. An adverse finding returns the brief to its authors for correction. Each agent speaks under its own identity. Gate B remains the decision on the completed exhibit. [Exact instruction](../content/workflow/approval-evidence.md) · [Workflow](AGENT-REVIEW.md)
+
+Keep the five research files and both review receipts bound to their digests. A recorded objection or a change to a reviewed file requires the reviewers to consider the revised package. The authoriser accepted the documented generalisation of the street, the cross-project source for the cutaway, and the distinction between the original 40 km programme and EMA’s later national figure. The build must demonstrate actual segment seating and the two asset lives in the browser. [Decision and findings](../content/workflow/agent-reviews/power-r1/3865fc300a4b31a2365a0ba91ee27155cbf85c35351250eae7931cfa4b086bf8/authorisation.json)
+
+## 30 November 2026 · What a cable renewal keeps
+
+Keep the street and the tunnel fixed while the new cable appears on the same bracket. Give the replacement cable visible bands and a written state so visitors can identify the change without relying on colour. Treat the concrete segment as a separate curved mesh that closes an actual ring opening. Enlarge the cable specimen on its own scale so the metal strands, insulation and outer jacket can each be inspected. The programme maps to an island-wide context using the public-domain Natural Earth outline. The native map does not trace individual cables. [Reviewed storyboard](briefs/power-r1-storyboard.svg) · [Drawing key and role definitions](../content/workflow/power-exhibit.json) · [Build review](briefs/power-GATE-B.md)
+
+The 2019 civil completion, subsequent circuit commissioning and October 2026 national inventory have separate controls. The 2050 exercise lets the visitor reason about which asset could stay in service. It leaves the geography and timing of any expansion open. [Research and source locators](briefs/power-RESEARCH.md)
+
+## 1 December 2026 · Accept the transmission cable tunnels exhibit
+
+The user accepted `power-r1` at `d1c28d3149783e56a6b34e2d588eea6bf333519a`. The catalogue, portfolio and mobile reading gateway now classify the exhibit as Detailed. The reviewed model, evidence and performance limits apply to that exact candidate. Coastal resilience / Long Island remains the single Simplified exhibit. Its research start has its own decision. [User reply](../content/workflow/approval-evidence.md) · [Accepted exhibit](briefs/power-GATE-B.md)
+
+## 1 December 2026 · East Coast drain and Long Island
+
+The coastal story starts beneath the path at East Coast Park. Relative water levels determine the direction of flow in the open outlet. The proposed exhibit pairs the operating example at Marina Barrage with two coastal protection options studied for East Coast. The public park and its drains, current land investigations, planned temporary offshore works and the future reservoir have separate stage labels. A future visitor can combine public access and habitat in a labelled 2050 scenario. The November agency announcement governs the works schedule in the existing Simplified catalogue. The user authorised preparation of coast-r1. Detailed modelling requires their decision on this revision. [Source comparison](briefs/coast-RESEARCH.md) · [Visual build brief](briefs/coast-BUILD-BRIEF.md)
+
+## 1 December 2026 · Coastal exhibit water levels and work stages
+
+The offshore option and 2050 sections use the same representative open gate and lower sea for gravity discharge. At high tide the separate Marina teaching bay holds its gate shut. Its pump-idle state is labelled as a thought experiment, and its pumping state shows a second route to sea. The model puts the investigation rig over continuous ground and contains sand inside the temporary bund. Numbered parts follow these states in both the 3D exhibit and the reading guide. The working build retains its Simplified catalogue badge while the user considers Gate B. [Source and experience evidence](briefs/coast-GATE-B.md) · [User approval of the research](../content/workflow/approval-evidence.md)
+
+## 1 December 2026 · Ninth exhibit accepted
+
+The user accepted `coast-r1` at `2db4c8619668ac9c779644d884d11c26c0f6edfd`. The catalogue now classifies the coastal exhibit as Detailed and offers the standard engineering-story entrance. The mobile gateway includes the park-drain question as its introduction. The five-stop exhibit retains the distinctions between the existing park, the operating Marina reference, planned marine preparation and the envisioned waterfront. The original performance measurements remain attached to that exact build. [User decision](../content/workflow/approval-evidence.md) · [Accepted exhibit and limits](briefs/coast-GATE-B.md)
+
+## 1 December 2026 · Marina Bay Sands joins the programme for research
+
+Following acceptance of the original nine, the user selected the hotel and SkyPark for a tenth interactive story. Register MBS separately from the nine starter assets. At research stage its absent GLB carries a null starter hash, and public counts follow available exhibits. Use one enlarged bridge bearing and a separately scaled underwater pool connection to teach how a continuous roof experience accommodates tower movement. A later levelling stop treats long-term settlement. Gate A belongs to the user for this revision. [Research-start decision](../content/workflow/approval-evidence.md) · [Drawing and build brief](briefs/mbs-BUILD-BRIEF.md)
+
+## 1 December 2026 · The Marina Bay Sands working exhibit
+The user’s “Approve” covers the sourced `mbs-r1` visual brief at `c011f09`. The model and the phone chapter use the same numbered parts and share the learner’s movement state. The bridge bearing and the pool joint occupy different drawings, with fixed cameras during comparisons. The 2050 inspection is an explicitly imagined exercise about the original structure. Each historic date removes the building from the view. The catalogue receives separate public lists for accepted and in-review projects. A first-time candidate can be tried before the visitor-facing Detailed count changes. [Research decision](../content/workflow/approval-evidence.md) · [Product review](briefs/mbs-GATE-B.md)
+
+## 1 December 2026 · Marina Bay Sands accepted as exhibit ten
+
+The user replied “Accept” to `mbs-r1` at `9e3eb0ad11038f5b59352be3cc659cca3afc0090`. This promotes Marina Bay Sands to Detailed alongside the nine previously accepted exhibits. The marker, 3D model and illustrated chapter retain the reviewed scope. Both workflow registers have no active project. Whole-app release and publication each require a separate decision. [User’s Gate B decision](../content/workflow/approval-evidence.md) · [Accepted build](briefs/mbs-GATE-B.md)

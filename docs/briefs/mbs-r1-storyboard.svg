@@ -1,0 +1,377 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1652" viewBox="0 0 1280 1652" role="img" aria-labelledby="plate-title plate-desc">
+<style>svg { display:block; width:100%; max-width:1280px; height:auto; aspect-ratio:1280/1652 } svg:has(#skyline:target) { aspect-ratio:1192/334 } svg:has(#bearing:target) { aspect-ratio:585/421 } svg:has(#pool:target) { aspect-ratio:594/421 } svg:has(#lift-test:target) { aspect-ratio:695/335 } svg:has(#pool-edge:target) { aspect-ratio:487/335 } svg:has(#drawing-key:target) { aspect-ratio:1192/291 }</style>
+<title id="plate-title">Marina Bay Sands — how does one pool stay watertight across three towers that move?</title>
+<desc id="plate-desc">Five illustrated stops trace the original SkyPark’s three towers, two bridge spans and north cantilever. Two pairs of cutaways show a bearing still carrying the deck after a tower shifts and a submerged seal flexing between pool shells. Construction, a full-size joint test, long-term pool levelling and a numbered drawing key complete the plate. All motion is qualitative and enlarged.</desc>
+<view id="skyline" viewBox="44 198 1192 334" preserveAspectRatio="xMidYMin meet"/>
+<view id="bearing" viewBox="44 546 585 421" preserveAspectRatio="xMidYMin meet"/>
+<view id="pool" viewBox="642 546 594 421" preserveAspectRatio="xMidYMin meet"/>
+<view id="lift-test" viewBox="44 981 695 335" preserveAspectRatio="xMidYMin meet"/>
+<view id="pool-edge" viewBox="749 981 487 335" preserveAspectRatio="xMidYMin meet"/>
+<view id="drawing-key" viewBox="44 1330 1192 291" preserveAspectRatio="xMidYMin meet"/>
+<rect x="0" y="0" width="1280" height="1652" fill="#f6f3e9" stroke="none" stroke-width="1"/>
+<text x="48" y="46" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.4">UNSEEN SINGAPORE   /   ENGINEERING STORIES</text>
+<text x="1232" y="46" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end" >RESEARCH PLATE   ·   MBS-R1</text>
+<path d="M48 62 L1232 62" fill="none" stroke="#15353d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="46" y="130" fill="#15353d" font-family="Georgia, Times New Roman, serif" font-size="70" font-weight="400" text-anchor="start" >Marina Bay Sands</text>
+<text x="49" y="176" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="400" text-anchor="start" >How does one pool stay watertight across three towers that move?</text>
+<rect x="48" y="202" width="1184" height="326" fill="#15353d" stroke="none" stroke-width="1"/>
+<text x="72" y="235" fill="#e7c48f" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">01  /  READ THE SKYLINE</text>
+<g transform="translate(92 246)">
+<g transform="translate(752 0) scale(-1 1)">
+<path d="M69 67 L154 67 L151 229 L105 238 L100 197 L80 239 L37 239 Q62 173 69 67 Z" fill="#adc0ba" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M154 67 l17 -7 L168 221 L151 229 Z" fill="#789291" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M100 197 L105 238 L80 239 Z" fill="#274951" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M71.3 76 L148 75" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 74 L165 70" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M69.3 87 L148 86" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 85 L165 81" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M67.2 98 L148 97" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 96 L165 92" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M65.2 109 L148 108" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 107 L165 103" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M63.1 120 L148 119" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 118 L165 114" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M61.1 131 L148 130" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 129 L165 125" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M59.0 142 L148 141" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 140 L165 136" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M57.0 153 L148 152" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 151 L165 147" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55.0 164 L148 163" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 162 L165 158" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M52.9 175 L148 174" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 173 L165 169" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M50.9 186 L148 185" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 184 L165 180" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M48.8 197 L148 196" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 195 L165 191" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M46.8 208 L148 207" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M156 206 L165 202" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M84 70 L77 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M108 70 L101 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M132 70 L125 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M296 69 L381 69 L378 229 L332 238 L327 197 L307 239 L269 239 Q289 173 296 69 Z" fill="#adc0ba" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M381 69 l17 -7 L395 221 L378 229 Z" fill="#789291" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M327 197 L332 238 L307 239 Z" fill="#274951" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M298.6 78 L375 77" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 76 L392 72" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M296.8 89 L375 88" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 87 L392 83" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M295.1 100 L375 99" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 98 L392 94" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M293.3 111 L375 110" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 109 L392 105" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M291.6 122 L375 121" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 120 L392 116" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M289.8 133 L375 132" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 131 L392 127" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M288.1 144 L375 143" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 142 L392 138" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M286.3 155 L375 154" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 153 L392 149" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M284.6 166 L375 165" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 164 L392 160" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M282.8 177 L375 176" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 175 L392 171" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M281.1 188 L375 187" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 186 L392 182" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M279.4 199 L375 198" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 197 L392 193" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M277.6 210 L375 209" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M383 208 L392 204" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M311 72 L304 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M335 72 L328 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M359 72 L352 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M525 71 L610 71 L607 229 L561 238 L556 197 L536 239 L502 239 Q518 173 525 71 Z" fill="#adc0ba" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M610 71 l17 -7 L624 221 L607 229 Z" fill="#789291" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M556 197 L561 238 L536 239 Z" fill="#274951" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M527.8 80 L604 79" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 78 L621 74" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M526.3 91 L604 90" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 89 L621 85" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M524.8 102 L604 101" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 100 L621 96" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M523.2 113 L604 112" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 111 L621 107" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M521.7 124 L604 123" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 122 L621 118" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M520.2 135 L604 134" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 133 L621 129" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M518.7 146 L604 145" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 144 L621 140" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M517.2 157 L604 156" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 155 L621 151" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M515.7 168 L604 167" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 166 L621 162" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M514.2 179 L604 178" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 177 L621 173" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M512.7 190 L604 189" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 188 L621 184" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M511.2 201 L604 200" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 199 L621 195" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M509.7 212 L604 211" fill="none" stroke="#78938f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M612 210 L621 206" fill="none" stroke="#506e70" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M540 74 L533 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M564 74 L557 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M588 74 L581 197" fill="none" stroke="#d1ddd0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="10" y="44" width="151" height="22" fill="#c6d3bc" stroke="none" stroke-width="1"/>
+<path d="M10 44 l20 -11 L181 33 L161 44 Z" fill="#e0dfc9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M10 45 L10 65" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="161" y="44" width="106" height="22" fill="#d39b78" stroke="none" stroke-width="1"/>
+<path d="M161 44 l20 -11 L287 33 L267 44 Z" fill="#eac5a4" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M161 45 L161 65" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="267" y="44" width="130" height="22" fill="#c6d3bc" stroke="none" stroke-width="1"/>
+<path d="M267 44 l20 -11 L417 33 L397 44 Z" fill="#e0dfc9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M267 45 L267 65" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="397" y="44" width="106" height="22" fill="#d39b78" stroke="none" stroke-width="1"/>
+<path d="M397 44 l20 -11 L523 33 L503 44 Z" fill="#eac5a4" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M397 45 L397 65" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="503" y="44" width="190" height="22" fill="#c6d3bc" stroke="none" stroke-width="1"/>
+<path d="M503 44 l20 -11 L713 33 L693 44 Z" fill="#e0dfc9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M503 45 L503 65" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M693 44 L741 39 Q729 64 693 66 Z" fill="#c6d3bc" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M693 44 l20 -11 L752 28 Q749 36 741 39 Z" fill="#e0dfc9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M4 46 L10 44 v22 Q5 61 4 46Z" fill="#c6d3bc" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M163.0 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M188.5 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M214.0 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M239.5 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M399.0 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M424.5 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M450.0 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M475.5 63 l12.75 -16 l12.75 16" fill="none" stroke="#73472f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M176 40 L489 40 l8 -4 L183 36 Z" fill="#318e93" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M15 240 Q184 244 356 241 T728 239" fill="none" stroke="#80a5a0" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="643" y="263" fill="#d9e3d6" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.4">TOWER 1</text>
+<text x="413" y="263" fill="#d9e3d6" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.4">TOWER 2</text>
+<text x="181" y="263" fill="#d9e3d6" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.4">TOWER 3</text>
+<text x="381" y="10" fill="#edf5e1" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end" >Pool</text>
+<path d="M388 6 h8 l14 30" fill="none" stroke="#b9e5dd" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="410" cy="37" r="2.2" fill="#c1f3e0" stroke="none" stroke-width="1"/>
+<path d="M739 142 L667 150" fill="none" stroke="#f5d5a7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="667" cy="150" r="2.7" fill="#f5d5a7" stroke="none" stroke-width="1"/>
+<circle cx="739" cy="142" r="12" fill="#193b44" stroke="#f5d5a7" stroke-width="1.7"/>
+<text x="739" y="146.8" fill="#f5d5a7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >1</text>
+<path d="M525 12 L531 56" fill="none" stroke="#f5d5a7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="531" cy="56" r="2.7" fill="#f5d5a7" stroke="none" stroke-width="1"/>
+<circle cx="525" cy="12" r="12" fill="#193b44" stroke="#f5d5a7" stroke-width="1.7"/>
+<text x="525" y="16.8" fill="#f5d5a7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >2</text>
+<path d="M42 7 L47 54" fill="none" stroke="#f5d5a7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="47" cy="54" r="2.7" fill="#f5d5a7" stroke="none" stroke-width="1"/>
+<circle cx="42" cy="7" r="12" fill="#193b44" stroke="#f5d5a7" stroke-width="1.7"/>
+<text x="42" y="11.8" fill="#f5d5a7" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >3</text>
+</g>
+<path d="M898 258 L898 490" fill="none" stroke="#587075" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="932" y="282" fill="#e7c48f" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">BAYFRONT  /  2026</text>
+<text x="930" y="327" fill="#f7f4df" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" text-anchor="start" >One roofline.</text>
+<text x="932" y="361" fill="#e4eddd" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" >Three parts sit over towers.</text>
+<text x="932" y="385" fill="#e4eddd" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" >Two bridges cross the gaps.</text>
+<text x="932" y="409" fill="#e4eddd" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" >The pool runs over Tower 2</text>
+<text x="932" y="433" fill="#e4eddd" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" >and both bridges. The north</text>
+<text x="932" y="457" fill="#e4eddd" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" >tip is a viewing deck.</text>
+<text x="932" y="489" fill="#d3dbc8" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.2">NORTH AT LEFT   ·   BAY VIEW</text>
+<rect x="48" y="550" width="577" height="413" fill="#fcfaf3" stroke="#c5c9ba" stroke-width="1"/>
+<text x="70" y="582" fill="#08696a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">02  /  AT A BRIDGE END</text>
+<text x="70" y="627" fill="#15353d" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" text-anchor="start" >Let a support move</text>
+<rect x="646" y="550" width="586" height="413" fill="#fcfaf3" stroke="#c5c9ba" stroke-width="1"/>
+<text x="668" y="582" fill="#08696a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">03  /  UNDER THE POOL</text>
+<text x="668" y="627" fill="#15353d" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" text-anchor="start" >Keep water inside</text>
+<text x="70" y="663" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >A bearing transfers the deck’s weight to the tower.</text>
+<text x="668" y="663" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >A flexible joint connects stainless-steel pool shells.</text>
+<path d="M70 681 L603 681" fill="none" stroke="#c5c9ba" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M668 681 L1210 681" fill="none" stroke="#c5c9ba" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="70" y="739" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" >At rest</text>
+<text x="668" y="739" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" >At rest</text>
+<g transform="translate(269 752)">
+<rect x="0" y="-18" width="266" height="13" fill="#c6855e" stroke="#15353d" stroke-width="2"/>
+<path d="M0 -5 h266 l-9 7 H0 Z" fill="#b97753" stroke="#15353d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="165" y="2" width="53" height="7" fill="#435f62" stroke="#15353d" stroke-width="1.5"/>
+<rect x="149" y="9" width="92" height="8" fill="#b6c7bf" stroke="#15353d" stroke-width="1.5"/>
+<path d="M142 18 h105 v11 h-13 v30 h-78 v-30 h-14 Z" fill="#dce0ce" stroke="#15353d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -7 L189 7" fill="none" stroke="#f6f3e9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 10 L189 26" fill="none" stroke="#08696a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -53 L189 -22" fill="none" stroke="#a14429" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -22 L185.4703058387163 -28.61749643957591" fill="none" stroke="#a14429" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -22 L192.5296941612837 -28.61749643957591" fill="none" stroke="#a14429" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M282 -34 L216 8" fill="none" stroke="#a14429" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="216" cy="8" r="2.7" fill="#a14429" stroke="none" stroke-width="1"/>
+<circle cx="282" cy="-34" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="282" y="-29.2" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >4</text>
+</g>
+<g transform="translate(846 752)">
+<path d="M11 -37 H251 V0 H141 C137 0 138 18 129.5 18 S122 0 118 0 H11Z" fill="#9edcda" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M11 -37 L251 -37" fill="none" stroke="#08696a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M8 -48 V0 H118" fill="none" stroke="#15353d" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M141 0 H254 V-48" fill="none" stroke="#15353d" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M8 -48 V0 H118" fill="none" stroke="#b3bab2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M141 0 H254 V-48" fill="none" stroke="#b3bab2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M118 0 C122 0 121 18 129.5 18 S137 0 141 0" fill="none" stroke="#a14429" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M283 -28 L253 -17" fill="none" stroke="#a14429" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="253" cy="-17" r="2.7" fill="#a14429" stroke="none" stroke-width="1"/>
+<circle cx="283" cy="-28" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="283" y="-23.2" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >5</text>
+<path d="M99 41 L130 17" fill="none" stroke="#a14429" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="130" cy="17" r="2.7" fill="#a14429" stroke="none" stroke-width="1"/>
+<circle cx="99" cy="41" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="99" y="45.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >6</text>
+</g>
+<text x="70" y="859" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" >With relative</text>
+<text x="70" y="883" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" >movement</text>
+<text x="668" y="859" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" >With relative</text>
+<text x="668" y="883" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" >movement</text>
+<g transform="translate(269 872)">
+<rect x="0" y="-18" width="266" height="13" fill="#c6855e" stroke="#15353d" stroke-width="2"/>
+<path d="M0 -5 h266 l-9 7 H0 Z" fill="#b97753" stroke="#15353d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="165" y="2" width="53" height="7" fill="#435f62" stroke="#15353d" stroke-width="1.5"/>
+<rect x="179" y="9" width="92" height="8" fill="#b6c7bf" stroke="#15353d" stroke-width="1.5"/>
+<path d="M172 18 h105 v11 h-13 v30 h-78 v-30 h-14 Z" fill="#dce0ce" stroke="#15353d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -7 L189 7" fill="none" stroke="#f6f3e9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219 10 L219 26" fill="none" stroke="#08696a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -53 L189 -22" fill="none" stroke="#a14429" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -22 L185.4703058387163 -28.61749643957591" fill="none" stroke="#a14429" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 -22 L192.5296941612837 -28.61749643957591" fill="none" stroke="#a14429" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189 26 L189 56" fill="none" stroke="#465e60" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M189 44 L219 44" fill="none" stroke="#08696a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219 44 L212.38250356042408 47.529694161283686" fill="none" stroke="#08696a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219 44 L212.38250356042408 40.470305838716314" fill="none" stroke="#08696a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(846 872)">
+<path d="M11 -37 H285 V0 H175 C171 0 172 9 146.5 9 S122 0 118 0 H11Z" fill="#9edcda" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M11 -37 L285 -37" fill="none" stroke="#08696a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M8 -48 V0 H118" fill="none" stroke="#15353d" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M175 0 H288 V-48" fill="none" stroke="#15353d" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M8 -48 V0 H118" fill="none" stroke="#b3bab2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M175 0 H288 V-48" fill="none" stroke="#b3bab2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M118 0 C122 0 121 9 146.5 9 S171 0 175 0" fill="none" stroke="#a14429" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M141 11 L141 42" fill="none" stroke="#465e60" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M175 11 L175 42" fill="none" stroke="#08696a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M141 33 L175 33" fill="none" stroke="#08696a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M175 33 L168.38250356042408 36.529694161283686" fill="none" stroke="#08696a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M175 33 L168.38250356042408 29.470305838716314" fill="none" stroke="#08696a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M70 817 L603 817" fill="none" stroke="#c5c9ba" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M668 817 L1210 817" fill="none" stroke="#c5c9ba" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="70" y="946" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >↓ Weight     → Relative travel     ·     Displacement enlarged</text>
+<text x="668" y="946" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >The seal changes shape below a continuous water surface.</text>
+<rect x="48" y="985" width="687" height="327" fill="#fcfaf3" stroke="#c5c9ba" stroke-width="1"/>
+<text x="70" y="1017" fill="#08696a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">04  /  BUILD AND TEST</text>
+<text x="70" y="1062" fill="#15353d" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" text-anchor="start" >How did the team check the idea?</text>
+<rect x="753" y="985" width="479" height="327" fill="#fcfaf3" stroke="#c5c9ba" stroke-width="1"/>
+<text x="775" y="1017" fill="#08696a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">05  /  BACK AT THE POOL</text>
+<text x="775" y="1062" fill="#15353d" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" text-anchor="start" >Keep the edge level</text>
+<path d="M388 1082 L388 1245" fill="none" stroke="#c5c9ba" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="70" y="1097" fill="#08696a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">AT THE TOWERS</text>
+<text x="408" y="1097" fill="#08696a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">IN A WORKSHOP</text>
+<g transform="translate(80 1121)">
+<path d="M10 11 H68 V23 H58 V96 H23 V25 H10Z" fill="#dce0ce" stroke="#15353d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M232 11 H290 V23 H276 V96 H240 V25 H232Z" fill="#dce0ce" stroke="#15353d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M54 11 L54 -7" fill="none" stroke="#465e60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M54 -7 L95 -7" fill="none" stroke="#465e60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M95 -7 L95 39" fill="none" stroke="#465e60" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M241 11 L241 -7" fill="none" stroke="#465e60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M241 -7 L202 -7" fill="none" stroke="#465e60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M202 -7 L202 39" fill="none" stroke="#465e60" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="79" y="40" width="143" height="19" fill="#d9a07b" stroke="#15353d" stroke-width="2.3"/>
+<path d="M79.0 59 L93.3 40" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M93.3 40 L107.6 59" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M107.6 59 L121.9 40" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M121.9 40 L136.2 59" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M136.2 59 L150.5 40" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M150.5 40 L164.8 59" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M164.8 59 L179.10000000000002 40" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M179.10000000000002 40 L193.4 59" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M193.4 59 L207.70000000000002 40" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M207.70000000000002 40 L222.0 59" fill="none" stroke="#15353d" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M149 90 L149 68" fill="none" stroke="#08696a" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M149 68 L152.5296941612837 74.61749643957592" fill="none" stroke="#08696a" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M149 68 L145.4703058387163 74.61749643957592" fill="none" stroke="#08696a" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M192 83 L181 49" fill="none" stroke="#a14429" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="181" cy="49" r="2.7" fill="#a14429" stroke="none" stroke-width="1"/>
+<circle cx="192" cy="83" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="192" y="87.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >7</text>
+</g>
+<g transform="translate(414 1120)">
+<path d="M18 88 H251 M39 85 V23 H55 M227 85 V23 H213" fill="none" stroke="#465e60" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M50 24 H217 V54 H158 Q141 72 124 54 H50Z" fill="#9edcda" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M50 24 L217 24" fill="none" stroke="#08696a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M49 14 V55 H123 M158 55 H219 V14" fill="none" stroke="#15353d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M124 55 Q142 75 157 55" fill="none" stroke="#a14429" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M62 58 v25 M201 58 v25" fill="none" stroke="#465e60" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M64 73 L44 73" fill="none" stroke="#08696a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 73 L50.61749643957591 69.47030583871631" fill="none" stroke="#08696a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 73 L50.61749643957591 76.52969416128369" fill="none" stroke="#08696a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M199 73 L219 73" fill="none" stroke="#08696a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219 73 L212.38250356042408 76.52969416128369" fill="none" stroke="#08696a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219 73 L212.38250356042408 69.47030583871631" fill="none" stroke="#08696a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M267 18 L215 35" fill="none" stroke="#a14429" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="215" cy="35" r="2.7" fill="#a14429" stroke="none" stroke-width="1"/>
+<circle cx="267" cy="18" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="267" y="22.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >8</text>
+</g>
+<text x="70" y="1247" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" >Steel sections were assembled</text>
+<text x="70" y="1270" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" >on the ground, then lifted.</text>
+<text x="408" y="1247" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" >A full-size joint sample moved under</text>
+<text x="408" y="1270" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" >test. Testing informed the seal detail.</text>
+<text x="775" y="1097" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" >Long-term settlement can change the edge level.</text>
+<g transform="translate(817 1118)">
+<path d="M8 31 H331 V49 H8Z" fill="#9edcda" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M8 18 V49 H331 V33 H342" fill="none" stroke="#15353d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M8 31 H342 q9 0 9 9 v6" fill="none" stroke="#08696a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="252" y="7" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" >Overflow rim</text>
+<path d="M320 11 L339 27" fill="none" stroke="#465e60" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="41" y="51" width="22" height="5" fill="#acb7ab" stroke="#15353d" stroke-width="1"/>
+<path d="M52 56 L52 70" fill="none" stroke="#465e60" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M47 68 L57 68" fill="none" stroke="#465e60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="121" y="51" width="22" height="5" fill="#acb7ab" stroke="#15353d" stroke-width="1"/>
+<path d="M132 56 L132 75" fill="none" stroke="#465e60" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M127 73 L137 73" fill="none" stroke="#465e60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="201" y="51" width="22" height="5" fill="#acb7ab" stroke="#15353d" stroke-width="1"/>
+<path d="M212 56 L212 81" fill="none" stroke="#465e60" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M207 79 L217 79" fill="none" stroke="#465e60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="283" y="51" width="22" height="5" fill="#acb7ab" stroke="#15353d" stroke-width="1"/>
+<path d="M294 56 L294 87" fill="none" stroke="#465e60" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M289 85 L299 85" fill="none" stroke="#465e60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 68 L345 89 L345 100 L9 79 Z" fill="#d3d7c3" stroke="#15353d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M191 109 L211 67" fill="none" stroke="#a14429" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="211" cy="67" r="2.7" fill="#a14429" stroke="none" stroke-width="1"/>
+<circle cx="191" cy="109" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="191" y="113.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >9</text>
+</g>
+<text x="775" y="1250" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" >Adjustable supports let the pool edge be</text>
+<text x="775" y="1273" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" >re-levelled over time.</text>
+<text x="48" y="1362" fill="#08696a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.4">DRAWING KEY</text>
+<text x="47" y="1404" fill="#15353d" font-family="Georgia, Times New Roman, serif" font-size="36" font-weight="400" text-anchor="start" >What am I looking at?</text>
+<text x="1232" y="1399" fill="#465e60" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end" >Original teaching sections   ·   Geometry and movement enlarged</text>
+<path d="M48 1421 L1232 1421" fill="none" stroke="#c5c9ba" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="64" cy="1450" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="64" y="1454.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >1</text>
+<text x="89" y="1456" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Hotel tower</text>
+<circle cx="64" cy="1486" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="64" y="1490.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >2</text>
+<text x="89" y="1492" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Steel bridge between towers</text>
+<circle cx="64" cy="1522" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="64" y="1526.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >3</text>
+<text x="89" y="1528" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >North observation cantilever</text>
+<circle cx="468" cy="1450" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="468" y="1454.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >4</text>
+<text x="493" y="1456" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Bridge bearing</text>
+<circle cx="468" cy="1486" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="468" y="1490.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >5</text>
+<text x="493" y="1492" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Stainless-steel pool shell</text>
+<circle cx="468" cy="1522" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="468" y="1526.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >6</text>
+<text x="493" y="1528" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Underwater movement joint</text>
+<circle cx="872" cy="1450" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="872" y="1454.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >7</text>
+<text x="897" y="1456" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Prefabricated steel section</text>
+<circle cx="872" cy="1486" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="872" y="1490.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >8</text>
+<text x="897" y="1492" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Full-size local joint mock-up</text>
+<circle cx="872" cy="1522" r="12" fill="#fcfaf3" stroke="#a14429" stroke-width="1.7"/>
+<text x="872" y="1526.8" fill="#a14429" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" >9</text>
+<text x="897" y="1528" fill="#15353d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" >Adjustable pool support</text>
+<rect x="48" y="1557" width="1184" height="60" fill="#15353d" stroke="none" stroke-width="1"/>
+<text x="68" y="1594" fill="#e7c48f" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.4">TRY IT</text>
+<text x="155" y="1595" fill="#f6f5e5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" >Which part lets the deck slide? Which keeps the water in? Point to each and explain its job.</text>
+</svg>

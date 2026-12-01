@@ -1,7 +1,11 @@
 import { test, expect } from '@playwright/test';
 async function enter(page: import('@playwright/test').Page) {
   await page.goto('/explore');
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  if ((page.viewportSize()?.width ?? 1280) < 1024) {
+    await page.getByText('Try the full experience on this device', { exact: true }).click();
+    await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').filter({ hasText: 'MRT' }).click();
   await expect(page.locator('.world-canvas canvas')).toHaveAttribute('data-model-loaded', 'mrt');
 }
@@ -61,9 +65,13 @@ test('MRT native map anchors and mobile return', async ({ page }) => {
 test('MRT asset failure preserves its numbered guide and historical state hides modern geometry', async ({
   page,
 }) => {
-  await page.route('**/models/world-mrt.glb', (r) => r.abort());
+  await page.route('**/models/world-mrt.glb{,.pack.gz}', (r) => r.abort());
   await page.goto('/explore');
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  if ((page.viewportSize()?.width ?? 1280) < 1024) {
+    await page.getByText('Try the full experience on this device', { exact: true }).click();
+    await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').filter({ hasText: 'MRT' }).click();
   await expect(page.getByText('The story is still here.')).toBeVisible();
   const tour = page.getByRole('region', { name: 'MRT guided engineering tour' });
@@ -84,7 +92,11 @@ test('MRT remains readable when WebGL is unavailable', async ({ page }) => {
     } as typeof get;
   });
   await page.goto('/explore');
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  if ((page.viewportSize()?.width ?? 1280) < 1024) {
+    await page.getByText('Try the full experience on this device', { exact: true }).click();
+    await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').filter({ hasText: 'MRT' }).click();
   await expect(page.getByText('The story is still here.')).toBeVisible();
   await expect(page.getByRole('region', { name: 'MRT guided engineering tour' })).toBeVisible();
@@ -92,11 +104,15 @@ test('MRT remains readable when WebGL is unavailable', async ({ page }) => {
     .getByRole('button', { name: /Back to Singapore/ })
     .first()
     .click();
-  await expect(page.getByRole('button', { name: /Explore 9 projects/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Explore \d+ projects/ })).toBeVisible();
 });
 test('MRT network remains usable with unavailable basemap tiles', async ({ page }) => {
   await page.route('https://www.onemap.gov.sg/maps/tiles/**', (r) => r.abort());
   await page.goto('/explore');
+  if ((page.viewportSize()?.width ?? 1280) < 1024) {
+    await page.getByText('Try the full experience on this device', { exact: true }).click();
+    await page.getByRole('button', { name: 'Launch full experience', exact: true }).click();
+  }
   await page
     .locator('.surface-projects>button').filter({ hasText: 'MRT & underground construction' })
     .click();

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200" role="img" aria-labelledby="title desc">
+  <title id="title">A second life for water. Proposed NEWater teaching storyboard, revision one.</title>
+  <desc id="desc">01 is the treated-water inlet. 02 holds back suspended particles. At 03 water crosses a reverse-osmosis membrane and most salt leaves with some water through 04. 05 uses ultraviolet light for disinfection. NEWater can go directly to an industrial customer, 06, or blend in a reservoir, 07, before treatment at waterworks, 08, and supply to a home. A separate Changi section shows an upstream water reclamation plant, 09, underneath a NEWater factory, 10. The 2009 and 2010 capacities refer to successive phases of one Sembcorp plant. The third Changi factory is a different project under construction.</desc>
+  <defs>
+    <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse"><path d="m-2 2 4-4m-2 10 8-8m-2 10 4-4" stroke="#476e73" stroke-width="1.2"/></pattern>
+    <pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse"><path d="m0 9 9-9" stroke="#acb8b3" stroke-width="1"/></pattern>
+    <marker id="water" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#14665e"/></marker>
+    <marker id="salt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="m0 0 10 5-10 5z" fill="#925120"/></marker>
+    <marker id="raw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="m0 0 10 5-10 5z" fill="#395f86"/></marker>
+    <g id="drop"><path d="M0-9C-2-5-7-1-7 3a7 7 0 0 0 14 0C7-1 2-6 0-9Z" fill="#14665e"/></g>
+    <g id="silt"><path d="m0-6 6 3 1 6-8 3-5-5z" fill="#433e38"/></g>
+    <g id="ion"><path d="m0-5 5 5-5 5-5-5z" fill="#a65c29"/></g>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#203a3d}
+      .mast{font-size:15px;font-weight:700;letter-spacing:2px}.display{font-family:Georgia,serif;font-size:55px;fill:#173c40}
+      .chapter{font-family:Georgia,serif;font-size:30px;fill:#173c40}.sub{font-size:20px}.lbl{font-size:19px;font-weight:700}
+      .sm{font-size:17px}.note{font-size:15px;fill:#405959}.tag circle{fill:#25484a}.tag text{font-size:14px;font-weight:bold;fill:white;text-anchor:middle;dominant-baseline:central}
+      .panel{fill:#fffdf6;stroke:#b9c7be;stroke-width:1.5}.rule{stroke:#b5c3bb;stroke-width:1.5}
+      .pipe,.brine,.blend{fill:none;stroke-width:4;stroke-linejoin:round}
+      .pipe{stroke:#14665e;marker-end:url(#water)}.brine{stroke:#925120;stroke-dasharray:3 5;marker-end:url(#salt)}.blend{stroke:#395f86;stroke-dasharray:10 5;marker-end:url(#raw)}
+      .body{stroke:#34565a;stroke-width:2.5;fill:#dce9e5}.detail{stroke:#34565a;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1000" height="1200" fill="#f3f2e9"/>
+  <text x="42" y="41" class="mast">UNSEEN SINGAPORE  /  WATER</text>
+  <text x="958" y="41" class="note" text-anchor="end">Visual brief  ·  newater-r1</text>
+  <path d="M42 57H958" class="rule"/>
+  <text x="42" y="119" class="display">A second life for water</text>
+  <text x="44" y="156" class="sub">How do you turn a city’s treated used water into a dependable supply?</text>
+
+  <rect x="32" y="187" width="936" height="361" rx="4" class="panel"/>
+  <text x="58" y="233" class="chapter">What crosses each barrier?</text>
+  <text x="58" y="264" class="sm">A conventional treatment train, enlarged so you can follow three things.</text>
+  <use href="#drop" x="72" y="301"/><text x="88" y="307" class="sm">Water</text>
+  <use href="#silt" x="184" y="301"/><text x="201" y="307" class="sm">Suspended particle</text>
+  <use href="#ion" x="394" y="301"/><text x="409" y="307" class="sm">Dissolved salt</text>
+  <!-- One inlet, two membrane functions, two RO outputs, one light chamber. -->
+  <path d="M63 392h190" class="pipe"/><path d="M293 392h152" class="pipe"/>
+  <path d="M493 392h151" class="pipe"/><path d="M759 392h134" class="pipe"/>
+  <use href="#drop" x="145" y="374"/><use href="#silt" x="220" y="381"/><use href="#silt" x="232" y="399"/>
+  <use href="#ion" x="197" y="378"/><use href="#ion" x="376" y="380"/>
+  <use href="#drop" x="344" y="375"/><use href="#drop" x="570" y="375"/>
+  <text x="518" y="416" class="note">Permeate</text>
+  <rect x="259" y="350" width="32" height="72" rx="3" class="body"/><rect x="265" y="355" width="20" height="62" fill="url(#mesh)"/>
+  <rect x="450" y="349" width="40" height="73" rx="5" class="body"/><path d="M460 353v65m9-65v65m9-65v65" class="detail"/>
+  <path d="M445 395v53h75" class="brine"/><use href="#ion" x="461" y="438"/><use href="#ion" x="484" y="438"/>
+  <g class="tag" transform="translate(72 347)"><circle r="14"/><text>01</text></g><text x="92" y="353" class="lbl">Inlet</text>
+  <g class="tag" transform="translate(220 347)"><circle r="14"/><text>02</text></g>
+  <g class="tag" transform="translate(411 347)"><circle r="14"/><text>03</text></g>
+  <g class="tag" transform="translate(545 448)"><circle r="14"/><text>04</text></g><text x="566" y="454" class="sm">Concentrate · salt and water</text>
+  <rect x="648" y="365" width="106" height="54" rx="24" class="body"/>
+  <path d="M665 383h72m-66 9h60m-59 7h57" fill="none" stroke="#715b86" stroke-width="3.5"/>
+  <g class="tag" transform="translate(646 345)"><circle r="14"/><text>05</text></g><text x="667" y="351" class="lbl">UV light</text>
+  <text x="891" y="378" class="sm" text-anchor="end">NEWater</text>
+  <text x="63" y="420" class="note">Already treated</text><text x="63" y="440" class="note">at a reclamation plant</text>
+  <text x="236" y="449" class="sm">MF / UF</text><text x="236" y="472" class="note">Holds particles</text>
+  <text x="402" y="492" class="sm">Reverse osmosis</text><text x="402" y="515" class="note">Water crosses under pressure.</text>
+  <text x="653" y="490" class="sm">Disinfection</text><text x="653" y="513" class="note">Light inactivates remaining microbes.</text>
+
+  <rect x="32" y="568" width="936" height="252" rx="4" class="panel"/>
+  <text x="58" y="610" class="chapter">Where does the water go?</text>
+  <text x="58" y="638" class="sm">Select a destination. Each path ends at a different user.</text>
+  <text x="63" y="707" class="lbl">NEWater</text><circle cx="170" cy="701" r="5" fill="#14665e"/>
+  <path d="M170 701h25v-26h73" class="pipe"/>
+  <g class="tag" transform="translate(289 674)"><circle r="14"/><text>06</text></g>
+  <text x="311" y="681" class="lbl">Chipmaker</text><text x="454" y="681" class="sm">Main use · dedicated industrial supply</text>
+  <path d="M170 701h25v57h73" class="blend"/>
+  <g class="tag" transform="translate(289 758)"><circle r="14"/><text>07</text></g>
+  <text x="311" y="763" class="lbl">Reservoir</text><text x="311" y="789" class="note">Blends with raw water</text>
+  <path d="M428 757h58" class="blend"/>
+  <g class="tag" transform="translate(510 758)"><circle r="14"/><text>08</text></g><text x="531" y="763" class="lbl">Waterworks</text>
+  <text x="531" y="789" class="note">Treats the blend</text><path d="M665 757h89" class="blend"/>
+  <path d="m779 753 17-14 17 14v19h-34z" fill="#e1e9eb" stroke="#395f86" stroke-width="2.2"/>
+  <text x="827" y="763" class="lbl">Home</text>
+  <text x="61" y="789" class="note">Dry-period example</text>
+
+  <rect x="32" y="840" width="936" height="281" rx="4" class="panel"/>
+  <text x="58" y="886" class="chapter">How do you fit a factory onto a factory?</text>
+  <text x="58" y="918" class="sm">Changi · a separate schematic section of the Sembcorp project.</text>
+  <path d="M66 1061h348v15H66z" fill="url(#rock)"/>
+  <path d="M88 1010h303v50H88z" class="body"/><path d="M108 1024h263m-244 14h226" class="detail"/>
+  <path d="M111 964h258v43H111z" fill="#aecdc4" stroke="#34565a" stroke-width="2.5"/>
+  <path d="M132 977h26v18h-26zm40 0h26v18h-26zm40 0h26v18h-26zm40 0h26v18h-26z" class="detail"/>
+  <path d="M355 1038h32v-55h-11" class="pipe"/>
+  <g class="tag" transform="translate(83 977)"><circle r="14"/><text>10</text></g>
+  <g class="tag" transform="translate(62 1034)"><circle r="14"/><text>09</text></g>
+  <text x="70" y="1100" class="note">09  Reclamation plant below  ·  10  NEWater above</text>
+  <text x="458" y="963" class="lbl">2009  /  First phase in service</text>
+  <text x="458" y="989" class="sm">Capacity of 15 million imperial gallons a day.</text>
+  <text x="458" y="1031" class="lbl">2010  /  Whole plant opened</text>
+  <text x="458" y="1057" class="sm">50 million in total, including the first phase.</text>
+  <text x="458" y="1095" class="note">A separate third Changi factory was under construction in 2026.</text>
+  <path d="M42 1147H958" class="rule"/>
+  <text x="42" y="1175" class="note">Original teaching drawing · diagrammatic scales and flows · numbered parts match the proposed exhibit key.</text>
+</svg>

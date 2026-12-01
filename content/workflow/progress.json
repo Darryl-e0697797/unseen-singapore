@@ -118,43 +118,132 @@
     },
     {
       "project_id": "caverns",
-      "stage": "queued",
-      "research_revision": null,
-      "research_approval": null,
-      "acceptance": null,
-      "accepted_build_commit": null,
-      "start_authorisation": null,
+      "stage": "accepted",
+      "research_revision": "caverns-r1",
+      "research_approval": {
+        "date": "2026-11-30",
+        "quote": "Approve",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "caverns-r1"
+      },
+      "acceptance": {
+        "date": "2026-11-30",
+        "quote": "Accept and authorise",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "caverns-r1"
+      },
+      "accepted_build_commit": "1a69c0fb615d8398759f2b8f7426133774e1528c",
+      "start_authorisation": {
+        "date": "2026-11-30",
+        "quote": "please go ahead and build out the rest of the four items.",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": null
+      },
       "baseline_model_sha256": "a5ee29e08f7cfc384152153a207a00e73d1d9b855ffcf1ff65eeb844c7a76f4f"
     },
     {
       "project_id": "newater",
-      "stage": "queued",
-      "research_revision": null,
-      "research_approval": null,
-      "acceptance": null,
-      "accepted_build_commit": null,
-      "start_authorisation": null,
+      "stage": "accepted",
+      "research_revision": "newater-r1",
+      "research_approval": {
+        "date": "2026-11-30",
+        "quote": "Approve",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "newater-r1"
+      },
+      "acceptance": {
+        "date": "2026-11-30",
+        "quote": "Accept",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "newater-r1"
+      },
+      "accepted_build_commit": "7ae4633c1a361dbc5add1aa3db64a42c0d55eb80",
+      "start_authorisation": {
+        "date": "2026-11-30",
+        "quote": "Accept and authorise",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": null
+      },
       "baseline_model_sha256": "755749d02609d299379aa9bc5588b8f09578497f27e649f880350cbaa73d4d6c"
     },
     {
       "project_id": "power",
-      "stage": "queued",
-      "research_revision": null,
-      "research_approval": null,
-      "acceptance": null,
-      "accepted_build_commit": null,
-      "start_authorisation": null,
+      "stage": "accepted",
+      "research_revision": "power-r1",
+      "research_approval": {
+        "authority": "independent-agents",
+        "agent": "/root/gate_authoriser",
+        "quote": "I accept the completed power-r1 research and visual brief and authorise detailed modelling of the transmission cable tunnels exhibit within its reviewed scope.",
+        "revision": "power-r1",
+        "evidence_file": "content/workflow/agent-reviews/power-r1/3865fc300a4b31a2365a0ba91ee27155cbf85c35351250eae7931cfa4b086bf8/authorisation.json",
+        "package_sha256": "3865fc300a4b31a2365a0ba91ee27155cbf85c35351250eae7931cfa4b086bf8",
+        "decision_sha256": "03509214e017c6c3f2c74dbfde7234472eb3769a89dc55f9c2b7c9924ea319d7",
+        "date": "2026-11-30"
+      },
+      "acceptance": {
+        "date": "2026-12-01",
+        "quote": "Accept",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "power-r1"
+      },
+      "accepted_build_commit": "d1c28d3149783e56a6b34e2d588eea6bf333519a",
+      "start_authorisation": {
+        "date": "2026-11-30",
+        "quote": "So authorize and approve, continue this workflow for having the R1 research brief as the R1",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": null
+      },
       "baseline_model_sha256": "893e8c87c1d34461dea07307e059a30b9c65cfe9a3c1df02f2f9aabc3f418096"
     },
     {
       "project_id": "coast",
-      "stage": "queued",
-      "research_revision": null,
-      "research_approval": null,
-      "acceptance": null,
-      "accepted_build_commit": null,
-      "start_authorisation": null,
+      "stage": "accepted",
+      "research_revision": "coast-r1",
+      "research_approval": {
+        "date": "2026-12-01",
+        "quote": "Approve,",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "coast-r1"
+      },
+      "acceptance": {
+        "date": "2026-12-01",
+        "quote": "Accept",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "coast-r1"
+      },
+      "accepted_build_commit": "2db4c8619668ac9c779644d884d11c26c0f6edfd",
+      "start_authorisation": {
+        "date": "2026-12-01",
+        "quote": "Authorised",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": null
+      },
       "baseline_model_sha256": "bfa5bd909afcadf98fa986d41356acd058ddba2bdd1b09dca9fc0a5216003d18"
+    },
+    {
+      "project_id": "mbs",
+      "stage": "accepted",
+      "research_revision": "mbs-r1",
+      "research_approval": {
+        "date": "2026-12-01",
+        "quote": "Approve",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "mbs-r1"
+      },
+      "acceptance": {
+        "date": "2026-12-01",
+        "quote": "Accept",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": "mbs-r1"
+      },
+      "accepted_build_commit": "9e3eb0ad11038f5b59352be3cc659cca3afc0090",
+      "start_authorisation": {
+        "date": "2026-12-01",
+        "quote": "Yes",
+        "evidence_file": "content/workflow/approval-evidence.md",
+        "revision": null
+      },
+      "baseline_model_sha256": null
     }
   ]
 }

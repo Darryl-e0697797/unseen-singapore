@@ -5,7 +5,7 @@ test('DTSS component tour changes camera, retains sources and supports staged co
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto('/explore');
-  await page.getByRole('button', { name: 'Explore 9 projects' }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').first().click();
   const canvas = page.locator('.world-canvas canvas');
   await expect(canvas).toHaveAttribute('data-model-loaded', 'dtss');
@@ -38,7 +38,7 @@ test('DTSS gravity fall and gate diversion are labelled illustrative mechanisms'
   page,
 }) => {
   await page.goto('/explore');
-  await page.getByRole('button', { name: 'Explore 9 projects' }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').first().click();
   await page.locator('.dtss-stop-list button').nth(4).click();
   await page.getByRole('button', { name: 'Illustrate isolation & diversion' }).click();
@@ -57,7 +57,7 @@ test('DTSS drawing key gives plain-language explanations matching model numbers'
   page,
 }) => {
   await page.goto('/explore');
-  await page.getByRole('button', { name: 'Explore 9 projects', exact: false }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/, exact: false }).click();
   await page.locator('.catalog-list>button').first().click();
   const key = page.getByRole('region', { name: 'DTSS drawing key' });
   await expect(key.getByRole('heading', { name: 'What am I looking at?' })).toBeVisible();

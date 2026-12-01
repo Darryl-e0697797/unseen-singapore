@@ -8,7 +8,7 @@ for (const mobile of [false, true]) {
   await page.setViewportSize(mobile ? { width: 390, height: 844 } : { width: 1440, height: 1000 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('http://127.0.0.1:3001/explore');
-  await page.getByRole('button', { name: /Explore 9 projects/ }).click();
+  await page.getByRole('button', { name: /Explore \d+ projects/ }).click();
   await page.locator('.catalog-list>button').filter({ hasText: 'Reclamation & the polder' }).click();
   await page.waitForFunction(
     () => document.querySelector('.world-canvas canvas')?.dataset.modelLoaded === 'reclamation',

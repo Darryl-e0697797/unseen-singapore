@@ -1,0 +1,370 @@
+{
+  "revision": "mbs-r1",
+  "project_id": "mbs",
+  "claims": [
+    {
+      "claim_id": "mbs-place",
+      "project_id": "mbs",
+      "statement": "The original hotel fronts the Bayfront district of Marina Bay. The rounded map marker at 1.2836° N, 103.8607° E is the midpoint of the bounding box of the mapped Tower 2 footprint.",
+      "accuracy_class": "reconstructed",
+      "verification": "qualified",
+      "evidence": [
+        {
+          "source_id": "mbs-osm-tower2",
+          "locator": "Way 172307472 v21, member-node latitude bounds 1.2832456–1.2839324 and longitude bounds 103.8603690–103.8610143 at access. Midpoint rounded to four decimals."
+        },
+        {
+          "source_id": "mbs-safdie-hotel",
+          "locator": "“More Details”, the hotel’s position set back from the waterfront and the gaps between the towers."
+        },
+        {
+          "source_id": "mbs-ura-bay",
+          "locator": "“A landmark year”, Marina Bay Sands on the 2010 skyline."
+        }
+      ],
+      "phase": "Present-day map and arrival",
+      "limitations": "The way names one hotel tower. The calculated marker locates the exhibit and does not describe the resort boundary, a door, a roof support or a historical site shape. Keep geographic pin, base map and separately drawn teaching model distinguishable. Credit © OpenStreetMap contributors for the marker."
+    },
+    {
+      "claim_id": "mbs-history",
+      "project_id": "mbs",
+      "statement": "In 1958 Singapore approved its Master Plan. In 1965 bumboats crowded the Singapore River in the historic downtown waterfront. URA records a major Marina Bay reclamation programme in 1971 and the final 38 hectares at Bayfront in 1994. By 2000 the Bayfront shore existed and Marina Centre had developed around the turn of the millennium; the resort award came on 26 May 2006.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-nas-1958",
+          "locator": "Single-page government press statement, first paragraph, dated 7 August: approved 5 August, effective on gazettal 8 August."
+        },
+        {
+          "source_id": "mbs-nlb-river",
+          "locator": "“The Turning Point: Rivers in Distress”, caption of Wong Ken Foo’s 1965 photograph of bumboats."
+        },
+        {
+          "source_id": "mbs-ura-bay",
+          "locator": "“History and the beginnings of Marina Bay” and “The first glimpse of Marina Bay”."
+        },
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "Jenny Lie, p. 4, planning history; geotechnics p. 12, Fig. 1 and “Site geology”; site supervision p. 78, pre-independence shipping."
+        },
+        {
+          "source_id": "mbs-ministry-award",
+          "locator": "Marina Bay paragraph: Las Vegas Sands was awarded the project on 26 May 2006."
+        }
+      ],
+      "phase": "1958, 1965 and 2000 pre-project context",
+      "limitations": "The archival photograph shows the river, not the later hotel site. The 1958 plan does not propose the SkyPark. These are dated contextual observations, not georeferenced period shorelines or buildings. Arup p. 4 gives different bounds for a broad reclamation summary; its p. 12 describes two fill phases under this site."
+    },
+    {
+      "claim_id": "mbs-ground",
+      "project_id": "mbs",
+      "statement": "Most of the development sits on 1990s reclamation, with its eastern side extending onto 1970s reclamation. Site investigation found fill above soft marine deposits. The project engineers carried loads to the underlying stiff soil using deep foundations.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "“Geotechnics and foundation design”, p. 12, Fig. 1, introduction and “Site geology”; “Site phase supervision”, p. 78, soil investigation report."
+        },
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 16, “Construction Challenges”, reclaimed sand fill and soft marine clay."
+        }
+      ],
+      "phase": "Site investigation and construction context",
+      "limitations": "The simplified skyline does not show the foundation layout, depths or today’s settlement. Site history concerns the full original development; conditions vary across it."
+    },
+    {
+      "claim_id": "mbs-architecture",
+      "project_id": "mbs",
+      "statement": "Safdie’s team divided the hotel into three towers to preserve views through the site. Their bases open into a linked atrium. The team considered gardens over the lower casino and convention buildings, saw the towers would overshadow them and put a shared garden and amenities overhead.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 12, “The Emergence of the Urban Window”; pp. 13–14, “The SkyPark”, podium alternative, shade and sightlines."
+        },
+        {
+          "source_id": "mbs-safdie-hotel",
+          "locator": "“More Details”, setbacks, large voids, bases spreading into a pedestrian atrium and roof facilities."
+        },
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "Moshe Safdie, pp. 8–9, “Hotel complex and ArtScience Museum”; Arup engineers, p. 17, changing tower curvature and connected atrium."
+        }
+      ],
+      "phase": "Architectural decision and civic choice",
+      "limitations": "The single hotel mass and podium garden were considered design possibilities, not structures that once stood here. Geometry showing either option would be an original diagram of that decision."
+    },
+    {
+      "claim_id": "mbs-plates",
+      "project_id": "mbs",
+      "statement": "The shared roof is divided into five joined structural portions: one associated with each tower and two steel bridge spans between them. Trusses carry the bridge decks between towers. At the northern end the observation deck extends past Tower 3 as a cantilever supported by large steel box girders.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "“The Sands SkyPark”, pp. 24–26, especially p. 25 Fig. 5a–b and p. 26 Fig. 7; p. 30, SkyPark facts."
+        },
+        {
+          "source_id": "mbs-safdie-hotel",
+          "locator": "Five joined plates, three laterally isolated zones; “More Details”, spanning steel bridges and north-end observation deck."
+        },
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print pp. 12 and 15–17, northern overhang and steel box girders."
+        }
+      ],
+      "phase": "Roof layout and path of loads",
+      "limitations": "Five describes the broad structural portions. It does not count the pool enclosures, the individual steel pieces installed on site, or the number of identical bearing devices. The tower-associated portions have different internal construction."
+    },
+    {
+      "claim_id": "mbs-bearing",
+      "project_id": "mbs",
+      "statement": "Wind can move the three towers by different amounts. At the bridge spans, bearings and sliding plates accommodate relative movement while supporting the bridge. The design team studied relative tower movement, including with wind testing.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print pp. 14–15, “Engineering”, wind studies, relative movement, aluminium/stainless plates and multidirectional bearings at bridge spans."
+        },
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "P. 25, “Structural design”, Fig. 5 and paragraph on articulation of the simply supported bridges, differential tower motion and bearings."
+        }
+      ],
+      "phase": "Bridge support and relative movement",
+      "limitations": "The project descriptions establish function and multidirectional movement. The original teaching bearing can show a loaded head sliding relative to its support; its section, available travel, motion and direction arrows are schematic. Other load cases were considered. The control has no wind speed or real displacement calibration."
+    },
+    {
+      "claim_id": "mbs-pool",
+      "project_id": "mbs",
+      "statement": "Three stainless-steel enclosures form the main infinity pool. The central shell is over the central tower, and the two outer shells are supported on the inter-tower bridge spans. Submerged connections between enclosures allow movement while keeping the pool water contained.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 15, centre column, three enclosures joined underwater."
+        },
+        {
+          "source_id": "mbs-natare",
+          "locator": "“How were the SkyPark pools built?”, paragraphs on submerged connectors, the sealing method and the position of the three shells; movement discussion for joints beneath."
+        },
+        {
+          "source_id": "mbs-innovez",
+          "locator": "PDF p. 3, left column on moveable terraces and three enclosures, adjacent “Quick Facts” table row on four movement joints beneath the pool."
+        }
+      ],
+      "phase": "Pool shell and water-containing interface",
+      "limitations": "Natare supplies the specific positions of the three shells. Innovez describes movable terraces linking them and reports four movement joints beneath the pool. These counts describe different things. The educational cutaway shows one representative shell interface, without a proprietary seal profile, exact number of seals or one shell on each tower."
+    },
+    {
+      "claim_id": "mbs-test",
+      "project_id": "mbs",
+      "statement": "A full-size mock-up of the pool connection was tested under movement. Natare reports using its enclosure-and-connector mock-up to refine the sealing method.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 15, centre column; p. 16, Fig. 8 caption and photograph of the test arrangement."
+        },
+        {
+          "source_id": "mbs-natare",
+          "locator": "“How were the SkyPark pools built?”, paragraph on enclosure and submerged-connector testing in Indianapolis and revisions to the seal."
+        }
+      ],
+      "phase": "Pool prototype and evidence before installation",
+      "limitations": "Full size concerns a representative local interface. Safdie supplies the full-size description; Natare calls its model a scale model and gives no scale ratio. Neither reference publishes a replicable seal section or test acceptance threshold. The paper separately discusses wind-tunnel and cantilever testing."
+    },
+    {
+      "claim_id": "mbs-levelling",
+      "project_id": "mbs",
+      "statement": "Adjustable supports under the pool allow its overflow edge to be relevelled as the building settles unevenly over time. This provides a separate response to a slower change in elevation.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 15, right column, maintaining the horizontal edge; p. 16, Fig. 9 photographs of adjustable supports."
+        },
+        {
+          "source_id": "mbs-natare",
+          "locator": "Movement section, paragraph beginning “In addition to wind”, settlement over years and adjustment of the infinity edge."
+        },
+        {
+          "source_id": "mbs-innovez",
+          "locator": "PDF p. 3, settlement paragraph and “Quick Facts” row for adjustable jacklegs."
+        }
+      ],
+      "phase": "Long-term adjustment and visitor experience",
+      "limitations": "Do not animate these supports as automatic wind-response actuators. Natare reports more than 500 adjustment points and Innovez reports 496 jacklegs; the terms and counts are different and a reconciled inventory is unavailable. Maintenance intervals, monitoring records and actual adjustment history are unavailable."
+    },
+    {
+      "claim_id": "mbs-construction",
+      "project_id": "mbs",
+      "statement": "Temporary steel struts supported inclined walls in Towers 1 and 2 as they rose. Tower 3 was close enough to vertical to use a different construction sequence. Fabricated steel pieces were delivered and assembled at ground level into major roof sections, then lifted and connected above. SkyPark steel erection finished in December 2009.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "“The hotel towers”, pp. 18–19, Fig. 9–11, towers 1/2 strutting and near-vertical tower 3; “The Sands SkyPark”, pp. 28–29 Figs. 15–18, “Fabrication” and “Erection”."
+        },
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 16, “Construction Challenges”, temporary propping and prefabrication; p. 16 Fig. 10 and p. 17 Fig. 11."
+        }
+      ],
+      "phase": "Construction stages, temporary and permanent structure",
+      "limitations": "Arup describes 14 major lifting assemblies across several types of steelwork. These differ from the five roof portions and three pool shells. The storyboard can condense erection into a few visible states; actual lifts, supports and sequencing were engineered individually."
+    },
+    {
+      "claim_id": "mbs-commission",
+      "project_id": "mbs",
+      "statement": "The resort opened in stages. A first part opened on 27 April 2010. Arup dates a further opening ceremony to 23 June 2010. The government records the resort’s grand-opening celebration on 17 February 2011. In May 2010, Arup also measured the cantilever’s behaviour with groups moving on it.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "Introduction, p. 7, 27 April partial opening and 23 June event. “The Sands SkyPark”, pp. 27–29, tests on 24–27 May 2010, Figs. 12–14."
+        },
+        {
+          "source_id": "mbs-ministry-opening",
+          "locator": "Opening paragraph: start of operations in April 2010 and grand opening on 17 February 2011."
+        },
+        {
+          "source_id": "mbs-ura-bay",
+          "locator": "“A landmark year”, changes to the bay and the resort’s appearance in 2010."
+        }
+      ],
+      "phase": "Commissioning and phased operation",
+      "limitations": "The May dynamic tests involved the cantilever and users’ comfort, following the resort’s partial April opening. They were separate from the pool-seal mock-up. A ceremony does not establish the exact opening day of every individual amenity."
+    },
+    {
+      "claim_id": "mbs-use",
+      "project_id": "mbs",
+      "statement": "The original SkyPark includes an observation deck, gardens, dining and an infinity pool. A ticket grants public entry to the observation deck on Level 56 and its mezzanine leading to part of Level 57. The pool is for guests staying at the hotel.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-deck",
+          "locator": "Live FAQ “What is the difference between Sands SkyPark and SkyPark Observation Deck?”, levels and access."
+        },
+        {
+          "source_id": "mbs-pool-access",
+          "locator": "Introduction and access FAQ for guests staying at the hotel."
+        },
+        {
+          "source_id": "mbs-safdie-hotel",
+          "locator": "“More Details”, roof amenities, upper-level gardens and public observation deck."
+        }
+      ],
+      "phase": "2026 operating use and access",
+      "limitations": "Public pedestrian links at ground level, the ticketed lookout, and guest-only swimming have different access conditions. Visitor levels, the hotel’s structural storey count and heights above different datums are separate descriptions. Hours, prices and private access arrangements are omitted."
+    },
+    {
+      "claim_id": "mbs-scale",
+      "project_id": "mbs",
+      "statement": "The original roof measures approximately 340 m from its northern tip to its southern end, and the northern viewing cantilever extends 66.5 m beyond the tower. The architect describes the main pool as approximately 150 m long.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "Pp. 24–26 and p. 30, roof end-to-end and cantilever dimensions; p. 30 counts the built pool infinity edge separately."
+        },
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 15, main pool; p. 17 “SkyPark Facts”, full roof, cantilever and 145 m vanishing edge."
+        },
+        {
+          "source_id": "mbs-innovez",
+          "locator": "PDF p. 3 “Quick Facts”, main pool length."
+        }
+      ],
+      "phase": "Landmark scale and reading a section",
+      "limitations": "Overall roof length, cantilever reach and length of water edge are different measurements. The design accounts give 145–146 m for the vanishing edge, and the architect’s live portfolio gives inconsistent pool lengths. Do not infer the height, length, travel or loading of a model joint from these site dimensions."
+    },
+    {
+      "claim_id": "mbs-expansion",
+      "project_id": "mbs",
+      "statement": "The later development is on an adjoining parcel and includes a new hotel tower, rooftop attraction and arena. The issuer reports that construction began in May 2025. The ceremonial groundbreaking was on 15 July 2025; the main construction award to Woh Hup was announced on 20 March 2026.",
+      "accuracy_class": "documented",
+      "verification": "corroborated",
+      "evidence": [
+        {
+          "source_id": "mbs-lvs-quarter",
+          "locator": "Item 2, “Development Projects” → “Singapore”, first and third paragraphs; the same project and dates appear in the financial notes under “Singapore”."
+        },
+        {
+          "source_id": "mbs-pmo-expansion",
+          "locator": "Speech heading and date, 15 July 2025 groundbreaking ceremony."
+        },
+        {
+          "source_id": "mbs-contract",
+          "locator": "PDF pp. 1–2, award to Woh Hup for the separate new development; p. 2, footnote 1."
+        },
+        {
+          "source_id": "mbs-stb-resorts",
+          "locator": "Expansion plans, bullet on the MBS arena and the new all-suite hotel with a rooftop public attraction."
+        }
+      ],
+      "phase": "2026 adjacent expansion",
+      "limitations": "The future tower is not a fourth support of the original roof. In its 23 October 2026 filing the issuer estimates June 2030 construction completion and January 2031 opening, while the contractual deadline is 8 July 2029 and any extension requires Singapore Government approval. Those are forecasts, not achieved dates. A year-end site height or opening is not verified."
+    },
+    {
+      "claim_id": "mbs-drawing",
+      "project_id": "mbs",
+      "statement": "In the teaching section, the deck bears on a sliding support and a separate pool shell ends at a flexible, water-containing joint. Moving one support relative to the other changes the overlap beneath the bridge and the shape of the illustrated seal.",
+      "accuracy_class": "schematic",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "mbs-arup-journal",
+          "locator": "P. 25, Fig. 5 and “Structural design”, functional location of articulated bridges."
+        },
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print pp. 15–16, sliding parts at bridge spans versus pool connections, Figs. 8–9."
+        },
+        {
+          "source_id": "mbs-natare",
+          "locator": "“How were the SkyPark pools built?”, seals in the mock-up and relative shell positions."
+        }
+      ],
+      "phase": "Original component key and interactive section",
+      "limitations": "Use original geometry, colours, simplified load marks and exaggerated relative travel. The deformable local seal is a drawing convention. Exact hardware, material build-up, ability to change support position at will and a technical simulation are outside the evidence."
+    },
+    {
+      "claim_id": "mbs-future",
+      "project_id": "mbs",
+      "statement": "In the 2050 teaching scenario a learner inspects the pool’s adjustable supports and explains how they could be used to keep the overflow edge level if support elevations changed over time.",
+      "accuracy_class": "envisioned",
+      "verification": "illustrative",
+      "evidence": [
+        {
+          "source_id": "mbs-safdie-paper",
+          "locator": "Print p. 15, settlement and keeping the infinity edge level; p. 16 Fig. 9 shows its adjustable steel supports."
+        },
+        {
+          "source_id": "mbs-natare",
+          "locator": "Movement section, paragraph beginning “In addition to wind”, on long-term adjustment of the overflow edge."
+        },
+        {
+          "source_id": "mbs-ura-bay",
+          "locator": "“Looking to the future and beyond” supplies general waterfront planning context for the optional reflection."
+        }
+      ],
+      "phase": "2050 outlook",
+      "limitations": "This is an envisioned inspection of an existing documented detail. The supports permit levelling. Actual settlement, adjustment frequency, automatic operation, the building’s future condition and expansion completion remain unverified. An optional waterfront reflection shares the same concluding scene."
+    }
+  ]
+}

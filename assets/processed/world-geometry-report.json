@@ -142,84 +142,107 @@
   },
   {
     "file": "world-newater.glb",
-    "bytes": 73836,
-    "triangles": 1124,
-    "meshes": 8,
+    "bytes": 432440,
+    "triangles": 11704,
+    "meshes": 35,
     "stages": [
       0,
       1,
       2,
-      3,
-      4
+      3
     ],
     "bounds": {
       "min": [
         -35,
         -3.5,
-        -21
+        -17
       ],
       "max": [
         35,
-        7,
-        21
+        12.6850004196167,
+        17
       ]
     }
   },
   {
     "file": "world-coast.glb",
-    "bytes": 20904,
-    "triangles": 192,
-    "meshes": 9,
+    "bytes": 215640,
+    "triangles": 9260,
+    "meshes": 34,
     "stages": [
       0,
       1,
       2,
-      3,
-      4
+      3
     ],
     "bounds": {
       "min": [
         -35,
         -3.5,
-        -21
+        -10.600000381469727
       ],
       "max": [
         35,
-        6,
-        21
+        22.299999237060547,
+        10.600000381469727
       ]
     }
   },
   {
     "file": "world-caverns.glb",
-    "bytes": 150800,
-    "triangles": 3284,
-    "meshes": 8,
+    "bytes": 419548,
+    "triangles": 6296,
+    "meshes": 32,
     "stages": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5
     ],
     "bounds": {
       "min": [
         -35,
         -3.5,
-        -21
+        -18
       ],
       "max": [
         35,
-        16,
-        21
+        23.259999617934227,
+        18
       ]
     }
   },
   {
     "file": "world-power.glb",
-    "bytes": 239872,
-    "triangles": 4912,
-    "meshes": 8,
+    "bytes": 354648,
+    "triangles": 17536,
+    "meshes": 26,
+    "stages": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "bounds": {
+      "min": [
+        -35,
+        -3.5,
+        -14.5
+      ],
+      "max": [
+        35,
+        21.049999237060547,
+        14.5
+      ]
+    }
+  },
+  {
+    "file": "world-mbs.glb",
+    "bytes": 494952,
+    "triangles": 14880,
+    "meshes": 35,
     "stages": [
       0,
       1,
@@ -231,12 +254,12 @@
       "min": [
         -35,
         -3.5,
-        -21
+        -9
       ],
       "max": [
         35,
-        14,
-        21
+        36.720001220703125,
+        11
       ]
     }
   }
